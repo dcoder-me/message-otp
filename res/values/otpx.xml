@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Merge into the decoded app's res/values: colors.xml and ids.xml -->
+<resources>
+    <color name="otpx_accent">#FF1FA35A</color>
+    <item type="id" name="otpx_code" />
+    <item type="id" name="otpx_sender" />
+    <item type="id" name="otpx_copy" />
+    <item type="id" name="otpx_delete" />
+</resources>

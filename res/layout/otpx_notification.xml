@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:gravity="center_vertical"
+    android:paddingTop="4dp" android:paddingBottom="6dp">
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@id/otpx_code" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textAppearance="@android:style/TextAppearance.Material.Notification.Title"
+            android:textSize="30sp" android:fontFamily="sans-serif-medium" android:letterSpacing="0.08"
+            android:maxLines="1" android:includeFontPadding="false" />
+        <TextView android:id="@id/otpx_sender" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textAppearance="@android:style/TextAppearance.Material.Notification.Info"
+            android:textSize="14sp" android:maxLines="1" android:ellipsize="end" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/otpx_copy" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal"
+        android:paddingStart="12dp" android:paddingEnd="12dp" android:paddingTop="6dp" android:paddingBottom="6dp">
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/otpx_ic_copy"
+            android:contentDescription="Copy OTP" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+            android:text="Copy" android:textSize="13sp" android:textColor="@color/otpx_accent" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/otpx_delete" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal"
+        android:paddingStart="12dp" android:paddingEnd="4dp" android:paddingTop="6dp" android:paddingBottom="6dp">
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/otpx_ic_delete"
+            android:contentDescription="Delete message" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+            android:text="Delete" android:textSize="13sp" android:textColor="@color/otpx_accent" />
+    </LinearLayout>
+</LinearLayout>

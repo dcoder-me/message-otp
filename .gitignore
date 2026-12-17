@@ -1,0 +1,7 @@
+# Built and signed apps go on the Releases page, never in git
+*.apk
+*.jks
+*.keystore
+build/
+out/
+*.class
