@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Liên hệ không hợp lệ</item>
+        <item quantity="other">Liên hệ không hợp lệ</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Một tệp đính kèm đã sẵn sàng gửi</item>
+        <item quantity="other">%d tệp đính kèm đã sẵn sàng gửi</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d mục, %2$s</item>
+        <item quantity="other">%1$d mục, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Không thể lưu %d đính kèm</item>
+        <item quantity="other">Không thể lưu %d đính kèm</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="one">Hãy thử lại sau %d giây</item>
+        <item quantity="other">Hãy thử lại sau %d giây</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Trang %1$d/%2$d</item>
+        <item quantity="other">Trang %1$d/%2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d liên hệ</item>
+        <item quantity="other">%1$d liên hệ</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Sẽ xóa sau %d ngày</item>
+        <item quantity="other">Sẽ xóa sau %d ngày</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s tin nhắn sẽ bị xóa khỏi thiết bị này. Những tin nhắn đã xóa được giữ lại trong 30 ngày tại \"Xóa gần đây\".</item>
+        <item quantity="other">%s tin nhắn sẽ bị xóa khỏi thiết bị này. Những tin nhắn đã xóa được giữ lại trong 30 ngày tại \"Xóa gần đây\".</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Xóa %s tin nhắn?</item>
+        <item quantity="other">Xóa %s tin nhắn?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s cuộc trò chuyện sẽ bị xóa khỏi thiết bị này. Những cuộc trò chuyện đã xóa được giữ lại trong 30 ngày tại \"Xóa gần đây\".</item>
+        <item quantity="other">%s cuộc trò chuyện sẽ bị xóa khỏi thiết bị này. Những cuộc trò chuyện đã xóa được giữ lại trong 30 ngày tại \"Xóa gần đây\".</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Xóa %s cuộc trò chuyện?</item>
+        <item quantity="other">Xóa %s cuộc trò chuyện?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Khôi phục %d tin nhắn?</item>
+        <item quantity="other">Khôi phục %d tin nhắn?</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="one">Không thể thêm quá %d người nhận</item>
+        <item quantity="other">Không thể thêm quá %d người nhận</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s từ khóa</item>
+        <item quantity="other">%1$s từ khóa</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="one">Thêm tối đa %d người nhận</item>
+        <item quantity="other">Thêm tối đa %d người nhận</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">Đã chặn %1$d tin nhắn</item>
+        <item quantity="other">Đã chặn %1$d tin nhắn</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s chưa đọc]</item>
+        <item quantity="other">[%1$s chưa đọc]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Tin nhắn mới</item>
+        <item quantity="other">%d tin nhắn mới</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d phút</item>
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d cuộc trò chuyện</item>
+        <item quantity="other">%d cuộc trò chuyện</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d tin nhắn</item>
+        <item quantity="other">%d tin nhắn</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">Tìm thấy %1$d chatbot dịch vụ</item>
+        <item quantity="other">Tìm thấy %1$d chatbot dịch vụ</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Khôi phục %d cuộc trò chuyện?</item>
+        <item quantity="other">Khôi phục %d cuộc trò chuyện?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s cuộc trò chuyện sẽ bị xóa vĩnh viễn khỏi thiết bị này.</item>
+        <item quantity="other">%s cuộc trò chuyện sẽ bị xóa vĩnh viễn khỏi thiết bị này.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s tin nhắn sẽ bị xóa vĩnh viễn khỏi thiết bị này.</item>
+        <item quantity="other">%s tin nhắn sẽ bị xóa vĩnh viễn khỏi thiết bị này.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d tin nhắn]</item>
+        <item quantity="other">[%1$d tin nhắn]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d sự kiện</item>
+        <item quantity="other">%d sự kiện</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d liên hệ</item>
+        <item quantity="other">%d liên hệ</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d người tham gia</item>
+        <item quantity="other">%d người tham gia</item>
+    </plurals>
+</resources>

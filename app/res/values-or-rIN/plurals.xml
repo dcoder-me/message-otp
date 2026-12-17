@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d ଆଇଟମ୍, %2$s</item>
+        <item quantity="other">%1$d ଟା ଆଇଟମ୍, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d ସଂଲଗ୍ନ ସଞ୍ଚୟ କରିବାରେ ବିଫଳ</item>
+        <item quantity="other">%d ଟା ସଂଲଗ୍ନ ସଞ୍ଚୟ କରିବାରେ ବିଫଳ</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">ପୃଷ୍ଠା %2$d ର %1$d</item>
+        <item quantity="other">ପୃଷ୍ଠା %2$d ର %1$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d ସମ୍ପର୍କ</item>
+        <item quantity="other">%1$d ଟା ସମ୍ପର୍କ</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d ଦିନରେ ବିଲୋପ କରାହୋଇଯିବ</item>
+        <item quantity="other">%d ଦିନରେ ବିଲୋପ କରାହୋଇଯିବ</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">ଏହି ଡିଭାଇସ୍ ରୁ %s ମେସେଜ୍ ବିଲୋପ କରାହୋଇଯିବ। ବିଲୋପ ହୋଇଥିବା ମେସେଜ୍ ସମୂହ 30 ଦିନ ପାଇଁ \"ସାମ୍ପ୍ରତିକରେ ବିଲୋପିତ\" ରେ ରଖାଯାଏ।</item>
+        <item quantity="other">ଏହି ଡିଭାଇସ୍ ରୁ %s ଟା ମେସେଜ୍ ବିଲୋପ କରାହୋଇଯିବ। ବିଲୋପ ହୋଇଥିବା ମେସେଜ୍ ସମୂହ 30 ଦିନ ପାଇଁ \"ସାମ୍ପ୍ରତିକରେ ବିଲୋପିତ\" ରେ ରଖାଯାଏ।</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s ମେସେଜ୍ ସମୂହ ବିଲୋପ କରିବେ କି?</item>
+        <item quantity="other">%s ଟା ମେସେଜ୍ ବିଲୋପ କରିବେ କି?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">ଏହି ଡିଭାଇସ୍ ରୁ %s ବାର୍ତ୍ତା ବିଲୋପ କରାହୋଇଯିବ। ବିଲୋପ ହୋଇଥିବା ବାର୍ତ୍ତାଗୁଡ଼ିକ 30 ଦିନ ପାଇଁ \"ସାମ୍ପ୍ରତିକରେ ବିଲୋପିତ\" ରେ ରଖାଯାଏ।</item>
+        <item quantity="other">ଏହି ଡିଭାଇସ୍ ରୁ %s ଟା ମେସେଜ୍ ବିଲୋପ କରାହୋଇଯିବ। ବିଲୋପ ହୋଇଥିବା ମେସେଜ୍ ଗୁଡ଼ିକ 30 ଦିନ ପାଇଁ \"ସାମ୍ପ୍ରତିକରେ ବିଲୋପିତ\" ରେ ରଖାଯାଏ।</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s ବାର୍ତ୍ତାଳାପ ବିଲୋପ କରିବେ କି?</item>
+        <item quantity="other">%s ଟା ବାର୍ତ୍ତାଳାପ ବିଲୋପ କରିବେ କି?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d ମେସେଜ୍ ପୁନରୁଦ୍ଧାର କରିବେ କି?</item>
+        <item quantity="other">%d ଟା ମେସେଜ୍ ପୁନରୁଦ୍ଧାର କରିବେ କି?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s ମୂଳଶଦ୍ଦ</item>
+        <item quantity="other">%1$s ମୂଳଶଦ୍ଦଗୁଡିକ</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d ବାର୍ତ୍ତା ବ୍ଲକ୍ ହୋଇଯାଇଛି</item>
+        <item quantity="other">%1$d ବାର୍ତ୍ତା ବ୍ଲକ୍ ହୋଇଯାଇଛି</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s ଅପଠିତ]</item>
+        <item quantity="other">[%1$s ଅପଠିତ]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d ଟା ଚାଟ୍‌</item>
+        <item quantity="other">%d ଟା ଚାଟ୍</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d ମେସେଜ୍</item>
+        <item quantity="other">%d ଟା ମେସେଜ୍</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$dଟି ସେବା ଚ୍ୟାଟ୍‌ବଟ୍‌‌ ମିଳିଲା</item>
+        <item quantity="other">%1$dଟି ସେବା ଚ୍ୟାଟ୍‌ବଟ୍‌ ମିଳିଲା</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d ବାର୍ତ୍ତାଳାପ ପୁନରୁଦ୍ଧାର କରିବେ କି?</item>
+        <item quantity="other">%d ଟା ବାର୍ତ୍ତାଳାପ ପୁନରୁଦ୍ଧାର କରିବେ କି?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d ନୂତନ ବିଜ୍ଞପ୍ତି</item>
+        <item quantity="other">%d ନୂତନ ବିଜ୍ଞପ୍ତିଗୁଡ଼ିକ</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">ଏହି ଡିଭାଇସ୍ ରୁ %s ବାର୍ତ୍ତା ସ୍ଥାୟୀ ଭାବରେ ବିଲୋପ କରାହୋଇଯିବ।</item>
+        <item quantity="other">ଏହି ଡିଭାଇସ୍ ରୁ %s ଟା ବାର୍ତ୍ତା ସ୍ଥାୟୀ ଭାବରେ ବିଲୋପ କରାହୋଇଯିବ।</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">ଏହି ଡିଭାଇସ୍ ରୁ %s ମେସେଜ୍ ସ୍ଥାୟୀ ଭାବରେ ବିଲୋପ କରାହୋଇଯିବ।</item>
+        <item quantity="other">ଏହି ଡିଭାଇସ୍ ରୁ %s ଟା ମେସେଜ୍ ସ୍ଥାୟୀ ଭାବରେ ବିଲୋପ କରାହୋଇଯିବ।</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d ମେସେଜ୍‌]</item>
+        <item quantity="other">[%1$d ଟା ମେସେଜ୍]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d ଇଭେଣ୍ଟ୍</item>
+        <item quantity="other">%d ଟା ଇଭେଣ୍ଟ୍</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%dଟି ସମ୍ପର୍କ</item>
+        <item quantity="other">%dଟି ସମ୍ପର୍କ</item>
+    </plurals>
+</resources>

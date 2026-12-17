@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Neplatný kontakt</item>
+        <item quantity="few">Neplatné kontakty</item>
+        <item quantity="many">Neplatných kontaktů</item>
+        <item quantity="other">Neplatné kontakty</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Jedna příloha je připravena k odeslání</item>
+        <item quantity="few">%d přílohy připraveny k odeslání</item>
+        <item quantity="many">%d příloh připraveno k odeslání</item>
+        <item quantity="other">%d příloh je připraveno k odeslání</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d položka, %2$s</item>
+        <item quantity="few">%1$d položky, %2$s</item>
+        <item quantity="many">%1$d položek, %2$s</item>
+        <item quantity="other">Více položek (%1$d), %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Ukládání %d přílohy selhalo</item>
+        <item quantity="few">Ukládání %d příloh se nezdařilo</item>
+        <item quantity="many">Ukládání %d příloh se nezdařilo</item>
+        <item quantity="other">Ukládání %d příloh selhalo</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Strana %1$d / %2$d</item>
+        <item quantity="few">Strana %1$d / %2$d</item>
+        <item quantity="many">Strana %1$d / %2$d</item>
+        <item quantity="other">Strana %1$d / %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d kontakt</item>
+        <item quantity="few">%1$d kontakty</item>
+        <item quantity="many">%1$d kontaktů</item>
+        <item quantity="other">%1$d kontaktů</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Smazání za %d den</item>
+        <item quantity="few">Smazání za %d dny</item>
+        <item quantity="many">Smazání za %d dne</item>
+        <item quantity="other">Smazání za %d dní</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">Z tohoto zařízení bude smazána %s zpráva. Smazané zprávy se po dobu 30 dní uchovávají ve složce „Nedávno smazané“.</item>
+        <item quantity="few">Z tohoto zařízení budou smazány %s zprávy. Smazané zprávy se po dobu 30 dní uchovávají ve složce „Nedávno smazané“.</item>
+        <item quantity="many">Z tohoto zařízení bude smazáno %s zpráv. Smazané zprávy se po dobu 30 dní uchovávají ve složce „Nedávno smazané“.</item>
+        <item quantity="other">Z tohoto zařízení bude smazáno %s zpráv. Smazané zprávy se po dobu 30 dní uchovávají ve složce „Nedávno smazané“.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Smazat %s zprávu?</item>
+        <item quantity="few">Smazat %s zprávy?</item>
+        <item quantity="many">Smazat %s zpráv?</item>
+        <item quantity="other">Smazat %s zpráv?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">Z tohoto zařízení bude smazána %s konverzace. Smazané konverzace se po dobu 30 dní uchovávají ve složce „Nedávno smazané“.</item>
+        <item quantity="few">Z tohoto zařízení budou smazány %s konverzace. Smazané konverzace se po dobu 30 dní uchovávají ve složce „Nedávno smazané“.</item>
+        <item quantity="many">Z tohoto zařízení bude smazáno %s konverzací. Smazané konverzace se po dobu 30 dní uchovávají ve složce „Nedávno smazané“.</item>
+        <item quantity="other">Z tohoto zařízení bude smazáno %s konverzací. Smazané konverzace se po dobu 30 dní uchovávají ve složce „Nedávno smazané“.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Smazat %s konverzaci?</item>
+        <item quantity="few">Smazat %s konverzace?</item>
+        <item quantity="many">Smazat %s konverzací?</item>
+        <item quantity="other">Smazat %s konverzací?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Obnovit %d zprávu?</item>
+        <item quantity="few">Obnovit %d zprávy?</item>
+        <item quantity="many">Obnovit %d zpráv?</item>
+        <item quantity="other">Obnovit %d zpráv?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s klíčové slovo</item>
+        <item quantity="few">%1$s klíčová slova</item>
+        <item quantity="many">%1$s klíčových slov</item>
+        <item quantity="other">Klíčových slov: %1$s</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nové oznámení</item>
+        <item quantity="few">%d nová oznámení</item>
+        <item quantity="many">%d nového oznámení</item>
+        <item quantity="other">%d nových oznámení</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">Zablokována %1$d zpráva</item>
+        <item quantity="few">%1$d zprávy zablokovány</item>
+        <item quantity="many">%1$d zpráv zablokováno</item>
+        <item quantity="other">Zablokováno zpráv: %1$d</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s nepřečteno]</item>
+        <item quantity="few">[%1$s nepřečtené]</item>
+        <item quantity="many">[%1$s nepřečtených]</item>
+        <item quantity="other">[%1$s nepřečteno]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Nová zpráva</item>
+        <item quantity="few">%d nové zprávy</item>
+        <item quantity="many">%d nových zpráv</item>
+        <item quantity="other">%d nových zpráv</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d min</item>
+        <item quantity="few">%d min</item>
+        <item quantity="many">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d chatu</item>
+        <item quantity="few">%d chatů</item>
+        <item quantity="many">%d chatů</item>
+        <item quantity="other">%d chatů</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d zprávu</item>
+        <item quantity="few">%d zprávy</item>
+        <item quantity="many">%d zpráv</item>
+        <item quantity="other">%d zpráv</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">Nalezen %1$d servisní chatbot</item>
+        <item quantity="few">Nalezeny %1$d servisní chatboty</item>
+        <item quantity="many">Nalezeno %1$d servisních chatbotů</item>
+        <item quantity="other">Nalezeno %1$d servisních chatbotů</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Obnovit %d konverzaci?</item>
+        <item quantity="few">Obnovit %d konverzace?</item>
+        <item quantity="many">Obnovit %d konverzací?</item>
+        <item quantity="other">Obnovit %d konverzací?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d nové oznámení</item>
+        <item quantity="few">%d nová oznámení</item>
+        <item quantity="many">%d nových oznámení</item>
+        <item quantity="other">Nových oznámení: %d</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">Z tohoto zařízení bude trvale smazána %s konverzace.</item>
+        <item quantity="few">Z tohoto zařízení budou trvale smazány %s konverzace.</item>
+        <item quantity="many">Z tohoto zařízení bude trvale smazáno %s konverzací.</item>
+        <item quantity="other">Z tohoto zařízení bude trvale smazáno %s konverzací.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">Z tohoto zařízení bude trvale smazána %s zpráva.</item>
+        <item quantity="few">Z tohoto zařízení budou trvale smazány %s zprávy.</item>
+        <item quantity="many">Z tohoto zařízení bude trvale smazáno %s zpráv.</item>
+        <item quantity="other">Z tohoto zařízení bude trvale smazáno %s zpráv.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d zpráva]</item>
+        <item quantity="few">[%1$d zprávy]</item>
+        <item quantity="many">[%1$d zprávy]</item>
+        <item quantity="other">[%1$d zpráv]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d událost</item>
+        <item quantity="few">%d události</item>
+        <item quantity="many">%d událostí</item>
+        <item quantity="other">%d události</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kontakt</item>
+        <item quantity="few">%d kontakty</item>
+        <item quantity="many">%d kontaktů</item>
+        <item quantity="other">%d kontaktů</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d účastník</item>
+        <item quantity="few">%d účastníci</item>
+        <item quantity="many">%d účastníků</item>
+        <item quantity="other">%d účastníků</item>
+    </plurals>
+</resources>

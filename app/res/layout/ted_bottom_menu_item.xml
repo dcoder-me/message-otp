@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:tag="layout/ted_bottom_menu_item_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:paddingStart="@dimen/DP_5" android:paddingEnd="@dimen/DP_5">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/menu_icon" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/mms_dr_bottom_menu_more" />
+        <com.opos.smart.mms.interfaces.netmsg.message.view.ResizeCircleCOUILoadingButton android:textSize="@dimen/SP_15" android:textColor="?couiCommonPrimaryColor" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/menu_content" android:tag="binding_2" android:background="@null" android:visibility="visible" android:clickable="false" android:layout_width="wrap_content" android:layout_height="match_parent" android:minWidth="@dimen/DP_10" android:maxLines="1" android:maxEms="5" android:singleLine="true" app:loadingCircleRadius="@dimen/DP_2" app:loadingCircleSpacing="@dimen/DP_4" style="@style/couiTextHeadlineXS" />
+    </LinearLayout>
+</LinearLayout>

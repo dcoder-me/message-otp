@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d تۈر، %2$s</item>
+        <item quantity="other">%1$d تۈر، %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d دانە قوشۇمچە ھۆججەتنى ساقلىغىلى بولمىدى</item>
+        <item quantity="other">%d دانە قوشۇمچە ھۆججەتنى ساقلىغىلى بولمىدى</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="one">ئالدىنقى قېتىملىق بېيدوۋ سۈنئىي ھەمراھ ئۇلىنىشىغا يەنە %d سېكۇنت بار</item>
+        <item quantity="other">ئالدىنقى قېتىملىق بېيدوۋ سۈنئىي ھەمراھ ئۇلىنىشىغا يەنە %d سېكۇنت بار</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">%1$d - بەت، جەمئىي %2$d بەت</item>
+        <item quantity="other">%1$d - بەت، جەمئىي %2$d بەت</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d دانە</item>
+        <item quantity="other">%1$d دانە</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d كۈندىن كېيىن ئۆچۈرۈش</item>
+        <item quantity="other">%d كۈندىن كېيىن ئۆچۈرۈش</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s تال ئۇچۇر بۇ ئۈسكۈنىدىن ئۆچۈرۈلىدۇ، ئۆچۈرۈلگەندىن كېيىن «يېقىندا ئۆچۈرۈلگەنلىرى» دە 30 كۈن ساقلىنىدۇ</item>
+        <item quantity="other">%s تال ئۇچۇر بۇ ئۈسكۈنىدىن ئۆچۈرۈلىدۇ، ئۆچۈرۈلگەندىن كېيىن «يېقىندا ئۆچۈرۈلگەنلىرى» دە 30 كۈن ساقلىنىدۇ</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s دانە ئۇچۇرنى ئۆچۈرەمسىز؟</item>
+        <item quantity="other">%s دانە ئۇچۇرنى ئۆچۈرەمسىز؟</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s گۇرۇپپا دىيالوگ بۇ ئۈسكۈنىدىن ئۆچۈرۈلىدۇ، ئۆچۈرۈلگەندىن كېيىن «يېقىندا ئۆچۈرۈلگەنلىرى» دە 30 كۈن ساقلىنىدۇ</item>
+        <item quantity="other">%s گۇرۇپپا دىيالوگ بۇ ئۈسكۈنىدىن ئۆچۈرۈلىدۇ، ئۆچۈرۈلگەندىن كېيىن «يېقىندا ئۆچۈرۈلگەنلىرى» دە 30 كۈن ساقلىنىدۇ</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s گۇرۇپپا دىيالوگنى ئۆچۈرەمسىز؟</item>
+        <item quantity="other">%s گۇرۇپپا دىيالوگنى ئۆچۈرەمسىز؟</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d دانە ئۇچۇرنى ئەسلىگە كەلتۈرەمسىز؟</item>
+        <item quantity="other">%d دانە ئۇچۇرنى ئەسلىگە كەلتۈرەمسىز؟</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="one">ئەڭ كۆپ بولغاندا %d تاپشۇرۇۋالغۇچىغا تەڭ يوللىغىلى بولىدۇ</item>
+        <item quantity="other">ئەڭ كۆپ بولغاندا %d تاپشۇرۇۋالغۇچىغا تەڭ يوللىغىلى بولىدۇ</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">‪‎%1$s‬ دانە ئاچقۇچلۇق سۆز</item>
+        <item quantity="other">‪‎%1$s‬ دانە ئاچقۇچلۇق سۆز</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="one">ئەڭ كۆپ بولغاندا %d تاپشۇرۇۋالغۇچى</item>
+        <item quantity="other">ئەڭ كۆپ بولغاندا %d تاپشۇرۇۋالغۇچى</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d دانە ئۇچۇرنى توستى</item>
+        <item quantity="other">%1$d دانە ئۇچۇرنى توستى</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">⁦‪‎%1$s‬⁩ تال</item>
+        <item quantity="other">⁦‪‎%1$s‬⁩ تال</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d دىئالوگ</item>
+        <item quantity="other">%d دىئالوگ</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d پارچە ئۇچۇر</item>
+        <item quantity="other">%d پارچە ئۇچۇر</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d ئەپ نومۇرى تېپىلدى</item>
+        <item quantity="other">%1$d ئەپ نومۇرى تېپىلدى</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d گۇرۇپپا دىيالوگنى ئەسلىگە كەلتۈرەمسىز؟</item>
+        <item quantity="other">%d گۇرۇپپا دىيالوگنى ئەسلىگە كەلتۈرەمسىز؟</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d تال يېڭى ئۇقتۇرۇش بار</item>
+        <item quantity="other">%d تال يېڭى ئۇقتۇرۇش بار</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s گۇرۇپپا دىيالوگ بۇ ئۈسكۈنىدىن تەلتۆكۈس ئۆچۈرۈلىدۇ</item>
+        <item quantity="other">%s گۇرۇپپا دىيالوگ بۇ ئۈسكۈنىدىن تەلتۆكۈس ئۆچۈرۈلىدۇ</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s دانە ئۇچۇر بۇ ئۈسكۈنىدىن تەلتۆكۈس ئۆچۈرۈلىدۇ</item>
+        <item quantity="other">%s دانە ئۇچۇر بۇ ئۈسكۈنىدىن تەلتۆكۈس ئۆچۈرۈلىدۇ</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d تال]</item>
+        <item quantity="other">[%1$d تال]</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d نەپەر ئالاقىداش</item>
+        <item quantity="other">%d نەپەر ئالاقىداش</item>
+    </plurals>
+</resources>

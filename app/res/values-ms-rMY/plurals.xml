@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d item, %2$s</item>
+        <item quantity="other">%1$d item, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Gagal menyimpan %d lampiran</item>
+        <item quantity="other">Gagal menyimpan %d lampiran</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="one">Cuba lagi dalam masa %d saat</item>
+        <item quantity="other">Cuba lagi dalam masa %d saat</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Halaman %1$d daripada %2$d</item>
+        <item quantity="other">Halaman %1$d daripada %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d kenalan</item>
+        <item quantity="other">%1$d kenalan</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Memadam dalam %d hari</item>
+        <item quantity="other">Memadam dalam %d hari</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s mesej akan dipadamkan daripada peranti ini. Mesej yang dipadamkan akan disimpan dalam \"Baru dipadam\" selama 30 hari.</item>
+        <item quantity="other">%s mesej akan dipadamkan daripada peranti ini. Mesej yang dipadamkan akan disimpan dalam \"Baru dipadam\" selama 30 hari.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Padam %s mesej?</item>
+        <item quantity="other">Padam %s mesej?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s perbualan akan dipadamkan daripada peranti ini. Perbualan yang dipadamkan akan disimpan dalam \"Baru dipadam\" selama 30 hari.</item>
+        <item quantity="other">%s perbualan akan dipadamkan daripada peranti ini. Perbualan yang dipadamkan akan disimpan dalam \"Baru dipadam\" selama 30 hari.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Padamkan %s perbualan?</item>
+        <item quantity="other">Padamkan %s perbualan?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Pulihkan %d mesej?</item>
+        <item quantity="other">Dapatkan semula %d mesej?</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="one">Tidak boleh menambah lebih daripada %d penerima</item>
+        <item quantity="other">Tidak boleh menambah lebih daripada %d penerima</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s kata kunci</item>
+        <item quantity="other">%1$s kata kunci</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="one">Tambahkan sehingga %d penerima</item>
+        <item quantity="other">Tambahkan sehingga %d penerima</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d mesej disekat</item>
+        <item quantity="other">%1$d mesej disekat</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s Unit]</item>
+        <item quantity="other">[%1$s Unit]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d sembang</item>
+        <item quantity="other">%d sembang</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d mesej</item>
+        <item quantity="other">%d mesej</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d chatbot perkhidmatan ditemui</item>
+        <item quantity="other">%1$d chatbot perkhidmatan ditemui</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Pulihkan %d perbualan?</item>
+        <item quantity="other">Pulihkan %d perbualan?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d pemberitahuan baharu</item>
+        <item quantity="other">%d pemberitahuan baharu</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s perbualan akan dipadamkan daripada peranti ini secara kekal.</item>
+        <item quantity="other">%s perbualan akan dipadamkan daripada peranti ini secara kekal.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s mesej suara akan dipadamkan secara kekal daripada peranti ini.</item>
+        <item quantity="other">%s mesej suara akan dipadamkan secara kekal daripada peranti ini.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d mesej]</item>
+        <item quantity="other">[%1$d mesej]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d peristiwa</item>
+        <item quantity="other">%d peristiwa</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kenalan</item>
+        <item quantity="other">%d kenalan</item>
+    </plurals>
+</resources>

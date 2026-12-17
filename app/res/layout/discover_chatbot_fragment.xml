@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/discover_chatbot_fragment_0" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/BackgroundNullStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.mms.foundation.libui.widget.bounce.PullRefreshLayout android:id="@id/lay_pull_refresh" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/category_top_padding" app:listViewLayout="@layout/lay_percent_width_recycler_view" />
+    <com.oplus.mms.foundation.libui.widget.ListEmptyView android:id="@id/empty_view" android:tag="binding_2" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

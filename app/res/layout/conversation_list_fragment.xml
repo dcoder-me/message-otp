@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.mms.widget.CustomCoordinatorLayout android:id="@id/coordinator" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" android:splitMotionEvents="false" android:importantForAccessibility="no"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/conversation_list_content" />
+    <include layout="@layout/conv_list_floating_button" />
+</com.oplus.mms.widget.CustomCoordinatorLayout>

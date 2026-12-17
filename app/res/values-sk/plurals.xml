@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Neplatný kontakt</item>
+        <item quantity="few">Neplatné kontakty</item>
+        <item quantity="many">Neplatné kontakty</item>
+        <item quantity="other">Neplatné kontakty</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Jedna príloha je pripravená na odoslanie</item>
+        <item quantity="few">%d prílohy sú pripravené na odoslanie</item>
+        <item quantity="many">%d prílohy je pripravenej na odoslanie</item>
+        <item quantity="other">%d príloh je pripravených na odoslanie</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Nepodarilo sa uložiť %d prílohu</item>
+        <item quantity="few">Nepodarilo sa uložiť %d prílohy</item>
+        <item quantity="many">Nepodarilo sa uložiť %d prílohy</item>
+        <item quantity="other">Nepodarilo sa uložiť %d príloh</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nové upozornenie</item>
+        <item quantity="few">%d nové upozornenia</item>
+        <item quantity="many">%d new notifications</item>
+        <item quantity="other">%d nových upozornení</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Nová správa</item>
+        <item quantity="few">%d nové správy</item>
+        <item quantity="many">%d novej správy</item>
+        <item quantity="other">%d nových správ</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d min</item>
+        <item quantity="few">%d min</item>
+        <item quantity="many">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kontakt</item>
+        <item quantity="few">%d kontakty</item>
+        <item quantity="many">%d kontaktu</item>
+        <item quantity="other">%d kontaktov</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d účastník</item>
+        <item quantity="few">%d účastníci</item>
+        <item quantity="many">%d účastníka</item>
+        <item quantity="other">%d účastníkov</item>
+    </plurals>
+</resources>

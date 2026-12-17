@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d kohde, %2$s</item>
+        <item quantity="other">%1$d kohdetta, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d liitteen tallennus epäonnistui</item>
+        <item quantity="other">%d liitteen tallennus epäonnistui</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Sivu %1$d/%2$d</item>
+        <item quantity="other">Sivu %1$d/%2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d yhteystieto</item>
+        <item quantity="other">%1$d yhteystietoa</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Poistetaan %d päivän kuluttua</item>
+        <item quantity="other">Poistetaan %d päivän kuluttua</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s viesti poistetaan tästä laitteesta. Poistettuja viestejä säilytetään Äskettäin poistetut -kansiossa 30 päivää.</item>
+        <item quantity="other">%s viestiä poistetaan tästä laitteesta. Poistettuja viestejä säilytetään Äskettäin poistetut -kansiossa 30 päivää.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Poistetaanko %s viesti?</item>
+        <item quantity="other">Poistetaanko %s viestiä?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s keskustelu poistetaan tästä laitteesta. Poistettuja keskusteluja säilytetään Äskettäin poistetut -kansiossa 30 päivää.</item>
+        <item quantity="other">%s keskustelua poistetaan tästä laitteesta. Poistettuja keskusteluja säilytetään Äskettäin poistetut -kansiossa 30 päivää.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Poistetaanko %s keskustelu?</item>
+        <item quantity="other">Poistetaanko %s keskustelua?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Palautetaanko %d viesti?</item>
+        <item quantity="other">Palautetaanko %d viestiä?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s avainsana</item>
+        <item quantity="other">%1$s avainsanaa</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d viesti estetty</item>
+        <item quantity="other">%1$d viestiä estetty</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s lukematta]</item>
+        <item quantity="other">[%1$s lukematta]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d keskustelusta</item>
+        <item quantity="other">%d keskustelua</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d viestistä</item>
+        <item quantity="other">%d viestiä</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d palvelukeskustelubotti löytyi</item>
+        <item quantity="other">%1$d palvelukeskustelubottia löytyi</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Palautetaanko %d keskustelu?</item>
+        <item quantity="other">Palautetaanko %d keskustelua?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d uusi ilmoitus</item>
+        <item quantity="other">%d uutta ilmoitusta</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s keskustelu poistetaan pysyvästi tästä laitteesta.</item>
+        <item quantity="other">%s keskustelua poistetaan pysyvästi tästä laitteesta.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s viesti poistetaan pysyvästi tästä laitteesta.</item>
+        <item quantity="other">%s viestiä poistetaan pysyvästi tästä laitteesta.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d viesti]</item>
+        <item quantity="other">[%1$d viestiä]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d tapahtuma</item>
+        <item quantity="other">%d tapahtumaa</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d yhteystieto</item>
+        <item quantity="other">%d yhteystietoa</item>
+    </plurals>
+</resources>

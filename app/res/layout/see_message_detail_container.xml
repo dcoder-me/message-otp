@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/see_message_detail_container" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/divider_line" android:layout_marginStart="@dimen/message_text_left_right_padding" android:layout_marginEnd="@dimen/message_text_left_right_padding" style="@style/TitleDividerStyleConversationList" />
+    <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:gravity="start" android:id="@id/see_message_detail" android:background="@drawable/mms_bg_ripple_bottom_round_corner" android:paddingTop="@dimen/DP_16" android:paddingBottom="@dimen/DP_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/see_message_detail" android:lines="1" android:contentDescription="@string/see_message_detail" android:fontFamily="sans-serif-medium" android:textAlignment="viewStart" android:paddingHorizontal="@dimen/DP_16" style="@style/LargeTextWithMaskStyle" />
+</LinearLayout>

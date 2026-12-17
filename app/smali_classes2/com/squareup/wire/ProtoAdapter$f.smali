@@ -1,0 +1,413 @@
+.class Lcom/squareup/wire/ProtoAdapter$f;
+.super Lcom/squareup/wire/ProtoAdapter;
+.source "ProtoAdapter.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/squareup/wire/ProtoAdapter;->createRepeated()Lcom/squareup/wire/ProtoAdapter;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/squareup/wire/ProtoAdapter<",
+        "Ljava/util/List<",
+        "TE;>;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lcom/squareup/wire/ProtoAdapter;
+
+
+# direct methods
+.method constructor <init>(Lcom/squareup/wire/ProtoAdapter;Lcom/squareup/wire/FieldEncoding;Ljava/lang/Class;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/squareup/wire/ProtoAdapter$f;->a:Lcom/squareup/wire/ProtoAdapter;
+
+    .line 2
+    .line 3
+    invoke-direct {p0, p2, p3}, Lcom/squareup/wire/ProtoAdapter;-><init>(Lcom/squareup/wire/FieldEncoding;Ljava/lang/Class;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/squareup/wire/c;)Ljava/util/List;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/squareup/wire/c;",
+            ")",
+            "Ljava/util/List<",
+            "TE;>;"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 1
+    iget-object p0, p0, Lcom/squareup/wire/ProtoAdapter$f;->a:Lcom/squareup/wire/ProtoAdapter;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Lcom/squareup/wire/ProtoAdapter;->decode(Lcom/squareup/wire/c;)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-static {p0}, Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    return-object p0
+.end method
+
+.method public b(Lcom/squareup/wire/d;Ljava/util/List;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/squareup/wire/d;",
+            "Ljava/util/List<",
+            "TE;>;)V"
+        }
+    .end annotation
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Repeated values can only be encoded with a tag."
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public c(Lcom/squareup/wire/d;ILjava/util/List;)V
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/squareup/wire/d;",
+            "I",
+            "Ljava/util/List<",
+            "TE;>;)V"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 1
+    invoke-interface {p3}, Ljava/util/List;->size()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    :goto_0
+    if-ge v1, v0, :cond_0
+
+    .line 7
+    .line 8
+    iget-object v2, p0, Lcom/squareup/wire/ProtoAdapter$f;->a:Lcom/squareup/wire/ProtoAdapter;
+
+    .line 9
+    .line 10
+    invoke-interface {p3, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v3
+
+    .line 14
+    invoke-virtual {v2, p1, p2, v3}, Lcom/squareup/wire/ProtoAdapter;->encodeWithTag(Lcom/squareup/wire/d;ILjava/lang/Object;)V
+
+    .line 15
+    .line 16
+    .line 17
+    add-int/lit8 v1, v1, 0x1
+
+    .line 18
+    .line 19
+    goto :goto_0
+
+    .line 20
+    :cond_0
+    return-void
+.end method
+
+.method public d(Ljava/util/List;)I
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "TE;>;)I"
+        }
+    .end annotation
+
+    .line 1
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string p1, "Repeated values can only be sized with a tag."
+
+    .line 4
+    .line 5
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public bridge synthetic decode(Lcom/squareup/wire/c;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0, p1}, Lcom/squareup/wire/ProtoAdapter$f;->a(Lcom/squareup/wire/c;)Ljava/util/List;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public e(ILjava/util/List;)I
+    .locals 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(I",
+            "Ljava/util/List<",
+            "TE;>;)I"
+        }
+    .end annotation
+
+    .line 1
+    invoke-interface {p2}, Ljava/util/List;->size()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    move v2, v1
+
+    .line 7
+    :goto_0
+    if-ge v1, v0, :cond_0
+
+    .line 8
+    .line 9
+    iget-object v3, p0, Lcom/squareup/wire/ProtoAdapter$f;->a:Lcom/squareup/wire/ProtoAdapter;
+
+    .line 10
+    .line 11
+    invoke-interface {p2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v4
+
+    .line 15
+    invoke-virtual {v3, p1, v4}, Lcom/squareup/wire/ProtoAdapter;->encodedSizeWithTag(ILjava/lang/Object;)I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v3
+
+    .line 19
+    add-int/2addr v2, v3
+
+    .line 20
+    add-int/lit8 v1, v1, 0x1
+
+    .line 21
+    .line 22
+    goto :goto_0
+
+    .line 23
+    :cond_0
+    return v2
+.end method
+
+.method public bridge synthetic encode(Lcom/squareup/wire/d;Ljava/lang/Object;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 1
+    check-cast p2, Ljava/util/List;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2}, Lcom/squareup/wire/ProtoAdapter$f;->b(Lcom/squareup/wire/d;Ljava/util/List;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public bridge synthetic encodeWithTag(Lcom/squareup/wire/d;ILjava/lang/Object;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    .line 1
+    check-cast p3, Ljava/util/List;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2, p3}, Lcom/squareup/wire/ProtoAdapter$f;->c(Lcom/squareup/wire/d;ILjava/util/List;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public bridge synthetic encodedSize(Ljava/lang/Object;)I
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/util/List;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Lcom/squareup/wire/ProtoAdapter$f;->d(Ljava/util/List;)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public bridge synthetic encodedSizeWithTag(ILjava/lang/Object;)I
+    .locals 0
+
+    .line 1
+    check-cast p2, Ljava/util/List;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2}, Lcom/squareup/wire/ProtoAdapter$f;->e(ILjava/util/List;)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p0
+
+    .line 7
+    return p0
+.end method
+
+.method public f(Ljava/util/List;)Ljava/util/List;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "TE;>;)",
+            "Ljava/util/List<",
+            "TE;>;"
+        }
+    .end annotation
+
+    .line 1
+    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public bridge synthetic redact(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/util/List;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Lcom/squareup/wire/ProtoAdapter$f;->f(Ljava/util/List;)Ljava/util/List;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method

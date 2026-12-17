@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Contatto non valido</item>
+        <item quantity="other">Contatti non validi</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Un allegato pronto da inviare</item>
+        <item quantity="other">%d allegati pronti da inviare</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d elemento, %2$s</item>
+        <item quantity="other">%1$d elementi, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Salvataggio di %d allegato non riuscito</item>
+        <item quantity="other">Salvataggio di %d allegati non riuscito</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="one">Ritenta tra %d secondo</item>
+        <item quantity="other">Ritenta tra %d secondi</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Pagina %1$d di %2$d</item>
+        <item quantity="other">Pagina %1$d di %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d contatto</item>
+        <item quantity="other">%1$d contatti</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Eliminazione fra %d giorno</item>
+        <item quantity="other">Eliminazione fra %d giorni</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s messaggio verrà eliminato da questo dispositivo. I messaggi eliminati vengono conservati in \"Eliminati di recente\" per 30 giorni.</item>
+        <item quantity="other">%s messaggi verranno eliminati da questo dispositivo. I messaggi eliminati vengono conservati in \"Eliminati di recente\" per 30 giorni.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Eliminare %s messaggio?</item>
+        <item quantity="other">Eliminare %s messaggi?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s conversazione verrà eliminata da questo dispositivo. Le conversazioni eliminate vengono conservate in \"Eliminati di recente\" per 30 giorni.</item>
+        <item quantity="other">%s conversazioni verranno eliminate da questo dispositivo. Le conversazioni eliminate vengono conservate in \"Eliminati di recente\" per 30 giorni.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Eliminare %s conversazione?</item>
+        <item quantity="other">Eliminare %s conversazioni?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Recuperare %d messaggio?</item>
+        <item quantity="other">Recuperare %d messaggi?</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="one">Non è possibile aggiungere più di %d destinatario</item>
+        <item quantity="other">Non è possibile aggiungere più di %d destinatari</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s parola chiave</item>
+        <item quantity="other">%1$s parole chiave</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="one">Aggiungi fino a %d destinatario</item>
+        <item quantity="other">Aggiungi fino a %d destinatari</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nuova notifica</item>
+        <item quantity="other">%d nuove notifiche</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d messaggio bloccato</item>
+        <item quantity="other">%1$d messaggi bloccati</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s non letto]</item>
+        <item quantity="other">[%1$s non letto]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Nuovo messaggio</item>
+        <item quantity="other">%d nuovi messaggi</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d chat</item>
+        <item quantity="other">%d chat</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d messaggio</item>
+        <item quantity="other">%d messaggi</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d chatbot di assistenza trovato</item>
+        <item quantity="other">%1$d chatbot di assistenza trovati</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Recuperare %d conversazione?</item>
+        <item quantity="other">Recuperare %d conversazioni?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d nuova notifica</item>
+        <item quantity="other">%d nuove notifiche</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s conversazione verrà eliminata permanentemente da questo dispositivo.</item>
+        <item quantity="other">%s conversazioni verranno eliminate permanentemente da questo dispositivo.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s messaggio verrà eliminato permanentemente da questo dispositivo.</item>
+        <item quantity="other">%s messaggi verranno eliminati permanentemente da questo dispositivo.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d messaggio]</item>
+        <item quantity="other">[%1$d messaggi]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d evento</item>
+        <item quantity="other">%d eventi</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d contatto</item>
+        <item quantity="other">%d contatti</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d participante</item>
+        <item quantity="other">%d partecipanti</item>
+    </plurals>
+</resources>

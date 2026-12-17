@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/appBarLayout" layout="@layout/appbar_with_divider_layout" />
+    <com.coui.appcompat.grid.COUIPercentWidthFrameLayout android:id="@id/fl_content" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="match_parent" app:gridNumber="@integer/grid_guide_column_preference" app:paddingSize="small">
+        <com.oplus.mms.foundation.libui.widget.ListEmptyView android:id="@id/empty_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.oplus.mms.foundation.libui.widget.ListEmptyView android:layout_gravity="center" android:orientation="vertical" android:id="@id/ll_error_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.oplus.mms.business.netmessage.theme.NetMsgScrollView android:gravity="center" android:id="@id/scrollView" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true" />
+    </com.coui.appcompat.grid.COUIPercentWidthFrameLayout>
+</LinearLayout>

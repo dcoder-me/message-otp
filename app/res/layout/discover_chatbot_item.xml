@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center_vertical" android:id="@id/base_item" android:tag="layout/discover_chatbot_item_0" android:background="?android:selectableItemBackground" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/yellowpage_recommend_item_height" android:paddingStart="@dimen/common_margin" android:paddingEnd="@dimen/common_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_discover_chatbot_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/yellowpage_recommend_item_height" android:layout_weight="0.6" android:layout_centerVertical="true">
+        <com.coui.appcompat.imageview.COUIRoundImageView android:layout_gravity="center_vertical" android:tag="binding_1" android:layout_width="@dimen/yellowpage_recommend_item_logo_size" android:layout_height="@dimen/yellowpage_recommend_item_logo_size" android:src="@drawable/rcs_ic_default_chatbot_logo" android:scaleType="centerCrop" android:layout_marginEnd="@dimen/DP_16" app:couiBorderRadius="@dimen/oplus_round_image_user_face_radius" style="@style/ContactIconTypeStyle" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:ellipsize="end" android:tag="binding_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" style="@style/LargeTextStyle" />
+            <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/DP_2">
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/SP_10" android:textColor="?couiColorContainerTheme" android:ellipsize="end" android:tag="binding_3" android:background="@drawable/mms_bg_yellowpage_recommend_item_des_shape" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+                    <TextView android:textSize="@dimen/SP_10" android:textColor="?couiColorContainerTheme" android:ellipsize="end" android:tag="binding_4" android:background="@drawable/mms_bg_yellowpage_recommend_item_des_shape" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="@dimen/DP_6" />
+                    <TextView android:textSize="@dimen/SP_10" android:textColor="?couiColorContainerTheme" android:ellipsize="end" android:tag="binding_5" android:background="@drawable/mms_bg_yellowpage_recommend_item_des_shape" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="@dimen/DP_6" />
+                </LinearLayout>
+                <TextView android:ellipsize="end" android:tag="binding_6" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" style="@style/SmallTextStyle" />
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <View android:id="@id/bl_discover_chatbot_divider_line" android:layout_width="match_parent" android:layout_alignBottom="@id/ll_discover_chatbot_item" android:layout_marginStart="@dimen/DP_52" style="@style/ListDividerLineStyle" />
+</RelativeLayout>

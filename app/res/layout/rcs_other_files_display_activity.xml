@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center" android:id="@id/content" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/appbar_with_divider_layout" />
+    <RelativeLayout android:id="@id/display_layout" android:layout_width="match_parent" android:layout_height="?android:listPreferredItemHeight" android:minHeight="?android:listPreferredItemHeight" android:layout_below="@id/appBarLayout" android:paddingStart="@dimen/content_left_right_distance" android:paddingEnd="@dimen/content_left_right_distance">
+        <ImageView android:id="@id/avatar" android:layout_width="@dimen/DP_36" android:layout_height="@dimen/DP_36" android:src="@drawable/rcs_ic_file" android:scaleType="fitXY" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/SP_15" android:ellipsize="end" android:gravity="bottom" android:id="@id/from" android:layout_width="wrap_content" android:layout_height="32.0dp" android:singleLine="true" android:layout_alignParentTop="true" android:layout_alignWithParentIfMissing="true" android:paddingEnd="@dimen/content_left_right_distance" android:layout_marginStart="@dimen/DP_12" android:layout_marginEnd="11.0dp" android:layout_toEndOf="@id/avatar" style="@style/LargeTextStyle" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/SP_12" android:textColor="@color/coui_preference_secondary_text_color" android:ellipsize="end" android:gravity="top" android:id="@id/subject" android:layout_width="wrap_content" android:layout_height="28.0dp" android:singleLine="true" android:layout_below="@id/from" android:layout_alignWithParentIfMissing="true" android:paddingEnd="@dimen/content_left_right_distance" android:layout_marginStart="@dimen/DP_12" android:layout_marginEnd="34.0dp" android:layout_toEndOf="@id/avatar" />
+        <ImageView android:background="@drawable/coui_divider_horizontal_without_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</RelativeLayout>

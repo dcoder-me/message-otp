@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/mms_dr_tab_message" android:id="@id/action_tab_message" android:title="@string/tab_title_message" android:checkable="true" />
+    <item android:icon="@drawable/mms_dr_tab_notification" android:id="@id/action_tab_notification" android:checked="true" android:title="@string/tab_title_notification" android:checkable="true" />
+</menu>

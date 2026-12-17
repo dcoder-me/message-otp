@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.edittext.COUICardMultiInputView android:id="@id/et_tip_off_description" android:layout_width="match_parent" android:layout_height="wrap_content" app:couiEnableInputCount="true" app:couiHint="@string/ted_hint_tipoff_description" app:couiInputMaxCount="100"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/item_layout" android:tag="layout/sms_export_push_item_single_horizontal_button_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/first_button" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/DP_24" android:layout_marginBottom="@dimen/DP_20" android:layout_weight="1.0" android:layout_marginStart="@dimen/DP_20" android:layout_marginEnd="@dimen/DP_6">
+            <com.coui.appcompat.button.COUIButton android:textAppearance="@style/couiTextButtonM" android:textSize="@dimen/SP_14" android:textColor="@color/coui_color_white" android:ellipsize="end" android:gravity="center" android:id="@id/first_button_text" android:tag="binding_1" android:padding="0.0dp" android:layout_width="match_parent" android:layout_height="@dimen/DP_34" style="@style/MmsDefaultButtonStyle" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/second_button" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/DP_24" android:layout_marginBottom="@dimen/DP_20" android:layout_weight="1.0" android:layout_marginStart="@dimen/DP_6" android:layout_marginEnd="@dimen/DP_20">
+            <com.coui.appcompat.button.COUIButton android:textAppearance="@style/couiTextButtonM" android:textSize="@dimen/SP_14" android:textColor="@color/coui_color_white" android:ellipsize="end" android:gravity="center" android:id="@id/second_button_text" android:tag="binding_2" android:padding="0.0dp" android:layout_width="match_parent" android:layout_height="@dimen/DP_34" style="@style/MmsDefaultButtonStyle" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

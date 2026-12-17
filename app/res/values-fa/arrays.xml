@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="compose_add_contact">
+        <item>متن</item>
+        <item>vCard</item>
+    </string-array>
+    <string-array name="country_code_list">
+        <item>阿尔巴尼亚+355+AL</item>
+        <item>阿尔及利亚+213+DZ</item>
+        <item>阿富汗+93+AF</item>
+        <item>阿根廷+54+AR</item>
+        <item>阿拉伯联合酋长国+971+AE</item>
+        <item>阿鲁巴+297+AW</item>
+        <item>阿曼+968+OM</item>
+        <item>阿塞拜疆+994+AZ</item>
+        <item>埃及+20+EG</item>
+        <item>埃塞俄比亚+251+ET</item>
+        <item>爱尔兰+353+IE</item>
+        <item>爱沙尼亚+372+EE</item>
+        <item>安道尔+376+AD</item>
+        <item>安哥拉+244+AO</item>
+        <item>安圭拉+1264+AI</item>
+        <item>安提瓜和巴布达+1268+AG</item>
+        <item>奥地利+43+AT</item>
+        <item>奥兰群岛+35818+AX</item>
+        <item>澳大利亚+61+AU</item>
+        <item>澳门（中国）+853+MO</item>
+        <item>巴巴多斯+1246+BB</item>
+        <item>巴布亚新几内亚+675+PG</item>
+        <item>巴哈马+1242+BS</item>
+        <item>巴基斯坦+92+PK</item>
+        <item>巴拉圭+595+PY</item>
+        <item>巴勒斯坦领土+970+PS</item>
+        <item>巴林+973+BH</item>
+        <item>巴拿马+507+PA</item>
+        <item>巴西+55+BR</item>
+        <item>白俄罗斯+375+BY</item>
+        <item>百慕大+1441+BM</item>
+        <item>保加利亚+359+BG</item>
+        <item>北马里亚纳群岛+1670+MP</item>
+        <item>北马其顿+389+MK</item>
+        <item>贝宁+229+BJ</item>
+        <item>比利时+32+BE</item>
+        <item>冰岛+354+IS</item>
+        <item>波多黎各+1787+PR</item>
+        <item>波兰+48+PL</item>
+        <item>波斯尼亚和黑塞哥维纳+387+BA</item>
+        <item>玻利维亚+591+BO</item>
+        <item>伯利兹+501+BZ</item>
+        <item>博茨瓦纳+267+BW</item>
+        <item>不丹+975+BT</item>
+        <item>布基纳法索+226+BF</item>
+        <item>布隆迪+257+BI</item>
+        <item>朝鲜+850+KP</item>
+        <item>赤道几内亚+240+GQ</item>
+        <item>丹麦+45+DK</item>
+        <item>德国+49+DE</item>
+        <item>东帝汶+670+TL</item>
+        <item>多哥+228+TG</item>
+        <item>多米尼加共和国+1890+DO</item>
+        <item>多米尼克+1767+DM</item>
+        <item>俄罗斯+7+RU</item>
+        <item>厄瓜多尔+593+EC</item>
+        <item>厄立特里亚+291+ER</item>
+        <item>法国+33+FR</item>
+        <item>法罗群岛+298+FO</item>
+        <item>法属波利尼西亚+689+PF</item>
+        <item>法属圭亚那+594+GF</item>
+        <item>法属圣马丁+590+MF</item>
+        <item>菲律宾+63+PH</item>
+        <item>斐济+679+FJ</item>
+        <item>芬兰+358+FI</item>
+        <item>佛得角+238+CV</item>
+        <item>冈比亚+220+GM</item>
+        <item>刚果（布）+242+CG</item>
+        <item>刚果（金）+243+CD</item>
+        <item>哥伦比亚+57+CO</item>
+        <item>哥斯达黎加+506+CR</item>
+        <item>格林纳达+1473+GD</item>
+        <item>格鲁吉亚+995+GE</item>
+        <item>根西岛+441481+GG</item>
+        <item>古巴+53+CU</item>
+        <item>瓜德罗普+590+GP</item>
+        <item>关岛+1671+GU</item>
+        <item>圭亚那+592+GY</item>
+        <item>哈萨克斯坦+7+KZ</item>
+        <item>海地+509+HT</item>
+        <item>韩国+82+KR</item>
+        <item>荷兰+31+NL</item>
+        <item>荷属加勒比区+599+BQ</item>
+        <item>荷属圣马丁+721+SX</item>
+        <item>黑山+382+ME</item>
+        <item>洪都拉斯+504+HN</item>
+        <item>基里巴斯+686+KI</item>
+        <item>吉布提+253+DJ</item>
+        <item>吉尔吉斯斯坦+996+KG</item>
+        <item>几内亚+224+GN</item>
+        <item>几内亚比绍+245+GW</item>
+        <item>加拿大+1+CA</item>
+        <item>加纳+233+GH</item>
+        <item>加纳利群岛+34+IC</item>
+        <item>加蓬+241+GA</item>
+        <item>柬埔寨+855+KH</item>
+        <item>捷克+420+CZ</item>
+        <item>津巴布韦+263+ZW</item>
+        <item>喀麦隆+237+CM</item>
+        <item>卡塔尔+974+QA</item>
+        <item>开曼群岛+1345+KY</item>
+        <item>科科斯（基林）群岛+61891+CC</item>
+        <item>科摩罗+269+KM</item>
+        <item>科特迪瓦+225+CI</item>
+        <item>科威特+965+KW</item>
+        <item>克罗地亚+385+HR</item>
+        <item>肯尼亚+254+KE</item>
+        <item>库克群岛+682+CK</item>
+        <item>库拉索+5999+AN</item>
+        <item>拉脱维亚+371+LV</item>
+        <item>莱索托+266+LS</item>
+        <item>老挝+856+LA</item>
+        <item>黎巴嫩+961+LB</item>
+        <item>立陶宛+370+LT</item>
+        <item>利比里亚+231+LR</item>
+        <item>利比亚+218+LY</item>
+        <item>列支敦士登+423+LI</item>
+        <item>留尼汪+262+RE</item>
+        <item>卢森堡+352+LU</item>
+        <item>卢旺达+250+RW</item>
+        <item>罗马尼亚+40+RO</item>
+        <item>马达加斯加+261+MG</item>
+        <item>马恩岛+441624+IM</item>
+        <item>马尔代夫+960+MV</item>
+        <item>马耳他+356+MT</item>
+        <item>马拉维+265+MW</item>
+        <item>马来西亚+60+MY</item>
+        <item>马里+223+ML</item>
+        <item>马绍尔群岛+692+MH</item>
+        <item>马提尼克+596+MQ</item>
+        <item>毛里求斯+230+MU</item>
+        <item>毛里塔尼亚+222+MR</item>
+        <item>美国+1+US</item>
+        <item>美属萨摩亚+1684+AS</item>
+        <item>美属维尔京群岛+1340+VI</item>
+        <item>蒙古+976+MN</item>
+        <item>蒙特塞拉特+1664+MS</item>
+        <item>孟加拉国+880+BD</item>
+        <item>秘鲁+51+PE</item>
+        <item>密克罗尼西亚+691+FM</item>
+        <item>缅甸+95+MM</item>
+        <item>摩尔多瓦+373+MD</item>
+        <item>摩洛哥+212+MA</item>
+        <item>摩纳哥+377+MC</item>
+        <item>莫桑比克+258+MZ</item>
+        <item>墨西哥+52+MX</item>
+        <item>纳米比亚+264+NA</item>
+        <item>南非+27+ZA</item>
+        <item>南苏丹+211+SS</item>
+        <item>瑙鲁+674+NR</item>
+        <item>尼泊尔+977+NP</item>
+        <item>尼加拉瓜+505+NI</item>
+        <item>尼日利亚+234+NG</item>
+        <item>纽埃+683+NU</item>
+        <item>挪威+47+NO</item>
+        <item>诺福克岛+6723+NF</item>
+        <item>帕劳+680+PW</item>
+        <item>皮特凯恩群岛+649+PN</item>
+        <item>葡萄牙+351+PT</item>
+        <item>日本+81+JP</item>
+        <item>瑞典+46+SE</item>
+        <item>瑞士+41+CH</item>
+        <item>萨尔瓦多+503+SV</item>
+        <item>萨摩亚+685+WS</item>
+        <item>塞尔维亚+381+RS</item>
+        <item>塞拉利昂+232+SL</item>
+        <item>塞内加尔+221+SN</item>
+        <item>塞浦路斯+357+CY</item>
+        <item>塞舌尔+248+SC</item>
+        <item>沙特阿拉伯+966+SA</item>
+        <item>圣巴泰勒米+590+BL</item>
+        <item>圣诞岛+672+CX</item>
+        <item>圣多美和普林西比+239+ST</item>
+        <item>圣赫勒拿+290+SH</item>
+        <item>圣基茨和尼维斯+1869+KN</item>
+        <item>圣卢西亚+1758+LC</item>
+        <item>圣马力诺+378+SM</item>
+        <item>圣皮埃尔和密克隆群岛+508+PM</item>
+        <item>圣文森特和格林纳丁斯+1784+VC</item>
+        <item>斯里兰卡+94+LK</item>
+        <item>斯洛伐克+421+SK</item>
+        <item>斯洛文尼亚+386+SI</item>
+        <item>斯瓦尔巴和扬马延+47+SJ</item>
+        <item>斯威士兰+268+SZ</item>
+        <item>苏丹+249+SD</item>
+        <item>苏里南+597+SR</item>
+        <item>所罗门群岛+677+SB</item>
+        <item>索马里+252+SO</item>
+        <item>塔吉克斯坦+992+TJ</item>
+        <item>台北+886+TW</item>
+        <item>泰国+66+TH</item>
+        <item>坦桑尼亚+255+TZ</item>
+        <item>汤加+676+TO</item>
+        <item>特克斯与凯科斯群岛+1649+TC</item>
+        <item>特立尼达和多巴哥+1868+TT</item>
+        <item>突尼斯+216+TN</item>
+        <item>图瓦卢+688+TV</item>
+        <item>土耳其+90+TR</item>
+        <item>土库曼斯坦+993+TM</item>
+        <item>托克劳+690+TK</item>
+        <item>瓦利斯和富图纳+681+WF</item>
+        <item>瓦努阿图+678+VU</item>
+        <item>危地马拉+502+GT</item>
+        <item>委内瑞拉+58+VE</item>
+        <item>文莱+673+BN</item>
+        <item>乌干达+256+UG</item>
+        <item>乌克兰+380+UA</item>
+        <item>乌拉圭+598+UY</item>
+        <item>乌兹别克斯坦+998+UZ</item>
+        <item>西班牙+34+ES</item>
+        <item>希腊+30+GR</item>
+        <item>香港（中国）+852+HK</item>
+        <item>新加坡+65+SG</item>
+        <item>新喀里多尼亚+687+NC</item>
+        <item>新西兰+64+NZ</item>
+        <item>匈牙利+36+HU</item>
+        <item>叙利亚+963+SY</item>
+        <item>牙买加+1876+JM</item>
+        <item>亚美尼亚+374+AM</item>
+        <item>也门+967+YE</item>
+        <item>伊拉克+964+IQ</item>
+        <item>伊朗+98+IR</item>
+        <item>以色列+972+IL</item>
+        <item>意大利+39+IT</item>
+        <item>印度+91+IN</item>
+        <item>印度尼西亚+62+ID</item>
+        <item>英国+44+UK</item>
+        <item>英属维尔京群岛+1284+VG</item>
+        <item>约旦+962+JO</item>
+        <item>越南+84+VN</item>
+        <item>赞比亚+260+ZM</item>
+        <item>泽西岛+441534+JE</item>
+        <item>乍得+235+TD</item>
+        <item>智利+56+CL</item>
+        <item>中非共和国+236+CF</item>
+        <item>中国+86+CN</item>
+    </string-array>
+    <string-array name="dial_reply_messages_exp">
+        <item>متأسفم، الان نمی‌توانم به تلفن جواب بدهم.</item>
+        <item>امکان دارد بعداً تماس بگیرم؟</item>
+        <item>الان نمی‌توانم صحبت کنم. بعداً تماس می‌گیرید؟</item>
+        <item>چند لحظه دیگر می‌رسم.</item>
+    </string-array>
+    <string-array name="empty_subject_strings">
+        <item>بی‌موضوع</item>
+        <item>بی‌موضوع</item>
+    </string-array>
+    <string-array name="prefEntries_mms_size">
+        <item>۵۰ کیلوبایت</item>
+        <item>۱۰۰ کیلوبایت</item>
+        <item>۱۵۰ کیلوبایت</item>
+        <item>۲۰۰ کیلوبایت</item>
+        <item>۳۰۰ کیلوبایت</item>
+    </string-array>
+    <string-array name="prefEntries_mms_validity">
+        <item>2 روز</item>
+        <item>3 روز</item>
+        <item>حداکثر</item>
+    </string-array>
+    <string-array name="prefEntries_set_sms_input_mode">
+        <item>سیستم الفبایی GSM</item>
+        <item>یونیکد</item>
+        <item>خودکار</item>
+    </string-array>
+    <string-array name="prefEntries_sms_validity">
+        <item>تنظیم نشد</item>
+        <item>1 ساعت</item>
+        <item>6 ساعت</item>
+        <item>12 ساعت</item>
+        <item>1 روز</item>
+        <item>حداکثر</item>
+    </string-array>
+    <string-array name="prefValues_mms_size">
+        <item>50</item>
+        <item>100</item>
+        <item>150</item>
+        <item>200</item>
+        <item>300</item>
+    </string-array>
+    <string-array name="prefValues_mms_validity">
+        <item>2</item>
+        <item>3</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="prefValues_sms_validity">
+        <item>-1</item>
+        <item>11</item>
+        <item>71</item>
+        <item>143</item>
+        <item>167</item>
+        <item>255</item>
+    </string-array>
+</resources>

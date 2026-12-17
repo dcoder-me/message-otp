@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d আইটেম, %2$s</item>
+        <item quantity="other">%1$d আইটেম, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%dটা সংলগ্ন সংৰক্ষণ কৰিব পৰা নগ’ল</item>
+        <item quantity="other">%dটা সংলগ্ন সংৰক্ষণ কৰিব পৰা নগ’ল</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">পৃষ্ঠা %2$d-ৰ %1$d</item>
+        <item quantity="other">পৃষ্ঠা %2$d-ৰ %1$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d সম্পৰ্ক</item>
+        <item quantity="other">%1$d সম্পৰ্কসমূহ</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d দিনত বিলোপ কৰা হ’ব</item>
+        <item quantity="other">%d দিনত বিলোপ কৰা হ’ব</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">এই ডিভাইচৰ পৰা %s টা বাৰ্তা বিলোপ কৰা হ’ব। বিলোপ কৰা বাৰ্তাসমূহ 30 দিনৰ বাবে \"শেহতীয়াভাৱে বিলোপ কৰা\"-ত ৰখা হয়।</item>
+        <item quantity="other">এই ডিভাইচৰ পৰা %s টা বাৰ্তা বিলোপ কৰা হ’ব। বিলোপ কৰা বাৰ্তাসমূহ 30 দিনৰ বাবে \"শেহতীয়াভাৱে বিলোপ কৰা\"-ত ৰখা হয়।</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s টা বাৰ্তা বিলোপ কৰিবনে?</item>
+        <item quantity="other">%s টা বাৰ্তা বিলোপ কৰিবনে?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">এই ডিভাইচৰ পৰা %s টা কথোপকথন বিলোপ কৰা হ’ব। বিলোপ কৰা কথোপকথনসমূহ 30 দিনৰ বাবে \"শেহতীয়াভাৱে বিলোপ কৰা\"-ত ৰখা হয়।</item>
+        <item quantity="other">এই ডিভাইচৰ পৰা %s টা কথোপকথন বিলোপ কৰা হ’ব। বিলোপ কৰা কথোপকথনসমূহ 30 দিনৰ বাবে \"শেহতীয়াভাৱে বিলোপ কৰা\"-ত ৰখা হয়।</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s টা কথোপকথন বিলোপ কৰিবনে?</item>
+        <item quantity="other">%s টা কথোপকথন বিলোপ কৰিবনে?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d টা বাৰ্তা পুনৰুদ্ধাৰ কৰিবনে?</item>
+        <item quantity="other">%d টা বার্তা পুনৰুদ্ধাৰ কৰিবনে?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s কী ৱৰ্ড</item>
+        <item quantity="other">%1$s কী ৱৰ্ড</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d বাৰ্তা অৱৰোধিত</item>
+        <item quantity="other">%1$d বাৰ্তাসমূহ অৱৰোধিত</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s নপঢ়া]</item>
+        <item quantity="other">[%1$s নপঢ়া]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d চ্চ্যাট</item>
+        <item quantity="other">%d চ্চ্যাটসমূহ</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d বাৰ্তা</item>
+        <item quantity="other">%d বার্তাসমূহ</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d টা সেৱা চ্যাটবট বিচাৰি পাইছে</item>
+        <item quantity="other">%1$d টা সেৱা চ্যাটবট বিচাৰি পাইছে</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d টা কথোপকথন পুনৰুদ্ধাৰ কৰিবনে?</item>
+        <item quantity="other">%d টা কথোপকথন পুনৰুদ্ধাৰ কৰিবনে?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d নতুন জাননী</item>
+        <item quantity="other">%d নতুন জাননীসমূহ</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">এই ডিভাইচৰ পৰা %s টা কথোপকথন স্থায়ীভাৱে বিলোপ কৰা হ’ব।</item>
+        <item quantity="other">এই ডিভাইচৰ পৰা %s টা কথোপকথন স্থায়ীভাৱে বিলোপ কৰা হ’ব।</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">এই ডিভাইচৰ পৰা %s টা বাৰ্তা স্থায়ীভাৱে বিলোপ কৰা হ’ব।</item>
+        <item quantity="other">এই ডিভাইচৰ পৰা %s টা বাৰ্তা স্থায়ীভাৱে বিলোপ কৰা হ’ব।</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d টা বাৰ্তা]</item>
+        <item quantity="other">[%1$d টা বাৰ্তা]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d ইভেণ্ট</item>
+        <item quantity="other">%d ইভেণ্টসমূহ</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d টা সম্পৰ্ক</item>
+        <item quantity="other">%d সম্পৰ্কসমূহ</item>
+    </plurals>
+</resources>

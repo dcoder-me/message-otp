@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle" android:useLevel="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/mms_color_im_yellowpage_recommend_item" />
+    <corners android:radius="5.0dp" />
+    <padding android:left="4.669983dp" android:top="3.3299866dp" android:right="4.669983dp" android:bottom="3.3299866dp" />
+</shape>

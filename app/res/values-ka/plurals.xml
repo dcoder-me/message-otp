@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">კონტაქტი არასწორია</item>
+        <item quantity="other">კონტაქტები არასწორია</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">გასაგზავნად მზად არის ერთი დანართი</item>
+        <item quantity="other">%d დანართი მზად არის გასაგზავნად</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d დანართის შენახვა ვერ მოხერხდა</item>
+        <item quantity="other">%d დანართის შენახვა ვერ მოხერხდა</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ახალი შეტყობინება</item>
+        <item quantity="other">%d ახალი შეტყობინება</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">ახალი შეტყობინება</item>
+        <item quantity="other">%d ახალი შეტყობინება</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d წთ.</item>
+        <item quantity="other">%d წთ.</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d კონტაქტი</item>
+        <item quantity="other">%d კონტაქტი</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d მონაწილე</item>
+        <item quantity="other">%d მონაწილე</item>
+    </plurals>
+</resources>

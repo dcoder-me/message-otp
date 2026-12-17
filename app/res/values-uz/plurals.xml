@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Kontakt topilmadi</item>
+        <item quantity="other">Kontaktlar topilmadi</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Biriktirma yuborishga tayyor</item>
+        <item quantity="other">%d ta biriktirma yuborishga tayyor</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d ta biriktirmani saqlab bo’lmadi</item>
+        <item quantity="other">%d ta biriktirmani saqlab bo’lmadi</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ta yangi bildirishnoma</item>
+        <item quantity="other">%d ta yangi bildirishnoma</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Yangi xabar</item>
+        <item quantity="other">%d ta yangi xabar</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d daqiqa</item>
+        <item quantity="other">%d daqiqa</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d ta kontakt</item>
+        <item quantity="other">%d ta kontakt</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d ta ishtirokchi</item>
+        <item quantity="other">%d ta ishtirokchi</item>
+    </plurals>
+</resources>

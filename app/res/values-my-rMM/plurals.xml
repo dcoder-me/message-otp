@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="other">%1$d ခု၊ %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="other">ပူးတွဲဖိုင် %d ဖိုင်ကို သိမ်း၍ မရပါ</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="other">%d စက္ကန့်ကြာမှ ထပ်မံကြိုးစားပါ</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="other">စာမျက်နှာ %1$d / %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="other">အဆက်အသွယ်%1$d ဦး</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="other">%d ရက်အကြာတွင် ဖျက်ပါမည်</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="other">မက်ဆေ့ဂျ် %s ခုကို ဤစက်မှ ဖျက်ပစ်ပါမည်။ ဖျက်ထားသည့် မက်ဆေ့ဂ်ျများကို \"မကြာသေးမီက ဖျက်ထား\" တွင် ရက် 30 ကြာ သိမ်းထားသည်။</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="other">မက်ဆေ့ဂျ် %s ခုကို ဖျက်မလား။</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="other">စကားပြော %s ခုကို ဤစက်မှ ဖျက်ပစ်ပါမည်။ ဖျက်ထားသည့် စကားပြောများကို \"မကြာသေးမီက ဖျက်ထား\" တွင် ရက် 30 ကြာ သိမ်းထားသည်။</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="other">စကားပြော %s ခုကို ဖျက်မလား။</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="other">မက်ဆေ့ဂျ် %d စောင်ကို ပြန်ရယူမလား။</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="other">လက်ခံရရှိသူ %d ယောက်ထက် ပိုထည့်၍ မရနိုင်ပါ</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="other">အဓိကစကားလုံး %1$s လုံး</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="other">လက်ခံရရှိသူ %d ဦးအထိ ထည့်ပါ</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="other">မက်ဆေ့ဂ်ျ%1$d စောင် ပိတ်ဆို့ထား</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="other">" %s စောင် ရွေးထား"</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="other">%d မိနစ်</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="other">ချတ် %d ခု</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="other">မက်ဆေ့ဂ်ျ %d ခု</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="other">ဝန်ဆောင်မှု ချတ်ဘော့ %1$d ခုကို တွေ့ခဲ့သည်</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="other">စကားပြောဆိုထားမှု %d ခုကို ပြန်လည်ရယူမလား။</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="other">အသိပေးချက်အသစ် %d ခု</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="other">စကားပြော %s ခုကို ဤစက်မှ အပြီးဖျက်လိုက်ပါမည်။</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="other">မက်ဆေ့ဂ်ျ %s စောင်ကို ဤစက်မှ အပြီးဖျက်ပါမည်။</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="other">[မက်ဆေ့ဂ်ျ %1$d စောင်]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="other">ပွဲအစီအစဉ် %d ခု</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="other">အဆက်အသွယ် %d ဦး</item>
+    </plurals>
+</resources>

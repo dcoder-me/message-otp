@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Ogiltig kontakt</item>
+        <item quantity="other">Ogiltiga kontakter</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">En bilaga är klar att skicka</item>
+        <item quantity="other">%d bilagor är klara att skicka</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d objekt, %2$s</item>
+        <item quantity="other">%1$d objekt, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Det gick inte att spara %d bilaga</item>
+        <item quantity="other">Det gick inte att spara %d bilagor</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Sida %1$d av %2$d</item>
+        <item quantity="other">Sida %1$d av %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d kontakt</item>
+        <item quantity="other">%1$d kontakter</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Raderas om %d dag</item>
+        <item quantity="other">Raderas om %d dagar</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s meddelande kommer att raderas från den här enheten. Raderade meddelanden finns kvar i \"Senast raderade\" i 30 dagar.</item>
+        <item quantity="other">%s meddelanden kommer att raderas från den här enheten. Raderade meddelanden finns kvar i \"Senast raderade\" i 30 dagar.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Vill du radera %s meddelande?</item>
+        <item quantity="other">Vill du radera %s meddelanden?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s konversation kommer att raderas från den här enheten. Raderade konversationer finns kvar i \"Senast raderade\" i 30 dagar.</item>
+        <item quantity="other">%s konversationer kommer att raderas från den här enheten. Raderade konversationer finns kvar i \"Senast raderade\" i 30 dagar.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Vill du radera %s konversation?</item>
+        <item quantity="other">Vill du radera %s konversationer?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Vill du återställa %d meddelande?</item>
+        <item quantity="other">Vill du återställa %d meddelanden?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s nyckelord</item>
+        <item quantity="other">%1$s nyckelord</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ny avisering</item>
+        <item quantity="other">%d nya aviseringar</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d meddelande blockerat</item>
+        <item quantity="other">%1$d meddelanden blockerade</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s oläst]</item>
+        <item quantity="other">[%1$s olästa]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Nytt meddelande</item>
+        <item quantity="other">%d nya meddelanden</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d chatt</item>
+        <item quantity="other">%d chattar</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d meddelande</item>
+        <item quantity="other">%d meddelanden</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d service-chattrobot hittades</item>
+        <item quantity="other">%1$d service-chattrobotar hittades</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Vill du återställa %d konversation?</item>
+        <item quantity="other">Vill du återställa %d konversationer?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d ny notis</item>
+        <item quantity="other">%d nya notiser</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s konversation kommer att raderas permanent från den här enheten.</item>
+        <item quantity="other">%s konversationer kommer att raderas permanent från den här enheten.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s meddelande raderas permanent från den här enheten.</item>
+        <item quantity="other">%s meddelanden raderas permanent från den här enheten.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d meddelande]</item>
+        <item quantity="other">[%1$d meddelanden]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d händelse</item>
+        <item quantity="other">%d händelser</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kontakt</item>
+        <item quantity="other">%d kontakter</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d deltagare</item>
+        <item quantity="other">%d deltagare</item>
+    </plurals>
+</resources>

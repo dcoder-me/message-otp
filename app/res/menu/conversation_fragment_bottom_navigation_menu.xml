@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/mms_dr_menu_copy_text" android:id="@id/action_copy_text" android:visible="true" android:title="@string/copy_text" />
+    <item android:icon="@drawable/mms_dr_menu_forward" android:id="@id/action_forward" android:visible="true" android:title="@string/oplus_forward" />
+    <item android:icon="@drawable/mms_dr_menu_lock" android:id="@id/action_lock" android:visible="true" android:title="@string/menu_lock" />
+    <item android:icon="@drawable/rcs_dr_menu_feedback" android:id="@id/action_report" android:visible="false" android:title="@string/rcs_chatbot_report" />
+    <item android:icon="@drawable/mms_dr_menu_action_delete" android:id="@id/action_remove_message" android:visible="true" android:title="@string/oplus_del" />
+    <item android:icon="@drawable/mms_dr_menu_action_more" android:enabled="false" android:id="@id/action_more_item" android:title="@string/oplus_more" />
+</menu>

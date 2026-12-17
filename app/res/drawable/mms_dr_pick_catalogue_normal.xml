@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="40.0dp" android:width="40.0dp" android:autoMirrored="true" android:viewportWidth="40.0" android:viewportHeight="40.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="?couiColorContainer8" android:pathData="M20,0L20,0A20,20 0,0 1,40 20L40,20A20,20 0,0 1,20 40L20,40A20,20 0,0 1,0 20L0,20A20,20 0,0 1,20 0z" />
+    <path android:fillColor="?couiCommonPrimaryColor" android:pathData="M12.088,14.729C12.721,14.729 13.234,14.216 13.234,13.583C13.234,12.95 12.721,12.438 12.088,12.438C11.455,12.438 10.942,12.95 10.942,13.583C10.942,14.216 11.455,14.729 12.088,14.729Z" />
+    <path android:fillColor="?couiCommonPrimaryColor" android:pathData="M12.088,21.146C12.721,21.146 13.234,20.633 13.234,20C13.234,19.367 12.721,18.854 12.088,18.854C11.455,18.854 10.942,19.367 10.942,20C10.942,20.633 11.455,21.146 12.088,21.146Z" />
+    <path android:fillColor="?couiCommonPrimaryColor" android:pathData="M13.234,26.417C13.234,27.049 12.721,27.563 12.088,27.563C11.455,27.563 10.942,27.049 10.942,26.417C10.942,25.784 11.455,25.271 12.088,25.271C12.721,25.271 13.234,25.784 13.234,26.417Z" />
+    <path android:fillColor="?couiCommonPrimaryColor" android:pathData="M15.583,12.942C15.228,12.942 14.941,13.229 14.941,13.583C14.941,13.938 15.228,14.225 15.583,14.225H28.416C28.771,14.225 29.058,13.938 29.058,13.583C29.058,13.229 28.771,12.942 28.416,12.942H15.583Z" />
+    <path android:fillColor="?couiCommonPrimaryColor" android:pathData="M14.941,20C14.941,19.646 15.228,19.358 15.583,19.358H28.416C28.771,19.358 29.058,19.646 29.058,20C29.058,20.354 28.771,20.642 28.416,20.642H15.583C15.228,20.642 14.941,20.354 14.941,20Z" />
+    <path android:fillColor="?couiCommonPrimaryColor" android:pathData="M15.583,25.775C15.228,25.775 14.941,26.062 14.941,26.417C14.941,26.771 15.228,27.058 15.583,27.058H28.416C28.771,27.058 29.058,26.771 29.058,26.417C29.058,26.062 28.771,25.775 28.416,25.775H15.583Z" />
+</vector>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="compose_add_contact">
+        <item>Mətn</item>
+        <item>vKart</item>
+    </string-array>
+    <string-array name="dial_reply_messages_exp">
+        <item>Bağışlayın, indi telefona cavab verə bilmirəm.</item>
+        <item>Daha sonra sizə geri zəng edə bilərəm?</item>
+        <item>İndi danışa bilmirəm. Mənə daha sonra zəng edə bilərsiniz?</item>
+        <item>Tezliklə orada olacağam.</item>
+    </string-array>
+    <string-array name="prefEntries_mms_size">
+        <item>50 KB</item>
+        <item>100 KB</item>
+        <item>150 KB</item>
+        <item>200 KB</item>
+        <item>300 KB</item>
+    </string-array>
+    <string-array name="prefEntries_mms_validity">
+        <item>2 Gün</item>
+        <item>3 Gün</item>
+        <item>Maksimum</item>
+    </string-array>
+    <string-array name="prefEntries_set_sms_input_mode">
+        <item>GSM Əlifba Sistemi</item>
+        <item>Unicode</item>
+        <item>Avtomatik</item>
+    </string-array>
+    <string-array name="prefEntries_sms_validity">
+        <item>Təyin edilməyib</item>
+        <item>1 Saat</item>
+        <item>6 Saat</item>
+        <item>12 Saat</item>
+        <item>1 Gün</item>
+        <item>Maksimum</item>
+    </string-array>
+    <string-array name="prefValues_mms_size">
+        <item>50</item>
+        <item>100</item>
+        <item>150</item>
+        <item>200</item>
+        <item>300</item>
+    </string-array>
+    <string-array name="prefValues_mms_validity">
+        <item>2</item>
+        <item>3</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="prefValues_sms_validity">
+        <item>-1</item>
+        <item>11</item>
+        <item>71</item>
+        <item>143</item>
+        <item>167</item>
+        <item>255</item>
+    </string-array>
+</resources>

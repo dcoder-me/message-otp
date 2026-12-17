@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d ഇനം, %2$s</item>
+        <item quantity="other">%1$d ഇനങ്ങൾ, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d അറ്റാച്ച്‌മെന്റ് സംരക്ഷിക്കുന്നത് പരാജയപ്പെട്ടു</item>
+        <item quantity="other">%d അറ്റാച്ച്‌മെന്റുകൾ സംരക്ഷിക്കുന്നത് പരാജയപ്പെട്ടു</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">പേജ് %2$d-ൽ %1$d</item>
+        <item quantity="other">പേജ് %2$d-ൽ %1$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d കോൺടാക്റ്റ്</item>
+        <item quantity="other">%1$d കോൺ‌ടാക്റ്റുകൾ</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d ദിവസത്തിനുള്ളിൽ ഇല്ലാതാക്കുന്നു</item>
+        <item quantity="other">%d ദിവസങ്ങൾക്കുള്ളിൽ ഇല്ലാതാക്കുന്നു</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s സന്ദേശം ഈ ഉപകരണത്തിൽ നിന്ന് ഇല്ലാതാക്കപ്പെടും. ഇല്ലാതാക്കിയ സന്ദേശങ്ങൾ 30 ദിവസത്തേക്ക് \"അടുത്തിടെ ഇല്ലാതാക്കിയവ\" എന്നതിൽ സൂക്ഷിക്കപ്പെടും.</item>
+        <item quantity="other">%s സന്ദേശങ്ങൾ ഈ ഉപകരണത്തിൽ നിന്ന് ഇല്ലാതാക്കപ്പെടും. ഇല്ലാതാക്കിയ സന്ദേശങ്ങൾ 30 ദിവസത്തേക്ക് \"അടുത്തിടെ ഇല്ലാതാക്കിയവ\" എന്നതിൽ സൂക്ഷിക്കപ്പെടും.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s സന്ദേശം ഇല്ലാതാക്കണോ?</item>
+        <item quantity="other">%s സന്ദേശങ്ങൾ ഇല്ലാതാക്കണോ?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s സംഭാഷണം ഈ ഉപകരണത്തിൽ നിന്ന് ഇല്ലാതാക്കപ്പെടും. ഇല്ലാതാക്കിയ സംഭാഷണങ്ങൾ 30 ദിവസത്തേക്ക് \"അടുത്തിടെ ഇല്ലാതാക്കിയവ\" എന്നതിൽ സൂക്ഷിക്കപ്പെടും.</item>
+        <item quantity="other">%s സംഭാഷണങ്ങൾ ഈ ഉപകരണത്തിൽ നിന്ന് ഇല്ലാതാക്കപ്പെടും. ഇല്ലാതാക്കിയ സംഭാഷണങ്ങൾ 30 ദിവസത്തേക്ക് \"അടുത്തിടെ ഇല്ലാതാക്കിയവ\" എന്നതിൽ സൂക്ഷിക്കപ്പെടും.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s സംഭാഷണം ഇല്ലാതാക്കണോ?</item>
+        <item quantity="other">%s സംഭാഷണങ്ങൾ ഇല്ലാതാക്കണോ?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d സന്ദേശം വീണ്ടെടുക്കണോ?</item>
+        <item quantity="other">%d സന്ദേശങ്ങൾ വീണ്ടെടുക്കണോ?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s കീവേർഡ്</item>
+        <item quantity="other">%1$s കീവേർഡുകൾ</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d ബ്ലോക്ക് ചെയ്ത സന്ദേശം</item>
+        <item quantity="other">%1$d ബ്ലോക്ക് ചെയ്ത സന്ദേശങ്ങൾ</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s ‌വായിക്കാത്തവ]</item>
+        <item quantity="other">[%1$s ‌വായിക്കാത്തവ]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d ചാറ്റ്</item>
+        <item quantity="other">%d ചാറ്റുകൾ</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d സന്ദേശം</item>
+        <item quantity="other">%d സന്ദേശങ്ങൾ</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d സേവന ചാറ്റ്‌ബോട്ട് കണ്ടെത്തി</item>
+        <item quantity="other">%1$d സേവന ചാറ്റ്‌ബോട്ടുകൾ കണ്ടെത്തി</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d സംഭാഷണം വീണ്ടെടുക്കണോ?</item>
+        <item quantity="other">%d സംഭാഷണങ്ങൾ വീണ്ടെടുക്കണോ?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d പുതിയ അറിയിപ്പ്</item>
+        <item quantity="other">%d പുതിയ അറിയിപ്പുകൾ</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s സംഭാഷണം ഈ ഉപകരണത്തിൽ നിന്ന് ശാശ്വതമായി ഇല്ലാതാക്കപ്പെടും.</item>
+        <item quantity="other">%s സംഭാഷണങ്ങൾ ഈ ഉപകരണത്തിൽ നിന്ന് ശാശ്വതമായി ഇല്ലാതാക്കപ്പെടും.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s സന്ദേശം ഈ ഉപകരണത്തിൽ നിന്ന് ശാശ്വതമായി ഇല്ലാതാക്കപ്പെടും.</item>
+        <item quantity="other">%s സന്ദേശങ്ങൾ ഈ ഉപകരണത്തിൽ നിന്ന് ശാശ്വതമായി ഇല്ലാതാക്കപ്പെടും.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d സന്ദേശം]</item>
+        <item quantity="other">[%1$d സന്ദേശങ്ങൾ]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d ഇവന്റ്</item>
+        <item quantity="other">%d ഇവന്റുകൾ</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d കോൺടാക്റ്റ്</item>
+        <item quantity="other">%d കോൺ‌ടാക്റ്റുകൾ:</item>
+    </plurals>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Contacto non válido</item>
+        <item quantity="other">Contactos non válidos</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Un anexo listo para enviar</item>
+        <item quantity="other">%d anexos listos para enviar</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Non se puido gardar %d anexo</item>
+        <item quantity="other">Non se puideron gardar %d anexos</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d notificación nova</item>
+        <item quantity="other">%d notificacións novas</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Mensaxe nova</item>
+        <item quantity="other">%d mensaxes novas</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d minuto</item>
+        <item quantity="other">%d minutos</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d contacto</item>
+        <item quantity="other">%d contactos</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d participante</item>
+        <item quantity="other">%d participantes</item>
+    </plurals>
+</resources>

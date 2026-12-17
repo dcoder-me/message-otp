@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d આઇટમ, %2$s</item>
+        <item quantity="other">%1$d આઇટમ્સ, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d જોડાણ સાચવવામાં નિષ્ફળ</item>
+        <item quantity="other">%d જોડાણો સાચવવામાં નિષ્ફળ</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">પૃષ્ઠ %1$d નું %2$d</item>
+        <item quantity="other">પૃષ્ઠ %1$d નું %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d સંપર્ક</item>
+        <item quantity="other">%1$d સંપર્કો</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d દિવસમાં કાઢી નાખે છે.</item>
+        <item quantity="other">%d દિવસમાં કાઢી નાખે છે</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s સંદેશો આ ડિવાઇસમાંથી કાઢી નંખાશે. કાઢી નાખવામાં આવેલી સંદેશાઓ \"તાજેતરમાં ડિલીટ કરેલ\" માં 30 દિવસ સુધી રાખવામાં આવી છે.</item>
+        <item quantity="other">%s સંદેશાને આ ડિવાઇસમાંથી કાઢી નાખવામાં આવશે. કાઢી નાખવામાં આવેલી સંદેશાઓ \"તાજેતરમાં ડિલીટ કરેલ\" માં 30 દિવસ સુધી રાખવામાં આવી છે.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">સંદેશ %s હટાવીએ?</item>
+        <item quantity="other">સંદેશા %s હટાવીએ?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s વાર્તાલાપ આ ડિવાઇસમાંથી કાઢી નાંખવામાં આવશે. કાઢી નાખવામાં આવેલી વાતચીત \"તાજેતરમાં ડિલીટ કરેલ\" માં 30 દિવસ સુધી રાખવામાં આવી છે.</item>
+        <item quantity="other">આ ડિવાઇસ માંથી %s વાતચીત કાઢી નાખવામાં આવશે. કાઢી નાખવામાં આવેલી વાતચીત \"તાજેતરમાં ડિલીટ કરેલ\" માં 30 દિવસ સુધી રાખવામાં આવી છે.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s વાતચીતને હટાવીએ?</item>
+        <item quantity="other">%s વાતચીતને હટાવીએ?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d સંદેશ પુનઃપ્રાપ્ત કરીએ?</item>
+        <item quantity="other">%d સંદેશા પુનઃપ્રાપ્ત કરીએ?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s કીવર્ડ</item>
+        <item quantity="other">%1$s કીવર્ડ્સ</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d બ્લૉક કરેલ સંદેશ</item>
+        <item quantity="other">%1$d બ્લૉક કરેલા સંદેશ</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s ન વાંચેલા]</item>
+        <item quantity="other">[%1$s ન વાંચેલા]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d ચેટ</item>
+        <item quantity="other">%d ચેટ્સ</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d સંદેશ</item>
+        <item quantity="other">%d સંદેશા</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d સર્વિસ ચેટબોટ મળ્યો છે</item>
+        <item quantity="other">%1$d સેવા ચેટબોટ્સ મળ્યું</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d વાર્તાલાપ પુનઃપ્રાપ્ત કરીએ?</item>
+        <item quantity="other">%d વાર્તાલાપ પુનઃપ્રાપ્ત કરીએ?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d નવા નોટીફીકેશન</item>
+        <item quantity="other">%d નવા નોટીફીકેશન્સ</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">આ ડિવાઇસ માંથી વાતચીત %s() કાયમ માટે હટાવી નાખવામાં આવશે.</item>
+        <item quantity="other">આ ડિવાઇસ માંથી વાતચીત %s() કાયમ માટે હટાવી નાખવામાં આવશે.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s સંદેશને આ ડિવાઇસ માંથી કાયમી રીતે કાઢી નાખવામાં આવશે.</item>
+        <item quantity="other">%s સંદેશા આ ડિવાઇસમાંથી કાયમી રીતે કાઢી નાખવામાં આવશે.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d સંદેશ]</item>
+        <item quantity="other">[%1$d સંદેશાઓ]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d ઈવેન્ટ</item>
+        <item quantity="other">%d ઈવેન્ટ્સ</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d સંપર્ક</item>
+        <item quantity="other">%d સંપર્કો</item>
+    </plurals>
+</resources>

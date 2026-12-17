@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.mms.ui.conversation.ComposeMessageSimSelectorItemView android:background="@drawable/coui_preference_bg_selector" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="64.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_tv_container" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/OplusSimSelectorItemLinearLayoutStyle">
+        <TextView android:ellipsize="end" android:id="@id/tv_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" style="@style/LargeTextStyle" />
+        <TextView android:ellipsize="end" android:id="@id/tv_summary" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:maxLines="1" android:singleLine="true" style="style/SmallTextStyle" />
+    </LinearLayout>
+    <CheckedTextView android:layout_gravity="end|center" android:id="@id/checked_view" android:layout_width="@dimen/DP_24" android:layout_height="@dimen/DP_24" android:checkMark="?android:listChoiceIndicatorSingle" android:layout_marginEnd="@dimen/DP_12" />
+</com.oplus.mms.ui.conversation.ComposeMessageSimSelectorItemView>

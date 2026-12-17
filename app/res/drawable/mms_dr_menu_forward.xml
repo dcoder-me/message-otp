@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:tint="@color/mms_dr_menu_common_tint_selector" android:height="24.0dp" android:width="24.0dp" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#000000" android:pathData="M16,1.3C15.613,1.3 15.3,1.613 15.3,2C15.3,2.387 15.613,2.7 16,2.7H20.31L10.505,12.505C10.232,12.778 10.232,13.222 10.505,13.495C10.778,13.768 11.222,13.768 11.495,13.495L21.3,3.69V8C21.3,8.387 21.613,8.7 22,8.7C22.387,8.7 22.7,8.387 22.7,8V2C22.7,1.613 22.387,1.3 22,1.3H16Z" android:fillType="evenOdd" />
+    <path android:fillColor="#00000000" android:pathData="M18.949,11V19.672C18.949,20.459 18.305,21.103 17.518,21.103H3.869C3.082,21.103 2.438,20.459 2.438,19.672V6.023C2.438,5.236 3.082,4.592 3.869,4.592H13" android:strokeColor="#000000" android:strokeWidth="1.4" android:strokeLineJoin="round" />
+</vector>

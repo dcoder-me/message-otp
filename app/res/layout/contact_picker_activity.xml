@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:id="@id/container" android:background="@drawable/coui_window_background" android:fitsSystemWindows="false" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:splitMotionEvents="false" android:windowEnableSplitTouch="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.mms.tab.MmsViewPager android:id="@id/view_pager" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+    <com.google.android.material.appbar.COUIDividerAppBarLayout android:id="@id/appbar_layout" android:background="@drawable/coui_window_background" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp" app:layout_behavior="@string/coui_floating_scrolling_view_behavior">
+        <com.oplus.common.widget.COUIToolbarWithEditMode android:id="@id/toolbar" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/toolbar_height" app:supportTitleTextAppearance="@style/textAppearanceSecondTitle" />
+        <com.coui.appcompat.tablayout.COUITabLayout android:id="@id/tab_layout" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="@dimen/tablayout_large_layout_height" style="@style/LargestTabLayoutStyle" />
+        <View android:id="@id/divider_line" android:alpha="0.0" style="@style/TitleDividerStyle" />
+    </com.google.android.material.appbar.COUIDividerAppBarLayout>
+    <ViewStub android:layout_gravity="center|bottom" android:id="@id/navigation_view_stub" android:visibility="gone" android:layout="@layout/navigation_view_stub" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

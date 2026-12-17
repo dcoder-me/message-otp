@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="compose_add_contact">
+        <item>Tekstas</item>
+        <item>„vCard“</item>
+    </string-array>
+    <string-array name="dial_reply_messages_exp">
+        <item>Atsiprašau, dabar negaliu atsiliepti.</item>
+        <item>Ar galėčiau perskambinti vėliau?</item>
+        <item>Dabar negaliu kalbėti. Ar galite paskambinti vėliau?</item>
+        <item>Tuoj atvyksiu.</item>
+    </string-array>
+    <string-array name="prefEntries_mms_size">
+        <item>50 KB</item>
+        <item>100 KB</item>
+        <item>150 KB</item>
+        <item>200 KB</item>
+        <item>300 KB</item>
+    </string-array>
+    <string-array name="prefEntries_mms_validity">
+        <item>2 dienos</item>
+        <item>3 dienos</item>
+        <item>Didžiausias</item>
+    </string-array>
+    <string-array name="prefEntries_set_sms_input_mode">
+        <item>GSM abėcėlės sistema</item>
+        <item>unikodas</item>
+        <item>automatinis</item>
+    </string-array>
+    <string-array name="prefEntries_sms_validity">
+        <item>Nenustatyta</item>
+        <item>1 val.</item>
+        <item>6 val.</item>
+        <item>12 val.</item>
+        <item>1 diena</item>
+        <item>Didžiausias</item>
+    </string-array>
+    <string-array name="prefValues_mms_size">
+        <item>50</item>
+        <item>100</item>
+        <item>150</item>
+        <item>200</item>
+        <item>300</item>
+    </string-array>
+    <string-array name="prefValues_mms_validity">
+        <item>2</item>
+        <item>3</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="prefValues_sms_validity">
+        <item>-1</item>
+        <item>11</item>
+        <item>71</item>
+        <item>143</item>
+        <item>167</item>
+        <item>255</item>
+    </string-array>
+</resources>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d elemento, %2$s</item>
+        <item quantity="other">%1$d elementos, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Erro ao gardar %danexo</item>
+        <item quantity="other">Erro ao gardar %danexos</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Páxina %1$d de %2$d</item>
+        <item quantity="other">Páxina %1$d de %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d contacto</item>
+        <item quantity="other">%1$d contactos</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Eliminarase en %d día</item>
+        <item quantity="other">Eliminaranse en %d días</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">Eliminarase %s mensaxe deste dispositivo. As mensaxes eliminadas conservaranse en \"Eliminados recentemente\" durante 30 días.</item>
+        <item quantity="other">Eliminaranse %s mensaxes deste dispositivo. As mensaxes eliminadas conservaranse en \"Eliminados recentemente\" durante 30 días.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Eliminar %s mensaxe?</item>
+        <item quantity="other">Eliminar %s mensaxes?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">Eliminarase %s conversa deste dispositivo. As conversas eliminadas conservaranse en \"Eliminados recentemente\" durante 30 días.</item>
+        <item quantity="other">Eliminaranse %s conversas deste dispositivo. As conversas eliminadas conservaranse en \"Eliminados recentemente\" durante 30 días.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Eliminar %s conversa?</item>
+        <item quantity="other">Eliminar %s conversas?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Recuperar %d mensaxe?</item>
+        <item quantity="other">Recuperar %d mensaxes?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s palabra clave</item>
+        <item quantity="other">%1$s palabras clave</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d mensaxe bloqueada</item>
+        <item quantity="other">%1$d mensaxes bloqueadas</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s sen ler]</item>
+        <item quantity="other">[%1$s sen ler]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d chat</item>
+        <item quantity="other">%d chats</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d mensaxe</item>
+        <item quantity="other">%d mensaxes</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">Atopouse %1$d bot de chat de servizo</item>
+        <item quantity="other">Atopáronse %1$d bots de chat de servizo</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Recuperar %d conversa?</item>
+        <item quantity="other">Recuperar %d conversas?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d novas notificacións</item>
+        <item quantity="other">%d novas notificacións</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">Eliminarase permanentemente %s conversa deste dispositivo.</item>
+        <item quantity="other">Eliminaranse permanentemente %s conversas deste dispositivo.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">Eliminarase permanentemente %s mensaxe deste dispositivo.</item>
+        <item quantity="other">Eliminaranse permanentemente %s mensaxes deste dispositivo.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d mensaxe]</item>
+        <item quantity="other">[%1$d mensaxes]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d evento</item>
+        <item quantity="other">%d eventos</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d contacto</item>
+        <item quantity="other">%d contactos</item>
+    </plurals>
+</resources>

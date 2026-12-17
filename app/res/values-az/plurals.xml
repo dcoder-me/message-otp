@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Yanlış kontakt</item>
+        <item quantity="other">Yanlış kontakt</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">1 qoşma göndərilmə üçün hazırdır</item>
+        <item quantity="other">%d qoşma göndərilmə üçün hazırdır</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d qoşma yadda saxlanıla bilmədi</item>
+        <item quantity="other">%d qoşma yadda saxlanıla bilmədi</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d yeni bildiriş</item>
+        <item quantity="other">%d yeni bildiriş</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Yeni mesaj</item>
+        <item quantity="other">%d yeni mesaj</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d dəq</item>
+        <item quantity="other">%d dəq</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kontakt</item>
+        <item quantity="other">%d kontakt</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d iştirakçı</item>
+        <item quantity="other">%d iştirakçı</item>
+    </plurals>
+</resources>

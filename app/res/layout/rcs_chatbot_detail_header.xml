@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/chatbot_detail_header" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.coui.appcompat.imageview.COUIRoundImageView android:layout_gravity="center" android:id="@id/chatbot_avatar" android:background="@drawable/bg_icon" android:layout_width="@dimen/DP_102" android:layout_height="@dimen/DP_102" android:layout_marginTop="@dimen/DP_20" android:src="@drawable/rcs_ic_default_chatbot_logo" android:scaleType="centerInside" style="@style/ContactIconStyle" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/DP_12">
+        <TextView android:textSize="22.0sp" android:textColor="@color/coui_preference_title_color" android:gravity="center" android:id="@id/service_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" style="@style/ChatbotId" />
+        <ImageView android:id="@id/imageview_certification" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/rcs_ic_chatbot_certification" android:layout_centerVertical="true" android:layout_marginStart="@dimen/DP_5" android:layout_toEndOf="@id/service_name" />
+        <ImageView android:id="@id/chatbot_emergency" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/rcs_ic_chatbot_emergency" android:layout_centerVertical="true" android:layout_marginStart="@dimen/DP_12" android:layout_toEndOf="@id/imageview_certification" />
+    </RelativeLayout>
+    <TextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/service_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" style="@style/SmallSPTenTextStyle" />
+    <TextView android:gravity="center_vertical" android:id="@id/service_description" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_margin" android:lineSpacingExtra="0.0sp" android:layout_marginStart="@dimen/common_margin" android:layout_marginEnd="@dimen/common_margin" />
+</LinearLayout>

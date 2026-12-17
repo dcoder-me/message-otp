@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/conversation_and_compose_container" android:background="@drawable/coui_window_background_with_card" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/agent_input_bar_container">
+        <com.oplus.mms.ted.agent.view.AgentRecyclerView android:id="@id/conversation_agent_list" android:background="@android:color/transparent" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="@dimen/DP_20" android:listSelector="@android:color/transparent" android:importantForAccessibility="no" />
+        <ImageView android:layout_gravity="end|bottom" android:id="@id/agent_scroll_button" android:layout_width="@dimen/DP_28" android:layout_height="@dimen/DP_28" android:layout_marginBottom="@dimen/DP_40" android:src="@drawable/agent_scroll_button" android:scaleType="fitCenter" android:layout_marginEnd="@dimen/DP_16" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/agent_input_bar_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/DP_24" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/DP_16" android:layout_marginEnd="@dimen/DP_16" />
+</RelativeLayout>

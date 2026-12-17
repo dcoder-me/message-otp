@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_recipient">Izaberi primaoce</string>
+    <string name="add_to_blacklist">Dodaj na crnu listu</string>
+    <string name="all_messages">Sve informacije</string>
+    <string name="and">i</string>
+    <string name="app_label">Poruke</string>
+    <string name="app_search_label">Pretraga</string>
+    <string name="attachment_audio">Audio</string>
+    <string name="attachment_video">Video</string>
+    <string name="back">Nazad</string>
+    <string name="block_message_setting_title">Blokiraj poruke</string>
+    <string name="block_type_blacklist_interception">Blokiranje po crnoj listi</string>
+    <string name="block_type_keywords_interception">Blokiranje po ključnim rečima</string>
+    <string name="block_type_smart_interception">Pametno blokiranje</string>
+    <string name="block_type_unknown_number_interception">Blokiraj nepoznate brojeve</string>
+    <string name="calling_not_support_send_message">Nije moguće slanje poruka tokom poziva.</string>
+    <string name="can_not_insert_drm">Nije moguće umetanje DRM datoteka</string>
+    <string name="cancel_sending">Otkaži</string>
+    <string name="cdma_not_support">CDMA ne podržava ovu funkciju</string>
+    <string name="cell_broadcast">Upozorenja u hitnom slučaju</string>
+    <string name="cell_broadcast_records">Istorija upozorenja u hitnom slučaju</string>
+    <string name="cell_broadcast_settings">Postavke za upozorenja u hitnom slučaju</string>
+    <string name="change_default_sms_button">Promeni podrazumevanu aplikaciju za razmenu poruka</string>
+    <string name="change_default_sms_title">Promenite podrazumevanu aplikaciju za razmenu poruka</string>
+    <string name="class_0_notification_channel">Trenutno prikazivanje SMS obaveštenja</string>
+    <string name="class_zero_sms">Brze SMS poruke</string>
+    <string name="close">Zatvori</string>
+    <string name="close_airplane_mode">Isključeno</string>
+    <string name="close_harass_intercept_mark_number">Ako je onemogućeno, blokiranje brojeva prema označenim tipovima takođe će biti isključeno. Ipak onemogući?</string>
+    <string name="confirm">U redu</string>
+    <string name="confirm_delete_sms">Obriši izabrane SMS poruke?</string>
+    <string name="confirm_send_message">U trenutnom režimu unosa emotikoni i slova sa specijalnim znacima kao što su kukice možda neće biti ispravno prikazani na uređaju primaoca. Da biste to izbegli, zaustavite slanje poruke i promenite režim unosa na \"Automatski\" u postavkama za poruke.</string>
+    <string name="confirm_send_title">Napomena</string>
+    <string name="contact_name_voicemail">Govorna pošta</string>
+    <string name="converting_to_picture_message">Pretvaranje u MMS…</string>
+    <string name="converting_to_text_message">Pretvaranje u SMS…</string>
+    <string name="copy">Kopiraj</string>
+    <string name="copy_code_tips">Verifikacioni kod kopiran je u ostavu</string>
+    <string name="copy_message_to_sim">Kopiraj na SIM karticu</string>
+    <string name="copy_message_to_sim_successful">Kopiranje je uspelo</string>
+    <string name="create_mode_dialog_title">Ograničeni tipovi medija</string>
+    <string name="create_mode_free">Slobodno</string>
+    <string name="create_mode_restricted">Ograničeno</string>
+    <string name="create_mode_restricted_dialog_content">Ovaj prilog je ograničenog tipa. Da biste ga poslali, izmenite postavke za \"Režim kreiranja\"</string>
+    <string name="create_mode_setting_name">Režim kreiranja</string>
+    <string name="create_mode_warning">Upozorenje</string>
+    <string name="create_mode_warning_dialog_title">Ovaj prilog je ograničenog tipa. Ipak pokušaj sa slanjem?</string>
+    <string name="dangerous_url_dialog_positive_btn_text">UKLJUČENO</string>
+    <string name="date_name_today">Danas</string>
+    <string name="date_name_yesterday">Juče</string>
+    <string name="delete">Obriši</string>
+    <string name="delete_all_deleting">Brisanje…</string>
+    <string name="detail_suspicious_number_confirmed">Nakon što prekinete poziv koji prvi put dolazi s nepoznatog broja, imaćete mogućnost da ga sačuvate, dodate na crnu listu ili označite.</string>
+    <string name="detail_use_data_network_update">Dozvoli potpuno ažuriranje lokalne baza podataka s brojevima preko mobilne mreže radi tačnijeg identifikovanja nepoznatih brojeva.</string>
+    <string name="done">Gotovo</string>
+    <string name="download_mms_sim_closed">SIM kartica mora biti omogućena za preuzimanje MMS poruka</string>
+    <string name="edit">Uredi</string>
+    <string name="enable_sim">Uključeno</string>
+    <string name="enter_the_sms_content">Unesite sadržaj SMS poruke</string>
+    <string name="enumeration_comma">", "</string>
+    <string name="exceed_subject_length_limitation">Dostignuta je maksimalna dužina</string>
+    <string name="failed_to_not_found_file">Datoteka ne postoji</string>
+    <string name="from_label">"Od: "</string>
+    <string name="full_stop">.</string>
+    <string name="got_it">U redu</string>
+    <string name="hidden_sender_address">Skrivena adresa pošiljaoca</string>
+    <string name="interrupt_notification_channel">Blokirana obaveštenja o pozivima</string>
+    <string name="launcher_new_sms">Nova poruka</string>
+    <string name="low_memory">Nedovoljno prostora</string>
+    <string name="manage_no_sms">Nema poruka na SIM kartici</string>
+    <string name="mark_all_readed">Označi sve kao pročitano</string>
+    <string name="mark_conversation_as_read">Označi kao pročitano</string>
+    <string name="mark_top">Zakači na vrh</string>
+    <string name="max_recipients_tip">Broj primalaca za SMS ne može biti veći od 200</string>
+    <string name="menu_edit">Uredi</string>
+    <string name="menu_lock">Omiljene stavke</string>
+    <string name="menu_unlock">Ukloni iz omiljenih</string>
+    <string name="message_bottom_keyboard">Tastatura</string>
+    <string name="message_details_title">Detalji</string>
+    <string name="message_failed_body">Dodirnite da biste proverili poruku i pokušajte ponovo</string>
+    <string name="message_icon_contacts">Kartica kontakta</string>
+    <string name="message_icon_site">Lokacija</string>
+    <string name="message_notification_channel">Obaveštenje o poruci</string>
+    <string name="message_send_read_report">Biće poslat izveštaj o pročitanoj poruci.</string>
+    <string name="message_share_fail">Deljenje nije uspelo</string>
+    <string name="message_title_detail">Detalji</string>
+    <string name="message_type_label">Tip:</string>
+    <string name="mms_black_list">Blokiranje i filtriranje</string>
+    <string name="mms_black_list_without_harassment">Crna lista</string>
+    <string name="mms_max_recipients_tip">Broj primalaca za MMS ne može biti veći od 15</string>
+    <string name="mms_validity_period">Važeći pojam</string>
+    <string name="move_message_to_sim">Prebaci na SIM</string>
+    <string name="move_message_to_sim_successful">Uspešno sačuvano</string>
+    <string name="multimedia_message">MMS</string>
+    <string name="network_message_about_info">"Šta je usluga razmene poruka na mreži?
+Usluga razmene poruka na mreži omogućava korisnicima slanje i primanje tekstualnih poruka, slika, audio ili video zapisa putem Wi-Fi ili mobilne mreže. Ova funkcija takođe omogućava dobavljačima usluge da šalju i primaju poruke kako bi obezbedili korisnicima širok raspon usluga.
+
+Koje su prednosti usluge razmene poruka na mreži?
+Pomoću ove funkcije:
+1. Korisnici će moći da koriste Wi-Fi ili mobilnu mrežu za besplatno slanje tekstualnih poruka, slika, audio i video zapisa drugim korisnicima HeyTap usluge koji su takođe aktivirali razmenu poruka na mreži putem broja mobilnog telefona. (Moguća je primena troškova operatera ako šaljete poruke korisnicima koji ne koriste uslugu razmene poruka na mreži.)
+2. Korisnici će moći da ostvare interakciju sa dobavljačima usluge putem zvaničnih naloga usluge kako bi uživali u brojnim uslugama.
+* Da biste slali poruke nalozima usluge, morate da omogućite uslugu razmene poruka na mreži i aktivirate uslugu pomoću broja mobilnog. Ako niste aktivirali ovu uslugu pomoću broja mobilnog, moći ćete samo da primate poruke koje šalju nalozi usluge.
+
+Kako se omogućava i onemogućava usluga razmene poruka na mreži ili kako se koristi ova usluga pomoću različitih brojeva telefona
+Omogućite ovu uslugu: 1. Uključite uslugu razmene poruka na mreži i aktivirajte je pomoću broja mobilnog; 2.Nakon aktivacije, moći ćete da šaljete i primate poruke.
+Onemogućite ovu uslugu:
+Isključite prekidač za uslugu razmene poruka na mreži.
+Koristite ovu uslugu sa različitim brojem: Idite na \"Postavke – Poruke – Usluga razmene poruka na mreži – Pošalji i primi\" i aktivirajte uslugu razmene poruka na mreži pomoću drugog broja."</string>
+    <string name="new_interception">Nedavno blokirano</string>
+    <string name="no">Otkaži</string>
+    <string name="no_collected_messages">Nema omiljenih</string>
+    <string name="no_key_words">Nijedno</string>
+    <string name="no_subject_view">(Bez predmeta)</string>
+    <string name="not_show_again">Ne prikazuj ponovo</string>
+    <string name="notification_separator">"  "</string>
+    <string name="num_of_tip_off">Broj za prijavu</string>
+    <string name="number_input_hint">Broj telefona</string>
+    <string name="oplus_3rd_default_dialer_ok">Use System Default</string>
+    <string name="oplus_3rd_default_dialer_title">Promeni podrazumevanu aplikaciju za biranje brojeva?</string>
+    <string name="oplus_all_cancel">Opozovi sve</string>
+    <string name="oplus_all_select">Izaberi sve</string>
+    <string name="oplus_already_reach_message_max_length">Dostignuta je maksimalna dužina</string>
+    <string name="oplus_cancel">Otkaži</string>
+    <string name="oplus_del">Izbriši</string>
+    <string name="oplus_delete_message">Izbriši poruku</string>
+    <string name="oplus_download_mms_close_AirplaneMode">Da biste preuzimali MMS poruke, prvo morate da isključite režim letenja</string>
+    <string name="oplus_edit_useexpression">Uredi poruku</string>
+    <string name="oplus_forward">Prosledi</string>
+    <string name="oplus_forward_sms">Prosledi SMS</string>
+    <string name="oplus_loading">Učitava se...</string>
+    <string name="oplus_mms_loading_text">Učitava se...</string>
+    <string name="oplus_more">Još</string>
+    <string name="oplus_move_finish">Premešteno</string>
+    <string name="oplus_multiple_choice">Izaberi</string>
+    <string name="oplus_my_collection">Omiljene stavke</string>
+    <string name="oplus_new_usepresion">Kreiraj novi predložak</string>
+    <string name="oplus_please_insert_sim">Ubacite SIM karticu</string>
+    <string name="oplus_save">Sačuvaj</string>
+    <string name="oplus_selected_conversation">Izaberi stavke</string>
+    <string name="oplus_selected_conversations">%s izabrano</string>
+    <string name="oplus_selected_message">Izaberi stavke</string>
+    <string name="oplus_selected_messages">%s izabrano</string>
+    <string name="oplus_set_sms_center_ok">Broj SMS centra uspešno je promenjen</string>
+    <string name="oplus_sim_closed">Potrebno je aktivirati SIM karticu za slanje SMS poruka</string>
+    <string name="oplus_sim_copy_finish">SMS poruke su kopirane</string>
+    <string name="oplus_sms_send_no_sim">SIM kartica nije ubačena, slanje poruke nije moguće.</string>
+    <string name="oplus_unread_messagebox_sim1">SIM 1</string>
+    <string name="oplus_unread_messagebox_sim2">SIM 2</string>
+    <string name="oplus_use_exp">Odgovori SMS-om</string>
+    <string name="play_video">Reprodukuj video</string>
+    <string name="prefDefaultValue_set_mms_size">300</string>
+    <string name="prefDefaultValue_set_mms_validity">7</string>
+    <string name="prefDefaultValue_set_sms_validity">-1</string>
+    <string name="prefDialogTitle_set_mms_size">Veličina MMS poruke</string>
+    <string name="prefDialogTitle_set_mms_validity">Važeći pojam</string>
+    <string name="prefDialogTitle_set_sms_validity">Važeći pojam</string>
+    <string name="pref_auto_delete_limit">Obriši poruke pri dostizanju ograničenja</string>
+    <string name="pref_manage_notifications">Upravljanje obaveštenjima</string>
+    <string name="pref_messages_to_save">Podesite broj poruka koje će biti sačuvane kao MMS</string>
+    <string name="pref_messages_to_save_sms">Podesite broj poruka za čuvanje</string>
+    <string name="pref_sms_storage_title">Postavke za skladište</string>
+    <string name="pref_summary_delete_limit">Ograničeno na %1$s poruka po razgovoru</string>
+    <string name="pref_summary_delete_limit_mms">Ograničeno na %1$s MMS poruka po razgovoru</string>
+    <string name="pref_title_check_url">Identifikacija zlonamernih veb-stranica</string>
+    <string name="pref_title_mms_auto_reply_read_reports">Dozvoli slanje izveštaja o pročitanoj poruci</string>
+    <string name="pref_title_mms_delete">Ograničenje broja multimedijalnih poruka</string>
+    <string name="pref_title_mms_group_mms">MMS grupno ćaskanje</string>
+    <string name="pref_title_mms_read_reports">Pročitaj izveštaje</string>
+    <string name="pref_title_service_number_recognition">Identifikacija nepoznatih brojeva</string>
+    <string name="pref_title_set_mms_size">Ograničenje veličine MMS-a</string>
+    <string name="pref_title_smart_message_service">Pametna razmena poruka</string>
+    <string name="pref_title_sms_center_text">Broj SMS servisnog centra</string>
+    <string name="pref_title_sms_delete">Ograničenje broja tekstualnih poruka</string>
+    <string name="pref_title_storage_status">Trenutno iskorišćeno</string>
+    <string name="preferences_title">Postavke</string>
+    <string name="prompt_notification_channel">Brza obaveštenja</string>
+    <string name="quick_reply_footer_text">Možete brzo da odgovorite na dolazne pozive gornjim tekstualnim porukama. Moguće je menjati sadržaj svake poruke.</string>
+    <string name="quick_reply_header_text">Odgovori sledećim porukama:</string>
+    <string name="receive_class_zero_sms">Dozvoli brze poruke</string>
+    <string name="received_label">"Primljeno: "</string>
+    <string name="received_on">Primljeno dana: %s</string>
+    <string name="recover_message">Vrati</string>
+    <string name="remove_duplicate_recipient_hint">Ovaj kontakt je dodat</string>
+    <string name="requires_default_sms_app_title">Podesite podrazumevanu aplikaciju za razmenu poruka</string>
+    <string name="requires_sms_permissions_close_button">U redu</string>
+    <string name="requires_sms_permissions_message">Ovu aplikaciju nije odobrio vlasnik uređaja.</string>
+    <string name="resend">Ponovo pošalji</string>
+    <string name="restore_default_settings">Resetuj</string>
+    <string name="save">Sačuvaj</string>
+    <string name="save_message_to_sim_unsuccessful">SIM kartica je puna</string>
+    <string name="search_empty">Nema pronađenih podudaranja</string>
+    <string name="search_hint">Pretraga poruka</string>
+    <string name="search_label">Slanje poruke</string>
+    <string name="search_messge_contacts_more">Još kontakata</string>
+    <string name="search_messge_contacts_title">Pošiljalac</string>
+    <string name="search_messge_content_more">Još poruka</string>
+    <string name="search_messge_content_title">Sadržaj poruke</string>
+    <string name="search_messge_group_more">Još grupnih ćaskanja</string>
+    <string name="search_messge_group_title">Zapisi grupnog ćaskanja</string>
+    <string name="search_messge_related_content_one_thread">%s srodnih poruka</string>
+    <string name="search_mms">&lt;MMS></string>
+    <string name="search_setting_description">Tekst u porukama</string>
+    <string name="send">" Pošalji"</string>
+    <string name="send_fail_click_resend">Slanje nije uspelo. Kliknite da biste pokušali ponovo</string>
+    <string name="sending_message">Slanje…</string>
+    <string name="sent_label">"Vreme slanja: "</string>
+    <string name="sent_on">Poslato: %s</string>
+    <string name="set">Podesi</string>
+    <string name="set_sms_input_mode">Režim unosa</string>
+    <string name="show_choose_message">Prikaži</string>
+    <string name="sim_delete">Obriši SMS</string>
+    <string name="sim_manage_messages_title">SMS poruke na SIM kartici</string>
+    <string name="sim_selected_dialog_title">Izaberi SIM karticu</string>
+    <string name="sim_state_notification_channel">Obaveštenje o statusu SIM kartice</string>
+    <string name="sms_forward_setting">Postavke za prosleđivanje poruka</string>
+    <string name="sms_forward_setting_summary">Priloži podatke o pošiljaocu pri prosleđivanju primljenih poruka</string>
+    <string name="sms_notification_click">Kopiraj verifikacioni kod</string>
+    <string name="sms_save_location">Skladište za poruke</string>
+    <string name="sms_validity_period">Važeći pojam</string>
+    <string name="storage_dialog_attachments">"MMS prilozi:  "</string>
+    <string name="storage_dialog_available_space">"Slobodan prostor:  "</string>
+    <string name="storage_dialog_database">"Baza podataka:  "</string>
+    <string name="storage_dialog_mms">"MMS:  %s poruka"</string>
+    <string name="storage_dialog_mms_size">"Veličina MMS poruke:  "</string>
+    <string name="storage_dialog_sms">"SMS:  %s poruka"</string>
+    <string name="storage_dialog_sms_refresh">Poruka: ažuriranje…</string>
+    <string name="subject_label">"Predmet: "</string>
+    <string name="ted_action_close_smart_sms">Isključi \"Pametnu uslugu za informacije\"</string>
+    <string name="ted_brand_show">Dobavljač usluge: Teddy Mobile</string>
+    <string name="ted_bug_contact">Kontakt:</string>
+    <string name="ted_bug_description">OPIS PROBLEMA</string>
+    <string name="ted_cancel">Otkaži</string>
+    <string name="ted_copy_text_to_clipboard">Uspešno kopirano</string>
+    <string name="ted_down_audio_fail">Učitavanje glasa nije moguće</string>
+    <string name="ted_feedback_failed">Podnošenje nije uspelo. Proverite vezu s internetom</string>
+    <string name="ted_feedback_success">Podneto</string>
+    <string name="ted_hint_bug_description">Opišite problem s kojim ste se susreli</string>
+    <string name="ted_hint_contact_info">Broj telefona</string>
+    <string name="ted_hint_tipoff_description">Unesite sadržaj koji želite da prijavite. Na primer: lažni identitet koji je koristila druga strana, podneti zahtevi itd.</string>
+    <string name="ted_num_rec_india_about_info">"1. Identifikacija nepoznatih brojeva je usluga na mreži koju zajedno pružaju HeyTap i partneri treće strane. Ona obuhvata funkcije kao što su identifikacija broja telefona, identifikacija SMS broja, označavanje broja zastavicom i prijavljivanje grešaka;
+
+2. Kada se koristi, ova usluga možda treba da pristupi nekim ličnim informacijama. Na primer, informacije o vašim pozivima ili porukama su potrebne za identifikaciju da li dolaze od nekog ko vam dosađuje ili su to marketinški brojevi, a potrebne su i lokalne informacije kako biste dobijali tačnije usluge. Ako ne želite da otkrijete svoje informacije aplikaciji HeyTap u ovoj usluzi, možete da isključite ovu funkciju u delu \"Postavke – Bezbednost – Identifikacija nepoznatih brojeva\". (HeyTap i naši partneri treće strane neće otkrivati vaše lične informacije nijednoj drugoj kompaniji, organizaciji ili pojedincu bez vaše dozvole, osim ako nije drugačije propisano zakonom i regulativama);
+
+3. Rezultati indentifikacije brojeva koje obezbeđuje ova usluga nastaju na osnovu podataka koje daju drugi korisnici, informacija koje su javno dostupne na internetu i podataka koje obezbeđuju naši partneri treće strane:
+\t(1) HeyTap i njegovi partneri treće strane ne garantuju 100% tačne rezultate identifikacije, jer ono samo filtriraju podatke tehničkim sredstvima i pružaju sve od sebe da obezbede korisnicima pouzdane rezultate. Korisnici i dalje treba da provere autentičnost, tačnost, valjanost i bezbednost ovih telefonskih i SMS brojeva;
+\t(2) HeyTap i njegovi partneri treće strane su obezbedili \"Izveštavanje o greškama\" i ponovno označavanje funkcija zastavicom kako bi korisnici mogli da prijave netačne informacije."</string>
+    <string name="ted_official_tel">010-85803043</string>
+    <string name="ted_setting_net_switch_detail">Omogućite ovu opciju za tačniju identifikaciju nepoznatih brojeva iz poziva, istorije poziva i poruka uz pomoć onlajn baze podataka i označavajte ih kao prevaru, uznemiravanje itd. Nepoznati brojevi biće identifikovani samo uz pomoć lokalne baze podataka kada je onemogućeno. Pre toga pročitajte i prihvatite</string>
+    <string name="ted_setting_net_switch_summary">Kada je omogućeno, možete precizno da identifikacije nepoznate brojeve poziva, istorije poziva i poruka onlajn i označavajte ih kao prevaru, uznemiravanje itd. Kada je ovo onemogućeno, nepoznati brojevi biće identifikovani samo uz pomoć lokalne baze podataka na telefonu.</string>
+    <string name="ted_setting_net_switch_title">Onlajn identifikacija nepoznatih brojeva</string>
+    <string name="ted_sms_body">SADRŽAJ SMS PORUKE</string>
+    <string name="ted_sms_error">Ispravljanje grešaka</string>
+    <string name="ted_sms_parse_about_info">"1. \"Pametna razmena poruka\" jeste usluga koju nude HeyTap i njegovi partneri za brzo pružanje odgovarajućih usluga zasnovanih na analizi sadržaja SMS poruka, uključujući praćenje brze pošte i upite o redu letenja.
+
+2. Ova usluga može koristiti vaše privatne podatke pri vršenju određenih funkcija. Na primer, dopunska usluga mora da pribavi vaš broj telefona. HeyTap i njegovi partneri neće otkrivati vaše lične podatke drugim preduzećima, organizacijama ni pojedincima bez vaše dozvole, osim ako tako nije uređeno zakonima i propisima;
+
+3. Radi optimalnog kvaliteta usluge HeyTap i njegovi partneri ažuriraće ovu uslugu s vremena na vreme. To obuhvata, bez ograničenja, dodavanje ili uklanjanje vrsta usluga, izmenu uslužnih portala nezavisnih proizvođača i promenu stranica trećih strana;
+\t(1) Svi portali trećih strana obuhvaćeni ovom uslugom dobavljaju HeyTap partneri iz zvaničnih izvora ovih usluga. U slučaju problema s uslugom treće strane (npr. izmene u uslugama, nevažeća usluga i greške u uslugama), HeyTap partneri će bez odlaganja stupiti u kontakt s nezavisnim dobavljačima usluga radi pronalaženja rešenja;
+\t(2) Funkcija \"Izveštavanje o greškama\" putem SMS-a koju pružaju HeyTap i njegovi partneri omogućava korisnicima da šalju povratne informacije za netačne poruke."</string>
+    <string name="ted_sms_parse_about_title">O pametnoj razmeni poruka</string>
+    <string name="ted_text_official_tel">Broj korisničke službe:</string>
+    <string name="ted_text_official_website">"Zvanična veb-stranica: "</string>
+    <string name="ted_tip_off_title">Prijavi sve</string>
+    <string name="ted_toast_bugdes_empty">Potreban je opis problema</string>
+    <string name="ted_toast_contact_empty">Potrebni su detalji kontakta</string>
+    <string name="ted_toast_msg_body_empty">Potrebna je originalna SMS poruka</string>
+    <string name="ted_toast_tip_off_content_empty">Sadržaj izveštaja je potreban</string>
+    <string name="ted_toast_tip_off_num_empty">@string/ted_toast_contact_empty</string>
+    <string name="ted_web_no_network">No Network Connection</string>
+    <string name="text_message">Poruka</string>
+    <string name="title_suspicious_number_confirmed">Brze radnje za pozive s nepoznatih brojeva</string>
+    <string name="title_use_data_network_update">Ažuriraj preko mobilnih podataka</string>
+    <string name="to_address_label">"Za: "</string>
+    <string name="unknown_sender">Nepoznati pošiljalac</string>
+    <string name="unmark_top_title">Otkači</string>
+    <string name="use_sim1_rule">Pravila za korišćenje SIM1</string>
+    <string name="view_delivery_report">Pogledaj izveštaj</string>
+    <string name="warning_message">Poruka sadrži podatke o prenosu novca. Da biste se zaštitili od prevare, savetujemo da pozovete pošiljaoca kako biste potvrdili njegov identitet.</string>
+    <string name="yes">U redu</string>
+</resources>

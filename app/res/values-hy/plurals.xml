@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Անվավեր կոնտակտներ</item>
+        <item quantity="other">Անվավեր կոնտակտներ</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">%d կցորդ պատրաստ է ուղարկելու համար</item>
+        <item quantity="other">%d կցորդ պատրաստ է ուղարկելու համար</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Չհաջողվեց պահել %d կցորդ</item>
+        <item quantity="other">Չհաջողվեց պահել %d կցորդ</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d նոր ծանուցում</item>
+        <item quantity="other">%d նոր ծանուցում</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">%d նոր հաղորդագրություն</item>
+        <item quantity="other">%d նոր հաղորդագրություն</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d րոպե</item>
+        <item quantity="other">%d րոպե</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d կոնտակտ</item>
+        <item quantity="other">%d կոնտակտ</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d մասնակից</item>
+        <item quantity="other">%d մասնակից</item>
+    </plurals>
+</resources>

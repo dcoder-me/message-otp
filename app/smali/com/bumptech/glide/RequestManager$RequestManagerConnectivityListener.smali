@@ -1,0 +1,62 @@
+.class Lcom/bumptech/glide/RequestManager$RequestManagerConnectivityListener;
+.super Ljava/lang/Object;
+.source "RequestManager.java"
+
+# interfaces
+.implements Lcom/bumptech/glide/manager/ConnectivityMonitor$ConnectivityListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/bumptech/glide/RequestManager;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0xa
+    name = "RequestManagerConnectivityListener"
+.end annotation
+
+
+# instance fields
+.field private final requestTracker:Lcom/bumptech/glide/manager/RequestTracker;
+
+
+# direct methods
+.method public constructor <init>(Lcom/bumptech/glide/manager/RequestTracker;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/bumptech/glide/RequestManager$RequestManagerConnectivityListener;->requestTracker:Lcom/bumptech/glide/manager/RequestTracker;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public onConnectivityChanged(Z)V
+    .locals 0
+
+    .line 1
+    if-eqz p1, :cond_0
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lcom/bumptech/glide/RequestManager$RequestManagerConnectivityListener;->requestTracker:Lcom/bumptech/glide/manager/RequestTracker;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lcom/bumptech/glide/manager/RequestTracker;->restartRequests()V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
+    return-void
+.end method

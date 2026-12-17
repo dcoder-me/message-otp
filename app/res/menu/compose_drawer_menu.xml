@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/mms_dr_menu_call" android:id="@id/action_call" android:visible="false" android:title="@string/action_call" app:showAsAction="always" />
+    <item android:icon="@drawable/coui_toolbar_menu_icon_more" android:id="@id/action_more" android:visible="true" android:title="@string/oplus_more" app:showAsAction="always" />
+</menu>

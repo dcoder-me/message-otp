@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.mms.ui.attachment.MessageAttachmentMapView android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.oplus.mms.librcs.ui.widget.LocationItemView android:id="@id/attachment_location_view" android:layout_width="@dimen/attachment_message_view_width" android:layout_height="wrap_content" style="@style/AttachmentViewStyle" />
+    <ImageView android:id="@id/image_id_close" android:contentDescription="@string/delete" style="@style/AttachmentCloseStyle" />
+</com.oplus.mms.ui.attachment.MessageAttachmentMapView>

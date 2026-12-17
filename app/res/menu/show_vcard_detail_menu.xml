@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/action_cancel" android:visible="true" android:title="@string/oplus_cancel" app:showAsAction="always" />
+    <item android:id="@id/action_vcard_import" android:visible="true" android:title="@string/vcard_group_import_bottom_text" app:showAsAction="always" />
+</menu>

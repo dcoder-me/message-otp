@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<profiles>
+    <consumer connectionType="BT|BLE|WIFI" impl="com.oplus.mms.framework.icdf.consumer.ChatCallConsumer" limit="ANY" name="grpc_consumer" timeout="10" urn="icdf.service4:1.0">
+        <channel id="104" priority="low" reliability="disable" />
+        <channel id="110" priority="low" reliability="disable" />
+    </consumer>
+    <provider connectionType="BT|BLE|WIFI" impl="com.oplus.mms.framework.icdf.provider.ChatCallProvider" limit="ANY" name="grpc_provider" timeout="10" urn="icdf.service4:1.0">
+        <channel id="104" priority="low" reliability="disable" />
+        <channel id="110" priority="low" reliability="disable" />
+    </provider>
+</profiles>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="compose_add_contact">
+        <item>ტექსტი</item>
+        <item>vCard</item>
+    </string-array>
+    <string-array name="dial_reply_messages_exp">
+        <item>ბოდიში, ახლა ვერ ვუპასუხებ ტელეფონს.</item>
+        <item>შეიძლება მოგვიანებით დაგირეკოთ?</item>
+        <item>ახლა არ შემიძლია საუბარი. შეგიძლიათ, მოგვიანებით დამირეკოთ?</item>
+        <item>მალე მოვალ.</item>
+    </string-array>
+    <string-array name="prefEntries_mms_size">
+        <item>50 კბაიტი</item>
+        <item>100 კბაიტი</item>
+        <item>150 კბაიტი</item>
+        <item>200 კბაიტი</item>
+        <item>300 კბაიტი</item>
+    </string-array>
+    <string-array name="prefEntries_mms_validity">
+        <item>2 დღე</item>
+        <item>3 დღე</item>
+        <item>მაქსიმუმი</item>
+    </string-array>
+    <string-array name="prefEntries_set_sms_input_mode">
+        <item>GSM ალფაბეტური სისტემა</item>
+        <item>უნიკოდი</item>
+        <item>ავტომატური</item>
+    </string-array>
+    <string-array name="prefEntries_sms_validity">
+        <item>არ არის დაყენებული</item>
+        <item>1 საათი</item>
+        <item>6 საათი</item>
+        <item>12 საათი</item>
+        <item>1 დღე</item>
+        <item>მაქსიმუმი</item>
+    </string-array>
+    <string-array name="prefValues_mms_size">
+        <item>50</item>
+        <item>100</item>
+        <item>150</item>
+        <item>200</item>
+        <item>300</item>
+    </string-array>
+    <string-array name="prefValues_mms_validity">
+        <item>2</item>
+        <item>3</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="prefValues_sms_validity">
+        <item>-1</item>
+        <item>11</item>
+        <item>71</item>
+        <item>143</item>
+        <item>167</item>
+        <item>255</item>
+    </string-array>
+</resources>

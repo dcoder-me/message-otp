@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/content_layout" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/appbar_with_divider_layout" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="@color/mms_color_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/rcs_register_number" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp">
+        <View android:layout_width="2.0dp" android:layout_height="20.0dp" android:layout_toRightOf="@id/chose_country_num" android:layout_centerVertical="true" android:layout_marginStart="@dimen/DP_6" style="@style/FixedHeightDividerStyle" />
+        <com.coui.appcompat.edittext.COUIEditText android:id="@id/rcs_register_number" android:layout_width="match_parent" android:layout_height="50.0dp" android:inputType="number" app:couiDefaultStrokeColor="?couiColorPrimary" app:couiStrokeColor="?couiColorPrimary" app:quickDelete="true" style="@style/EditTextStyle" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/SP_16" android:gravity="center_vertical" android:id="@id/chose_country_num" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/default_country" android:layout_centerVertical="true" android:drawableEnd="@drawable/rcs_ic_country_down" />
+    </RelativeLayout>
+    <androidx.appcompat.widget.AppCompatButton android:textSize="@dimen/SP_16" android:textColor="@android:color/white" android:gravity="center" android:id="@id/rcs_register_btn" android:background="@drawable/rcs_btn_register" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_margin="24.0dp" android:text="@string/oplus_register" android:onClick="onClick" />
+</LinearLayout>

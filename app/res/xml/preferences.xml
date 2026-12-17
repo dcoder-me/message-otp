@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/advanced_settings_activity_title" android:key="pref_key_root"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_top_category" app:top_margin_type="small">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/pref_key_get_send_report" android:key="pref_key_get_send_report" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/pref_key_get_send_report" android:key="pref_key_get_send_report_multi" />
+        <com.coui.appcompat.preference.COUIMenuPreference android:persistent="false" android:title="@string/pref_title_mms_auto_retrieval" android:key="pref_key_mms_auto_download" app:coui_jump_mark="@drawable/coui_pop_up_next" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/pref_title_mms_auto_retrieval" android:key="pref_key_mms_auto_download_multi" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/sms_forward_setting" android:key="pref_key_forward_with_sender" android:summary="@string/sms_forward_setting_summary" android:defaultValue="true" />
+        <com.coui.appcompat.preference.COUIActivityDialogPreference android:entries="@array/prefEntries_sms_validity" android:title="@string/sms_validity_period" android:key="pref_key_sms_validity_period" android:defaultValue="@string/prefDefaultValue_set_sms_validity" android:dialogTitle="@string/prefDialogTitle_set_sms_validity" android:negativeButtonText="@null" android:entryValues="@array/prefValues_sms_validity" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/sms_validity_period" android:key="pref_key_sms_validity_period_multi" />
+        <com.coui.appcompat.preference.COUIActivityDialogPreference android:entries="@array/pref_sms_save_location_choices" android:layout="@layout/coui_preference" android:title="@string/sms_save_location" android:key="pref_key_sms_save_location" android:summary="@string/sms_save_location" android:defaultValue="Phone" android:dialogTitle="@string/sms_save_location" android:negativeButtonText="@null" android:entryValues="@array/pref_sms_save_location_values" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:layout="@layout/coui_preference" android:title="@string/sms_save_location" android:key="pref_key_sms_save_location_multi" />
+        <com.coui.appcompat.preference.COUIActivityDialogPreference android:entries="@array/prefEntries_set_sms_input_mode" android:title="@string/set_sms_input_mode" android:key="pref_key_sms_input_mode" android:defaultValue="@string/prefDefaultValue_set_sms_input_mode" android:dialogTitle="@string/set_sms_input_mode" android:negativeButtonText="@null" android:entryValues="@array/prefValues_set_sms_input_mode" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:layout="@layout/coui_preference" android:title="@string/receive_class_zero_sms" android:key="pref_key_class_zero" android:summary="@string/pref_key_subtitle_message_from_operator_when_in_call_v1" android:defaultValue="true" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/pref_title_wappush_enable" android:key="pref_key_wappush_enable" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/pref_sms_storage_title" android:key="pref_key_storage_settings">
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/pref_auto_delete_limit" android:key="pref_key_auto_delete" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUIPreference android:persistent="false" android:title="@string/pref_summary_delete_limit" android:key="pref_key_sms_delete_limit" android:dependency="pref_key_auto_delete" />
+        <com.coui.appcompat.preference.COUIPreference android:persistent="false" android:layout="@layout/coui_preference" android:title="@string/pref_summary_delete_limit_mms" android:key="pref_key_mms_delete_limit" android:dependency="pref_key_auto_delete" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_display_system">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/pref_title_sms_center_text" android:key="pref_smscenter_text" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/pref_title_sms_center_text" android:key="pref_smscenter_text_multi" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/sim_manage_messages_title" android:key="pref_key_manage_sim_messages" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:layout="@layout/coui_preference" android:title="@string/pref_title_storage_status" android:key="pref_key_storage_status" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/cell_broadcast" android:key="pref_key_cell_broadcast">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/cell_broadcast_settings" android:key="pref_key_cell_broadcast_settings" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:layout="@layout/coui_preference" android:title="@string/cell_broadcast_records" android:key="pref_key_cell_broadcast_records" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_mms_settings">
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/pref_title_mms_group_mms" android:key="pref_key_mms_group_mms_multi" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/pref_title_mms_group_mms" android:key="pref_key_mms_group_mms" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUIActivityDialogPreference android:entries="@array/prefEntries_mms_validity" android:title="@string/mms_validity_period" android:key="pref_key_mms_validity_period" android:defaultValue="@string/prefDefaultValue_set_mms_validity" android:dialogTitle="@string/prefDialogTitle_set_mms_validity" android:negativeButtonText="@null" android:entryValues="@array/prefValues_mms_validity" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/mms_validity_period" android:key="pref_key_mms_validity_period_multi" />
+        <com.coui.appcompat.preference.COUIActivityDialogPreference android:entries="@array/prefEntries_mms_size" android:title="@string/pref_title_set_mms_size" android:key="pref_set_max_mms_size" android:defaultValue="@string/prefDefaultValue_set_mms_size" android:dialogTitle="@string/prefDialogTitle_set_mms_size" android:negativeButtonText="@null" android:entryValues="@array/prefValues_mms_size" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/pref_title_mms_read_reports" android:key="pref_key_mms_read_reports" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/pref_title_mms_read_reports" android:key="pref_key_mms_read_reports_multi" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:layout="@layout/coui_preference" android:title="@string/pref_title_mms_auto_reply_read_reports" android:key="pref_key_mms_auto_reply_read_reports" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:layout="@layout/coui_preference" android:title="@string/pref_title_mms_auto_reply_read_reports" android:key="pref_key_mms_auto_reply_read_reports_multi" />
+        <com.coui.appcompat.preference.COUIActivityDialogPreference android:entries="@array/pref_entries_creation_mode" android:layout="@layout/coui_preference" android:title="@string/create_mode_setting_name" android:key="pref_key_creation_mode" android:summary="@string/create_mode_free" android:defaultValue="3" android:dialogTitle="@string/create_mode_setting_name" android:negativeButtonText="@null" android:entryValues="@array/pref_values_creation_mode" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <androidx.preference.Preference android:layout="@layout/oplus_preference_bottom" android:selectable="false" />
+</androidx.preference.PreferenceScreen>

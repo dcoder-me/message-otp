@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Échec de l’enregistrement de %d pièce jointe</item>
+        <item quantity="other">Échec de l’enregistrement de %d pièces jointes</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s mot-clé</item>
+        <item quantity="other">%1$s mots-clés</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d message bloqué</item>
+        <item quantity="other">%1$d messages bloqués</item>
+    </plurals>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/attachment_chooser_root" android:layout_width="match_parent" android:layout_height="wrap_content" android:importantForAccessibility="no" android:paddingStart="@dimen/DP_18" android:paddingEnd="@dimen/DP_18"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.oplus.mms.rcs.mediapicker.MoreAttachmentGridView android:id="@id/more_attachment" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:listSelector="@android:color/transparent" android:horizontalSpacing="@dimen/DP_8" />
+    <com.coui.appcompat.scrollview.COUIHorizontalScrollView android:scrollbarStyle="insideOverlay" android:layout_gravity="center" android:id="@id/horizontal_scroll_container" android:visibility="gone" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true" android:fadeScrollbars="false">
+        <LinearLayout android:orientation="horizontal" android:id="@id/horizontal_attachment_container" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.coui.appcompat.scrollview.COUIHorizontalScrollView>
+</FrameLayout>

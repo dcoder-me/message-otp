@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Persoană de contact nevalidă</item>
+        <item quantity="few">Contacte incorecte</item>
+        <item quantity="other">Persoane de contact nevalide</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Un atașament gata de trimis</item>
+        <item quantity="few">%d fișiere atașate gata de trimitere</item>
+        <item quantity="other">%d de atașamente gata de trimis</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d element, %2$s</item>
+        <item quantity="few">%1$d articole. %2$s</item>
+        <item quantity="other">%1$d elemente, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Nu s-a putut salva %d fișier atașat</item>
+        <item quantity="few">%d fișiere atașate nu au putu fi salvate</item>
+        <item quantity="other">Nu s-au putut salva %d fișiere atașate</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Pagina %1$d din %2$d</item>
+        <item quantity="few">Pagina %1$d din %2$d</item>
+        <item quantity="other">Pagina %1$d din %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d contact</item>
+        <item quantity="few">%1$d contacte</item>
+        <item quantity="other">%1$d contacte</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Se șterg peste %d zi</item>
+        <item quantity="few">Se șterge peste %d zile</item>
+        <item quantity="other">Se șterg peste %d de zile</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s mesaj va fi șters de pe acest dispozitiv. Mesajele șterse sunt păstrate în „Șterse recent” 30 de zile.</item>
+        <item quantity="few">%s mesaje vor fi șterse de pe acest dispozitiv. Mesajele șterse sunt păstrate în „Șterse recent” 30 de zile.</item>
+        <item quantity="other">%s de mesaje vor fi șterse de pe acest dispozitiv. Mesajele șterse sunt păstrate în „Șterse recent” 30 de zile.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Ștergeți %s mesaj?</item>
+        <item quantity="few">Ștergeți %s mesaje?</item>
+        <item quantity="other">Ștergeți %s mesaje?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s conversație va fi ștearsă de pe acest dispozitiv. Conversațiile șterse sunt păstrate în „Șterse recent” 30 de zile.</item>
+        <item quantity="few">%s conversații vor fi șterse de pe acest dispozitiv. Conversațiile șterse sunt păstrate în „Șterse recent” 30 de zile.</item>
+        <item quantity="other">%s de conversații vor fi șterse de pe acest dispozitiv. Conversațiile șterse sunt păstrate în „Șterse recent” 30 de zile.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Ștergeți %s conversație?</item>
+        <item quantity="few">Ștergeți %s conversații?</item>
+        <item quantity="other">Ștergeți %s de conversații?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Recuperați %d mesaj?</item>
+        <item quantity="few">Recuperați %d mesaje?</item>
+        <item quantity="other">Recuperați %d de mesaje?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s cuvânt cheie</item>
+        <item quantity="few">%1$s cuvinte cheie</item>
+        <item quantity="other">%1$s cuvinte cheie</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d notificare nouă</item>
+        <item quantity="few">%d notificări noi</item>
+        <item quantity="other">%d de notificări noi</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d mesaj blocat</item>
+        <item quantity="few">%1$d mesaje blocate</item>
+        <item quantity="other">%1$d mesaje blocate</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s necitit]</item>
+        <item quantity="few">[%1$s necitite]</item>
+        <item quantity="other">[%1$s necitite]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Mesaj nou</item>
+        <item quantity="few">%d mesaje noi</item>
+        <item quantity="other">%d de mesaje noi</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d minut</item>
+        <item quantity="few">%d minute</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d conversație</item>
+        <item quantity="few">%d conversații</item>
+        <item quantity="other">%d de conversații</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d mesaj</item>
+        <item quantity="few">%d mesaje</item>
+        <item quantity="other">%d de mesaje</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d serviciu robot de chat găsit</item>
+        <item quantity="few">%1$d servicii roboți de chat găsite</item>
+        <item quantity="other">%1$d de servicii roboți de chat găsite</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Recuperați %d conversație?</item>
+        <item quantity="few">Recuperați %d conversații?</item>
+        <item quantity="other">Recuperați %d de conversații?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d notificare nouă</item>
+        <item quantity="few">%d notificări noi</item>
+        <item quantity="other">%d notificări noi</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s conversație va fi ștearsă definitiv de pe acest dispozitiv.</item>
+        <item quantity="few">%s conversații vor fi șterse definitiv de pe acest dispozitiv.</item>
+        <item quantity="other">%s de conversații vor fi șterse definitiv de pe acest dispozitiv.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s mesaj va fi șters definitiv de pe acest dispozitiv.</item>
+        <item quantity="few">%s mesaje vor fi șterse definitiv de pe acest dispozitiv.</item>
+        <item quantity="other">%s mesaje vor fi șterse definitiv de pe acest dispozitiv.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d mesaj]</item>
+        <item quantity="few">[%1$d mesaje]</item>
+        <item quantity="other">[%1$d mesaje]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d eveniment</item>
+        <item quantity="few">%d evenimente</item>
+        <item quantity="other">%d evenimente</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d contact</item>
+        <item quantity="few">%d contacte</item>
+        <item quantity="other">%d contacte</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d participant</item>
+        <item quantity="few">%d participanți</item>
+        <item quantity="other">%d de participanți</item>
+    </plurals>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.appbar.AppBarLayout android:id="@id/appBarLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp" app:layout_behavior="@string/second_activity_behavior" style="@style/BackgroundNullStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.common.widget.COUIToolbarWithEditMode android:id="@id/toolbar" android:background="@drawable/coui_toolbar_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/toolbar_min_height" app:supportTitleTextAppearance="@style/textAppearanceSecondTitle" />
+    <View android:id="@id/divider_line" android:layout_height="@dimen/mms_one_px" android:alpha="0.0" style="@style/TitleDividerStyle" />
+</com.google.android.material.appbar.AppBarLayout>

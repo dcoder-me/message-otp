@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Nieprawidłowy kontakt</item>
+        <item quantity="few">Nieprawidłowe kontakty</item>
+        <item quantity="many">Nieprawidłowe kontakty</item>
+        <item quantity="other">Nieprawidłowe kontakty</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Jeden załącznik gotowy do wysłania</item>
+        <item quantity="few">%d załączniki gotowe do wysłania</item>
+        <item quantity="many">%d załączników gotowych do wysłania</item>
+        <item quantity="other">%d załącznika gotowe do wysłania</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">Elementy: %1$d, %2$s</item>
+        <item quantity="few">%1$d elementy, %2$s</item>
+        <item quantity="many">%1$d elementów, %2$s</item>
+        <item quantity="other">Elementy: %1$d, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Nie udało się zapisać %d załącznika</item>
+        <item quantity="few">Nie udało się zapisać %d załączników</item>
+        <item quantity="many">Nie udało się zapisać %d załączników</item>
+        <item quantity="other">Nie udało się zapisać %d załączników</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Strona %1$d z %2$d</item>
+        <item quantity="few">Strona %1$d z %2$d</item>
+        <item quantity="many">Strona %1$d z %2$d</item>
+        <item quantity="other">Strona %1$d z %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">Kontakty: %1$d</item>
+        <item quantity="few">Kontakty: %1$d</item>
+        <item quantity="many">Kontakty: %1$d</item>
+        <item quantity="other">Kontakty: %1$d</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Usunięcie za %d dzień</item>
+        <item quantity="few">Usunięcie za %d dni</item>
+        <item quantity="many">Usunięcie za %d dni</item>
+        <item quantity="other">Usunięcie za %d dni</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">Wiadomość (%s) zostanie usunięta z tego urządzenia. Usunięte wiadomości są przechowywane w folderze „Ostatnio usunięte” przez 30 dni.</item>
+        <item quantity="few">Wiadomości (%s) zostaną usunięte z tego urządzenia. Usunięte wiadomości są przechowywane w folderze „Ostatnio usunięte” przez 30 dni.</item>
+        <item quantity="many">Wiadomości (%s) zostaną usunięte z tego urządzenia. Usunięte wiadomości są przechowywane w folderze „Ostatnio usunięte” przez 30 dni.</item>
+        <item quantity="other">Wiadomości (%s) zostaną usunięte z tego urządzenia. Usunięte wiadomości są przechowywane w folderze „Ostatnio usunięte” przez 30 dni.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Usunąć %s wiadomość?</item>
+        <item quantity="few">Usunąć %s wiadomości?</item>
+        <item quantity="many">Usunąć %s wiadomości?</item>
+        <item quantity="other">Usunąć %s wiadomości?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">Konwersacja (%s) zostanie usunięta z tego urządzenia. Usunięte konwersacje są przechowywane w folderze „Ostatnio usunięte” przez 30 dni.</item>
+        <item quantity="few">Konwersacje (%s) zostaną usunięte z tego urządzenia. Usunięte konwersacje są przechowywane w folderze „Ostatnio usunięte” przez 30 dni.</item>
+        <item quantity="many">Konwersacje (%s) zostaną usunięte z tego urządzenia. Usunięte konwersacje są przechowywane w folderze „Ostatnio usunięte” przez 30 dni.</item>
+        <item quantity="other">Konwersacje (%s) zostaną usunięte z tego urządzenia. Usunięte konwersacje są przechowywane w folderze „Ostatnio usunięte” przez 30 dni.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Usunąć %s konwersację?</item>
+        <item quantity="few">Usunąć %s konwersacje?</item>
+        <item quantity="many">Usunąć %s konwersacje?</item>
+        <item quantity="other">Usunąć %s konwersacje?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Odzyskać %d wiadomość?</item>
+        <item quantity="few">Odzyskać %d wiadomości?</item>
+        <item quantity="many">Odzyskać %d wiadomości?</item>
+        <item quantity="other">Odzyskać %d wiadomości?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s słowo kluczowe</item>
+        <item quantity="few">%1$s słowa kluczowe</item>
+        <item quantity="many">%1$s słów kluczowych</item>
+        <item quantity="other">Słów kluczowych: %1$s</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nowe powiadomienie</item>
+        <item quantity="few">%d nowe powiadomienia</item>
+        <item quantity="many">%d nowych powiadomień</item>
+        <item quantity="other">%d nowego powiadomienia</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d wiadomość zablokowana</item>
+        <item quantity="few">%1$d zablokowane wiadomości</item>
+        <item quantity="many">%1$d zablokowanych wiadomości</item>
+        <item quantity="other">Zablokowane wiadomości: %1$d</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[Nieprzeczytanych: %1$s]</item>
+        <item quantity="few">[%1$s nieprzeczytane]</item>
+        <item quantity="many">[%1$s nieprzeczytanych]</item>
+        <item quantity="other">[Nieprzeczytanych: %1$s]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Nowa wiadomość</item>
+        <item quantity="few">%d nowe wiadomości</item>
+        <item quantity="many">%d nowych wiadomości</item>
+        <item quantity="other">%d nowej wiadomości</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d min</item>
+        <item quantity="few">%d min</item>
+        <item quantity="many">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d czatu</item>
+        <item quantity="few">%d czatów</item>
+        <item quantity="many">%d czatów</item>
+        <item quantity="other">%d czatów</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d wiadomość</item>
+        <item quantity="few">%d wiadomości</item>
+        <item quantity="many">%d wiadomości</item>
+        <item quantity="other">%d wiadomości</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">Znaleziono %1$d chatbota usługi</item>
+        <item quantity="few">Znaleziono następującą liczbę chatbotów usług: %1$d</item>
+        <item quantity="many">Znaleziono następującą liczbę chatbotów usług: %1$d</item>
+        <item quantity="other">Znaleziono następującą liczbę chatbotów usług: %1$d</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Odzyskać %d konwersację?</item>
+        <item quantity="few">Odzyskać konwersacje (%d)?</item>
+        <item quantity="many">Odzyskać konwersacje (%d)?</item>
+        <item quantity="other">Odzyskać konwersacje (%d)?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">Nowe powiadomienia: %d</item>
+        <item quantity="few">%d nowe powiadomienia</item>
+        <item quantity="many">%d nowych powiadomień</item>
+        <item quantity="other">Nowe powiadomienia: %d</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">Konwersacja (%s) zostanie trwale usunięta z tego urządzenia.</item>
+        <item quantity="few">Konwersacje (%s) zostaną trwale usunięte z tego urządzenia.</item>
+        <item quantity="many">Konwersacje (%s) zostaną trwale usunięte z tego urządzenia.</item>
+        <item quantity="other">Konwersacje (%s) zostaną trwale usunięte z tego urządzenia.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">Ta wiadomość (%s) zostanie trwale usunięta z tego urządzenia.</item>
+        <item quantity="few">Te wiadomości (%s) zostaną trwale usunięte z tego urządzenia.</item>
+        <item quantity="many">Te wiadomości (%s) zostaną trwale usunięte z tego urządzenia.</item>
+        <item quantity="other">Wiadomości (%s) zostaną trwale usunięte z tego urządzenia.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d wiadomość]</item>
+        <item quantity="few">[wiadomości: %1$d]</item>
+        <item quantity="many">[wiadomości: %1$d]</item>
+        <item quantity="other">[wiadomości: %1$d]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">Wydarzeń: %d</item>
+        <item quantity="few">Wydarzeń: %d</item>
+        <item quantity="many">Wydarzeń: %d</item>
+        <item quantity="other">Wydarzeń: %d</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kontakt</item>
+        <item quantity="few">%d kontakty</item>
+        <item quantity="many">%d kontaktów</item>
+        <item quantity="other">Kontakty: %d</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d uczestnik</item>
+        <item quantity="few">%d uczestnicy</item>
+        <item quantity="many">%d uczestników</item>
+        <item quantity="other">%d uczestnika</item>
+    </plurals>
+</resources>

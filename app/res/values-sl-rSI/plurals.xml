@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d element, %2$s</item>
+        <item quantity="two">%1$d elementa, %2$s</item>
+        <item quantity="few">%1$d elementi, %2$s</item>
+        <item quantity="other">Št. elementov: %1$d, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d priloge ni bilo mogoče shraniti</item>
+        <item quantity="two">%d prilog ni bilo mogoče shraniti</item>
+        <item quantity="few">%d prilog ni bilo mogoče shraniti</item>
+        <item quantity="other">%d prilog ni bilo mogoče shraniti</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Stran %1$d od %2$d</item>
+        <item quantity="two">Stran %1$d od %2$d</item>
+        <item quantity="few">Stran %1$d od %2$d</item>
+        <item quantity="other">Stran %1$d od %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d stik</item>
+        <item quantity="two">%1$d stika</item>
+        <item quantity="few">%1$d stiki</item>
+        <item quantity="other">%1$d stikov</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Brisanje čez %d dan</item>
+        <item quantity="two">Brisanje čez %d dni</item>
+        <item quantity="few">Brisanje čez %d dni</item>
+        <item quantity="other">Brisanje čez %d dni</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s sporočilo bo izbrisano iz naprave. Izbrisana sporočila 30 dni ostanejo v mapi »Nedavno izbrisano«.</item>
+        <item quantity="two">%s sporočili bosta izbrisani iz te naprave. Izbrisani sporočili 30 dni ostanejo v mapi »Nedavno izbrisano«.</item>
+        <item quantity="few">%s sporočila bodo izbrisana iz te naprave. Izbrisana sporočila 30 dni ostanejo v mapi »Nedavno izbrisano«.</item>
+        <item quantity="other">%s sporočil bo izbrisanih iz te naprave. Izbrisana sporočila 30 dni ostanejo v mapi »Nedavno izbrisano«.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Ali želite izbrisati %s sporočilo?</item>
+        <item quantity="two">Ali želite izbrisati %s sporočili?</item>
+        <item quantity="few">Ali želite izbrisati %s sporočila?</item>
+        <item quantity="other">Ali želite izbrisati %s sporočil?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s pogovor bo izbrisan iz naprave. Izbrisani pogovori 30 dni ostanejo v mapi »Nedavno izbrisano«.</item>
+        <item quantity="two">%s pogovora bosta izbrisana iz te naprave. Izbrisani pogovori 30 dni ostanejo v mapi »Nedavno izbrisano«.</item>
+        <item quantity="few">%s pogovori bodo izbrisani iz te naprave. Izbrisani pogovori 30 dni ostanejo v mapi »Nedavno izbrisano«.</item>
+        <item quantity="other">%s pogovorov bo izbrisanih iz te naprave. Izbrisani pogovori 30 dni ostanejo v mapi »Nedavno izbrisano«.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Ali želite izbrisati %s pogovor?</item>
+        <item quantity="two">Ali želite izbrisati %s pogovora?</item>
+        <item quantity="few">Ali želite izbrisati %s pogovore?</item>
+        <item quantity="other">Ali želite izbrisati %s pogovorov?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Ali želite obnoviti %d sporočilo?</item>
+        <item quantity="two">Ali želite obnoviti %d sporočili?</item>
+        <item quantity="few">Ali želite obnoviti %d sporočila?</item>
+        <item quantity="other">Ali želite obnoviti %d sporočil?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">Št. ključnih besed: %1$s</item>
+        <item quantity="two">%1$s ključni besedi</item>
+        <item quantity="few">%1$s ključne besede</item>
+        <item quantity="other">Št. ključnih besed: %1$s</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d blokirano sporočilo</item>
+        <item quantity="two">Blokirani sta bili %1$d sporočili</item>
+        <item quantity="few">Blokirana so bila %1$d sporočila</item>
+        <item quantity="other">Št. blokiranih sporočil: %1$d</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s neprebrano]</item>
+        <item quantity="two">[%1$s neprebrani]</item>
+        <item quantity="few">[%1$s neprebrana]</item>
+        <item quantity="other">[%1$s neprebrano]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d klepeta</item>
+        <item quantity="two">%d klepetov</item>
+        <item quantity="few">%d klepetov</item>
+        <item quantity="other">%d klepetov</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d sporočila</item>
+        <item quantity="two">%d sporočil</item>
+        <item quantity="few">%d sporočil</item>
+        <item quantity="other">%d sporočil</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">Najden je bil %1$d klepetalni robot za storitve</item>
+        <item quantity="two">Najdena sta bila %1$d klepetalna robota za storitve</item>
+        <item quantity="few">Najdeni so bili %1$d klepetalni roboti za storitve</item>
+        <item quantity="other">Najdenih je bilo %1$d klepetalnih robotov za storitve</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Ali želite obnoviti %d pogovor?</item>
+        <item quantity="two">Ali želite obnoviti %d pogovora?</item>
+        <item quantity="few">Ali želite obnoviti %d pogovore?</item>
+        <item quantity="other">Ali želite obnoviti %d pogovorov?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d novo obvestilo</item>
+        <item quantity="two">%d novi obvestili</item>
+        <item quantity="few">%d nova obvestila</item>
+        <item quantity="other">Št. novih obvestil: %d</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s sporočilo bo trajno izbrisano iz naprave.</item>
+        <item quantity="two">%s pogovora bosta trajno izbrisana iz te naprave.</item>
+        <item quantity="few">%s pogovori bodo trajno izbrisani iz te naprave.</item>
+        <item quantity="other">%s pogovorov bo trajno izbrisanih iz te naprave.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s sporočilo bo trajno izbrisano iz te naprave.</item>
+        <item quantity="two">%s sporočili bosta trajno izbrisani iz te naprave.</item>
+        <item quantity="few">%s sporočila bodo trajno izbrisana iz te naprave.</item>
+        <item quantity="other">%s sporočil bo trajno izbrisanih iz te naprave.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d sporočilo]</item>
+        <item quantity="two">[%1$d sporočili]</item>
+        <item quantity="few">[%1$d sporočila]</item>
+        <item quantity="other">[%1$d sporočil]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d dogodek</item>
+        <item quantity="two">%d dogodka</item>
+        <item quantity="few">%d dogodki</item>
+        <item quantity="other">%d dogodkov</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d stik</item>
+        <item quantity="two">%d stika</item>
+        <item quantity="few">%d stiki</item>
+        <item quantity="other">%d stikov</item>
+    </plurals>
+</resources>

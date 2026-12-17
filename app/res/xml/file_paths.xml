@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path name="my_cache" />
+    <files-path name="voicemails" path="voicemails/" />
+    <files-path name="mms_files" path="../files/" />
+    <external-path name="external_mms_cache" path="./Android/data/com.android.mms/cache" />
+    <root-path name="rcs_files" path="" />
+    <files-path name="service_icon" path="data_dir" />
+</paths>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Nevažeći kontakti</item>
+        <item quantity="few">Nevažeći kontakti</item>
+        <item quantity="other">Nevažeći kontakti</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">%d privitak spreman je za slanje</item>
+        <item quantity="few">%d privitka spremna su za slanje</item>
+        <item quantity="other">%d privitaka spremno je za slanje</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Spremanje %d privitka nije uspjelo</item>
+        <item quantity="few">Spremanje %d privitaka nije uspjelo</item>
+        <item quantity="other">Spremanje %d privitaka nije uspjelo</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nova obavijest</item>
+        <item quantity="few">%d nove obavijesti</item>
+        <item quantity="other">%d novih obavijesti</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">%d nova poruka</item>
+        <item quantity="few">%d nove poruke</item>
+        <item quantity="other">%d novih poruka</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d min</item>
+        <item quantity="few">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kontakt</item>
+        <item quantity="few">%d kontakta</item>
+        <item quantity="other">%d kontakata</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d sudionik</item>
+        <item quantity="few">%d sudionika</item>
+        <item quantity="other">%d sudionika</item>
+    </plurals>
+</resources>

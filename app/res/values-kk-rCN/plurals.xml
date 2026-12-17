@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d نىسان، %2$s</item>
+        <item quantity="other">%1$d نىسان، %2$s</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s دانا كىندىك ٴسوز</item>
+        <item quantity="other">%1$s دانا كىندىك ٴسوز</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">سىزگە %1$d حاباردى توسىپ بەردى</item>
+        <item quantity="other">سىزگە %1$d حاباردى توسىپ بەردى</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s تارماق]</item>
+        <item quantity="other">[%1$s تارماق]</item>
+    </plurals>
+</resources>

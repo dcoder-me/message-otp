@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="zero">جهات الاتصال غير صالحة</item>
+        <item quantity="one">جهة اتصال غير صالحة</item>
+        <item quantity="two">جهتا الاتصال غير صالحتين</item>
+        <item quantity="few">جهات الاتصال غير صالحة</item>
+        <item quantity="many">جهات الاتصال غير صالحة</item>
+        <item quantity="other">جهات اتصال غير صالحة</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="zero">%d مرفق جاهز للإرسال</item>
+        <item quantity="one">مرفق واحد جاهز للإرسال</item>
+        <item quantity="two">مرفقان جاهزان للإرسال</item>
+        <item quantity="few">%d مرفقات جاهزة للإرسال</item>
+        <item quantity="many">%d مرفقًا جاهزًا للإرسال</item>
+        <item quantity="other">%d من المرفقات الجاهزة للإرسال</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="zero">%1$d عنصر، %2$s</item>
+        <item quantity="one">%1$d عنصر، %2$s</item>
+        <item quantity="two">عنصران، %2$s</item>
+        <item quantity="few">%1$d عناصر، %2$s</item>
+        <item quantity="many">%1$d عنصرًا، %2$s</item>
+        <item quantity="other">%1$d من العناصر، %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="zero">فشل في حفظ %d مرفق</item>
+        <item quantity="one">فشل في حفظ %d من المرفقات</item>
+        <item quantity="two">فشل في حفظ مرفقين</item>
+        <item quantity="few">فشل في حفظ %d مرفقات</item>
+        <item quantity="many">فشل في حفظ %d مرفقًا</item>
+        <item quantity="other">فشل في حفظ %d من المرفقات</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="zero">حاول مرة أخرى خلال %d من الثواني</item>
+        <item quantity="one">حاول مرة أخرى خلال %d ثانية</item>
+        <item quantity="two">حاول مرة أخرى خلال %d من الثواني</item>
+        <item quantity="few">حاول مرة أخرى خلال %d من الثواني</item>
+        <item quantity="many">حاول مرة أخرى خلال %d من الثواني</item>
+        <item quantity="other">حاول مرة أخرى خلال %d من الثواني</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="zero">صفحة %1$d من %2$d</item>
+        <item quantity="one">صفحة %1$d من %2$d</item>
+        <item quantity="two">صفحة %1$d من %2$d</item>
+        <item quantity="few">صفحة %1$d من %2$d</item>
+        <item quantity="many">صفحة %1$d من %2$d</item>
+        <item quantity="other">صفحة %1$d من %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="zero">%1$d جهة اتصال</item>
+        <item quantity="one">جهة اتصال واحدة</item>
+        <item quantity="two">جهتا اتصال</item>
+        <item quantity="few">%1$d جهات اتصال</item>
+        <item quantity="many">%1$d جهة اتصال</item>
+        <item quantity="other">%1$d جهة اتصال</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="zero">سيتم الحذف في غضون %d يوم</item>
+        <item quantity="one">سيتم الحذف في غضون يوم واحد</item>
+        <item quantity="two">سيتم الحذف في غضون يومين</item>
+        <item quantity="few">سيتم الحذف في غضون %d أيام</item>
+        <item quantity="many">سيتم الحذف في غضون %d يومًا</item>
+        <item quantity="other">سيتم الحذف في غضون %d يوم</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="zero">سيتم حذف %s رسالة من هذا الجهاز. يتم الاحتفاظ بالرسائل المحذوفة في \"المحذوف مؤخرًا\" لمدة ٣٠ يومًا.</item>
+        <item quantity="one">سيتم حذف رسالة واحدة من هذا الجهاز. يتم الاحتفاظ بالرسائل المحذوفة في \"المحذوف مؤخرًا\" لمدة ٣٠ يومًا.</item>
+        <item quantity="two">سيتم حذف رسالتين من هذا الجهاز. يتم الاحتفاظ بالرسائل المحذوفة في \"المحذوف مؤخرًا\" لمدة ٣٠ يومًا.</item>
+        <item quantity="few">سيتم حذف %s رسائل من هذا الجهاز. يتم الاحتفاظ بالرسائل المحذوفة في \"المحذوف مؤخرًا\" لمدة ٣٠ يومًا.</item>
+        <item quantity="many">سيتم حذف %s رسالة من هذا الجهاز. يتم الاحتفاظ بالرسائل المحذوفة في \"المحذوف مؤخرًا\" لمدة ٣٠ يومًا.</item>
+        <item quantity="other">سيتم حذف %s رسالة من هذا الجهاز. يتم الاحتفاظ بالرسائل المحذوفة في \"المحذوف مؤخرًا\" لمدة ٣٠ يومًا.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="zero">حذف %s رسالة؟</item>
+        <item quantity="one">حذف رسالة واحدة؟</item>
+        <item quantity="two">حذف رسالتين؟</item>
+        <item quantity="few">حذف %s رسائل؟</item>
+        <item quantity="many">حذف %s رسالة؟</item>
+        <item quantity="other">حذف %s رسالة؟</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="zero">سيتم حذف %s محادثة من هذا الجهاز. يتم الاحتفاظ بالمحادثات المحذوفة في \"المحذوف مؤخرًا\" لمدة ٣٠ يومًا.</item>
+        <item quantity="one">سيتم حذف محادثة واحدة من هذا الجهاز. يتم الاحتفاظ بالمحادثات المحذوفة في \"المحذوف مؤخرًا\" لمدة ٣٠ يومًا.</item>
+        <item quantity="two">سيتم حذف محادثتين من هذا الجهاز. يتم الاحتفاظ بالمحادثات المحذوفة في \"المحذوف مؤخرًا\" لمدة ٣٠ يومًا.</item>
+        <item quantity="few">سيتم حذف %s محادثات من هذا الجهاز. يتم الاحتفاظ بالمحادثات المحذوفة في \"المحذوف مؤخرًا\" لمدة ٣٠ يومًا.</item>
+        <item quantity="many">سيتم حذف %s محادثة من هذا الجهاز. يتم الاحتفاظ بالمحادثات المحذوفة في \"المحذوف مؤخرًا\" لمدة ٣٠ يومًا.</item>
+        <item quantity="other">سيتم حذف %s محادثة من هذا الجهاز. يتم الاحتفاظ بالمحادثات المحذوفة في \"المحذوف مؤخرًا\" لمدة ٣٠ يومًا.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="zero">هل تريد حذف %s محادثة؟</item>
+        <item quantity="one">هل تريد حذف محادثة واحدة؟</item>
+        <item quantity="two">هل تريد حذف محادثتين؟</item>
+        <item quantity="few">هل تريد حذف %s محادثات؟</item>
+        <item quantity="many">هل تريد حذف %s محادثة؟</item>
+        <item quantity="other">هل تريد حذف %s محادثة؟</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="zero">هل تريد استرداد %d رسالة؟</item>
+        <item quantity="one">هل تريد استرداد رسالة واحدة؟</item>
+        <item quantity="two">هل تريد استرداد رسالتين؟</item>
+        <item quantity="few">هل تريد استرداد %d رسائل؟</item>
+        <item quantity="many">هل تريد استرداد %d رسالة؟</item>
+        <item quantity="other">هل تريد استرداد %d رسالة؟</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="zero">لا يمكن إضافة أكثر من %d من المستلمين</item>
+        <item quantity="one">لا يمكن إضافة أكثر من %d مستلم</item>
+        <item quantity="two">لا يمكن إضافة أكثر من %d من المستلمين</item>
+        <item quantity="few">لا يمكن إضافة أكثر من %d من المستلمين</item>
+        <item quantity="many">لا يمكن إضافة أكثر من %d من المستلمين</item>
+        <item quantity="other">لا يمكن إضافة أكثر من %d من المستلمين</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="zero">%1$s كلمة أساسية</item>
+        <item quantity="one">%1$s من الكلمات الرئيسية</item>
+        <item quantity="two">كلمتان أساسيتان</item>
+        <item quantity="few">%1$s كلمات أساسية</item>
+        <item quantity="many">%1$s كلمة أساسية</item>
+        <item quantity="other">%1$s من الكلمات الرئيسية</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="zero">إضافة حتى %d من المستلمين</item>
+        <item quantity="one">إضافة حتى %d مستلم</item>
+        <item quantity="two">إضافة حتى %d من المستلمين</item>
+        <item quantity="few">إضافة حتى %d من المستلمين</item>
+        <item quantity="many">إضافة حتى %d من المستلمين</item>
+        <item quantity="other">إضافة حتى %d من المستلمين</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="zero">%d إشعار جديد</item>
+        <item quantity="one">إشعار جديد واحد (%d)</item>
+        <item quantity="two">إشعاران جديدان (%d)</item>
+        <item quantity="few">%d إشعارات جديدة</item>
+        <item quantity="many">%d إشعارًا جديدًا</item>
+        <item quantity="other">%d إشعار جديد</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="zero">تم حظر %1$d رسالة</item>
+        <item quantity="one">تم حظر %1$d رسالة</item>
+        <item quantity="two">تم حظر رسالتين</item>
+        <item quantity="few">تم حظر %1$d رسائل</item>
+        <item quantity="many">تم حظر %1$d رسالة</item>
+        <item quantity="other">تم حظر %1$d من الرسائل</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="zero">[%1$s غير مقروءة]</item>
+        <item quantity="one">[%1$s غير مقروء]</item>
+        <item quantity="two">[%1$s غير مقروءين]</item>
+        <item quantity="few">[%1$s غير مقروءة]</item>
+        <item quantity="many">[%1$s غير مقروءة]</item>
+        <item quantity="other">[%1$s غير مقروء]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="zero">%d رسالة جديدة</item>
+        <item quantity="one">رسالة جديدة</item>
+        <item quantity="two">رسالتان جديدتان</item>
+        <item quantity="few">%d رسائل جديدة</item>
+        <item quantity="many">%d رسالة جديدة</item>
+        <item quantity="other">%d من الرسائل الجديدة</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="zero">%d د</item>
+        <item quantity="one">%d دقيقة</item>
+        <item quantity="two">%d د</item>
+        <item quantity="few">%d د</item>
+        <item quantity="many">%d د</item>
+        <item quantity="other">%d د</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="zero">%d محادثة</item>
+        <item quantity="one">محادثة واحدة</item>
+        <item quantity="two">محادثتان</item>
+        <item quantity="few">%d محادثات</item>
+        <item quantity="many">%d محادثة</item>
+        <item quantity="other">%d محادثة</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="zero">%d رسالة</item>
+        <item quantity="one">رسالة واحدة</item>
+        <item quantity="two">رسالتان</item>
+        <item quantity="few">%d رسائل</item>
+        <item quantity="many">%d رسالة</item>
+        <item quantity="other">%d رسالة</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="zero">تم العثور على %1$d روبوت دردشة خاص بالخدمة</item>
+        <item quantity="one">تم العثور على روبوت دردشة واحد خاص بالخدمة</item>
+        <item quantity="two">تم العثور على روبوتي دردشة خاصين بالخدمة</item>
+        <item quantity="few">تم العثور على %1$d روبوتات دردشة خاصة بالخدمة</item>
+        <item quantity="many">تم العثور على %1$d روبوت دردشة خاص بالخدمة</item>
+        <item quantity="other">تم العثور على %1$d روبوت دردشة خاص بالخدمة</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="zero">هل تريد استرداد %d محادثة؟</item>
+        <item quantity="one">هل تريد استرداد محادثة واحدة؟</item>
+        <item quantity="two">هل تريد استرداد محادثتين؟</item>
+        <item quantity="few">هل تريد استرداد %d محادثات؟</item>
+        <item quantity="many">هل تريد استرداد %d محادثة؟</item>
+        <item quantity="other">هل تريد استرداد %d محادثة؟</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="zero">%d من الإشعارات الجديدة</item>
+        <item quantity="one">إشعار جديد %d</item>
+        <item quantity="two">%d من الإشعارات الجديدة</item>
+        <item quantity="few">%d من الإشعارات الجديدة</item>
+        <item quantity="many">%d من الإشعارات الجديدة</item>
+        <item quantity="other">%d من الإشعارات الجديدة</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="zero">سيتم حذف %s محادثة نهائيًا من هذا الجهاز.</item>
+        <item quantity="one">سيتم حذف محادثة واحدة نهائيًا من هذا الجهاز.</item>
+        <item quantity="two">سيتم حذف محادثتين نهائيًا من هذا الجهاز.</item>
+        <item quantity="few">سيتم حذف %s محادثات نهائيًا من هذا الجهاز.</item>
+        <item quantity="many">سيتم حذف %s محادثة نهائيًا من هذا الجهاز.</item>
+        <item quantity="other">سيتم حذف %s محادثة نهائيًا من هذا الجهاز.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="zero">سيتم حذف %s رسالة نهائيًا من هذا الجهاز.</item>
+        <item quantity="one">سيتم حذف رسالة واحدة نهائيًا من هذا الجهاز.</item>
+        <item quantity="two">سيتم حذف رسالتين نهائيًا من هذا الجهاز.</item>
+        <item quantity="few">سيتم حذف %s رسائل نهائيًا من هذا الجهاز.</item>
+        <item quantity="many">سيتم حذف %s رسالة نهائيًا من هذا الجهاز.</item>
+        <item quantity="other">سيتم حذف %s رسالة نهائيًا من هذا الجهاز.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="zero">[%1$d رسالة]</item>
+        <item quantity="one">[رسالة واحدة]</item>
+        <item quantity="two">[رسالتان]</item>
+        <item quantity="few">[%1$d رسائل]</item>
+        <item quantity="many">[%1$d رسالة]</item>
+        <item quantity="other">[%1$d رسالة]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="zero">%d حدث</item>
+        <item quantity="one">حدث واحد</item>
+        <item quantity="two">حدثان</item>
+        <item quantity="few">%d أحداث</item>
+        <item quantity="many">%d حدثًا</item>
+        <item quantity="other">%d حدث</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="zero">%d جهة اتصال</item>
+        <item quantity="one">جهة اتصال واحدة</item>
+        <item quantity="two">جهتا اتصال</item>
+        <item quantity="few">%d جهات اتصال</item>
+        <item quantity="many">%d جهة اتصال</item>
+        <item quantity="other">%d جهة اتصال</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="zero">%d مشارك</item>
+        <item quantity="one">مشارك واحد (%d)</item>
+        <item quantity="two">مشاركان</item>
+        <item quantity="few">%d مشاركين</item>
+        <item quantity="many">%d مشاركًا</item>
+        <item quantity="other">%d من المشاركين</item>
+    </plurals>
+</resources>

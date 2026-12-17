@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d element, %2$s</item>
+        <item quantity="other">%1$d elementer, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Kunne ikke gemme %d vedhæftning</item>
+        <item quantity="other">Kunne ikke gemme %d vedhæftning</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Side %1$d af %2$d</item>
+        <item quantity="other">Side %1$d af %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d kontakt</item>
+        <item quantity="other">%1$d kontakter</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Slettes om %d dag</item>
+        <item quantity="other">Slettes om %d dage</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s besked bliver slettet fra denne enhed. Slettede beskeder gemmes i 30 dage i \"Slettet for nylig\".</item>
+        <item quantity="other">%s beskeder bliver slettet fra denne enhed. Slettede beskeder gemmes i 30 dage i \"Slettet for nylig\".</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Vil du slette %s besked?</item>
+        <item quantity="other">Vil du slette %s beskeder?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s samtale bliver slettet fra denne enhed. Slettede samtaler gemmes i 30 dage i \"Slettet for nylig\".</item>
+        <item quantity="other">%s samtaler bliver slettet fra denne enhed. Slettede samtaler gemmes i 30 dage i \"Slettet for nylig\".</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Vil du slette %s samtale?</item>
+        <item quantity="other">Vil du slette %s samtaler?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Vil du gendanne %d besked?</item>
+        <item quantity="other">Vil du gendanne %d beskeder?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s nøgleord</item>
+        <item quantity="other">%1$s nøgleord</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d besked blokeret</item>
+        <item quantity="other">%1$d besked blokeret</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s ikke læst]</item>
+        <item quantity="other">[%1$s ikke læst]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d chat</item>
+        <item quantity="other">%d chats</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d besked</item>
+        <item quantity="other">%d beskeder</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d servicechatbot fundet</item>
+        <item quantity="other">%1$d servicechatbots fundet</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Vil du gendanne %d samtale?</item>
+        <item quantity="other">Vil du gendanne %d samtaler?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d ny meddelelse</item>
+        <item quantity="other">%d nye meddelelser</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s samtale bliver slettet permanent fra denne enhed.</item>
+        <item quantity="other">%s samtaler bliver slettet permanent fra denne enhed.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s besked bliver slettet permanent fra denne enhed.</item>
+        <item quantity="other">%s beskeder bliver slettet permanent fra denne enhed.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d besked]</item>
+        <item quantity="other">[%1$d beskeder]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d begivenhed</item>
+        <item quantity="other">%d begivenheder</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kontakt</item>
+        <item quantity="other">%d kontakter</item>
+    </plurals>
+</resources>

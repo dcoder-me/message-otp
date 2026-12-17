@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d елемент, %2$s</item>
+        <item quantity="other">%1$d елемента, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Неуспешно запазване на %d прикачен файл</item>
+        <item quantity="other">Неуспешно запазване на %d прикачени файла</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Страница %1$d от %2$d</item>
+        <item quantity="other">Страница %1$d от %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d контакт</item>
+        <item quantity="other">%1$d контакта</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Изтриване след %d ден</item>
+        <item quantity="other">Изтриване след %d дни</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s съобщение ще бъде изтрито от това устройство. Изтритите съобщения се съхраняват в „Наскоро изтрити“ за 30 дни.</item>
+        <item quantity="other">%s съобщения ще бъдат изтрити от това устройство. Изтритите съобщения се съхраняват в „Наскоро изтрити“ за 30 дни.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Изтриване на %s съобщение?</item>
+        <item quantity="other">Изтриване на %s съобщения?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s разговор ще бъде изтрит от това устройство. Изтритите разговори се съхраняват в „Наскоро изтрити“ за 30 дни.</item>
+        <item quantity="other">%s разговора ще бъдат изтрити от това устройство. Изтритите разговори се съхраняват в „Наскоро изтрити“ за 30 дни.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Изтриване на %s разговор?</item>
+        <item quantity="other">Изтриване на %s разговора?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Възстановяване на %d съобщение?</item>
+        <item quantity="other">Възстановяване на %d съобщения?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s ключова дума</item>
+        <item quantity="other">%1$s ключови думи</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d блокирано съобщение</item>
+        <item quantity="other">%1$d блокирани съобщения</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s непрочетени]</item>
+        <item quantity="other">[%1$s непрочетени]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d разговор</item>
+        <item quantity="other">%d разговора</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d съобщение</item>
+        <item quantity="other">%d съобщения</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">Намерен е %1$d обслужващ чат бот</item>
+        <item quantity="other">Намерени са %1$d обслужващи чат ботове</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Възстановяване на %d разговор?</item>
+        <item quantity="other">Възстановяване на %d разговора?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d ново известие</item>
+        <item quantity="other">%d нови известия</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s разговор ще бъде изтрит за постоянно от това устройство.</item>
+        <item quantity="other">%s разговора ще бъдат изтрити за постоянно от това устройство.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s съобщение ще бъде изтрито за постоянно от това устройство.</item>
+        <item quantity="other">%s съобщения ще бъдат изтрити за постоянно от това устройство.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d съобщение]</item>
+        <item quantity="other">[%1$d съобщения]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d събитие</item>
+        <item quantity="other">%d събития</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d контакт</item>
+        <item quantity="other">%d контакта</item>
+    </plurals>
+</resources>

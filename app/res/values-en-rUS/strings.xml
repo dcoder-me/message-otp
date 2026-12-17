@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="color_runtime_sslverify_cancel">Cancel</string>
+    <string name="color_runtime_sslverify_continue">Continue</string>
+    <string name="color_runtime_sslverify_msg">There are problems with the security certificate for this site.</string>
+    <string name="color_runtime_sslverify_title">Security warning</string>
+    <string name="fb_start_loading">Loading...</string>
+    <string name="feedback_app_name">Help and Feedback</string>
+    <string name="no_network_connect_str">No network connection</string>
+</resources>

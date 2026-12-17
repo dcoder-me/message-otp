@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.mms.ui.AsyncImageView android:id="@id/video_thumbnail_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitXY" android:adjustViewBounds="true" android:maxWidth="@dimen/multiple_attachment_preview_width" android:maxHeight="@dimen/single_attachment_max_height" android:minWidth="@dimen/multiple_attachment_preview_height_min" android:minHeight="@dimen/multiple_attachment_preview_height_min" android:contentDescription="@string/video_thumbnail_view_play_button_content_description" android:forceDarkAllowed="false" app:cornerRadius="@dimen/corner_radius_single_file" app:cornerType="0" app:lockHeight="true" />
+    <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/video_time_display" android:background="@drawable/mms_bg_attachment_video" android:padding="@dimen/DP_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/DP_8" android:layout_marginStart="@dimen/DP_8">
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/mms_ic_video_play" />
+        <TextView android:textColor="@color/coui_color_white" android:gravity="center" android:layout_gravity="center" android:id="@id/video_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textFontWeight="500" style="@style/couiTextTag" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/DP_13" android:textColor="@color/mms_color_white" android:id="@id/video_size" android:paddingBottom="@dimen/DP_5" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/DP_2" android:paddingEnd="@dimen/DP_6" />
+</merge>

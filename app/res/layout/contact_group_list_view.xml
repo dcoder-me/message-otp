@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.coui.appcompat.expandable.COUIExpandableListView android:id="@id/contacts_group_list" android:visibility="gone" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" android:dividerHeight="0.0px" android:fastScrollEnabled="false" style="@style/ListViewStyle" />
+    <ViewStub android:id="@id/empty_view_stub" android:layout="@layout/list_empty_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

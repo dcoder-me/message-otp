@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/vcard_top" android:paddingTop="@dimen/DP_10" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/content_left_right_distance" android:layout_marginEnd="@dimen/content_left_right_distance">
+        <RelativeLayout android:orientation="horizontal" android:id="@id/pic_detail_message" android:paddingTop="@dimen/DP_12" android:paddingBottom="@dimen/DP_12" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.coui.appcompat.imageview.COUIRoundImageView android:id="@id/vcard_photo" android:background="@null" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/mms_ic_contacts_avatar" app:couiHasDefaultPic="false" style="@style/ContactIconTypeStyle" />
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/vcard_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vcard_name" android:layout_alignTop="@id/vcard_photo" android:layout_marginStart="@dimen/DP_16" android:layout_toEndOf="@id/vcard_photo" style="@style/LargeTextStyle" />
+            <LinearLayout android:id="@id/company_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/vcard_name" android:layout_alignStart="@id/vcard_name">
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/vcard_com_name" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/vcard_compony_name" android:layout_marginEnd="10.0dp" />
+                <androidx.appcompat.widget.AppCompatTextView android:id="@id/vcard_position" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/vcard_compony_position" android:layout_marginEnd="10.0dp" />
+            </LinearLayout>
+        </RelativeLayout>
+        <ImageView android:id="@id/divider" android:layout_marginTop="@dimen/DP_14" android:layout_below="@id/pic_detail_message" android:forceDarkAllowed="false" style="@style/FixedHeightDividerStyle" />
+        <LinearLayout android:orientation="vertical" android:id="@id/other_number_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/DP_14" android:layout_below="@id/divider" android:layout_alignWithParentIfMissing="true" />
+    </RelativeLayout>
+</LinearLayout>

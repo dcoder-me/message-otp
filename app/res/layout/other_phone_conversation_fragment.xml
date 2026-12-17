@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/iphone_nav_bar_color_spacer" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_alignParentBottom="true" />
+    <LinearLayout android:gravity="center" android:id="@id/iphone_cant_reply" android:layout_width="match_parent" android:layout_height="@dimen/DP_48" android:layout_above="@id/iphone_nav_bar_color_spacer" android:paddingStart="@dimen/DP_16" android:paddingEnd="@dimen/DP_16">
+        <TextView android:textSize="@dimen/DP_12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mms_from_iphone_cant_reply" android:textDirection="locale" android:textAlignment="viewStart" style="@style/couiTextBodyXS" />
+    </LinearLayout>
+    <include android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/iphone_cant_reply" layout="@layout/conversation_fragment" />
+    <ViewStub android:id="@id/other_phone_navigation_view_stub" android:visibility="gone" android:layout="@layout/navigation_view_stub" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+</RelativeLayout>

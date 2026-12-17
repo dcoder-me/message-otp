@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Mga di-wastong contact</item>
+        <item quantity="other">Mga di-wastong contact</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">%d attachment ang handa nang ipadala</item>
+        <item quantity="other">%d na attachment ang handa nang ipadala</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d item, %2$s</item>
+        <item quantity="other">%1$d (na) item, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Hindi na-save ang %d attachment</item>
+        <item quantity="other">Hindi na-save ang %d (na) attachment</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="one">Subukan ulit pagkalipas ng %d segundo</item>
+        <item quantity="other">Subukan ulit pagkalipas ng %d (na) segundo</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Page %1$d sa %2$d</item>
+        <item quantity="other">Page %1$d sa %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d contact</item>
+        <item quantity="other">%1$d (na) contact</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Ide-delete sa loob ng %d araw</item>
+        <item quantity="other">Ide-delete sa loob ng %d (na) araw</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">Made-delete ang %s mensahe mula sa device na ito. Itatago sa \"Kamakailang tinanggal\" sa loob ng 30 araw ang mga na-delete na mensahe.</item>
+        <item quantity="other">Made-delete ang %s (na) mensahe sa device na ito. Ang mga na-delete na mensahe ay papanatilihin sa \"Kamakailang na-delete\" nang 30 araw.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">I-delete ang %s mensahe?</item>
+        <item quantity="other">I-delete ang %s (na) mensahe?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">Made-delete ang %s pag-uusap mula sa device na ito. Itatago sa \"Kamakailang tinanggal\" sa loob ng 30 araw ang mga na-delete na pag-uusap.</item>
+        <item quantity="other">Made-delete ang %s (na) pag-uusap sa device na ito. Ang mga na-delete na pag-uusap ay papanatilihin sa \"Kamakailang na-delete\" nang 30 araw.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">I-delete ang %s pag-uusap?</item>
+        <item quantity="other">I-delete ang %s (na) pag-uusap?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">I-recover ang %d mensahe?</item>
+        <item quantity="other">I-recover ang %d (na) mensahe?</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="one">Hindi puwedeng magdagdag ng lampas %d tatanggap</item>
+        <item quantity="other">Hindi puwedeng magdagdag ng lampas %d (na) tatanggap</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s keyword</item>
+        <item quantity="other">%1$s (na) keyword</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="one">Magdagdag ng hanggang %d tatanggap</item>
+        <item quantity="other">Magdagdag ng hanggang %d (na) tatanggap</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d bagong notification</item>
+        <item quantity="other">%d na bagong notification</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d mensahe ang na-block</item>
+        <item quantity="other">%1$d (na) mensahe ang na-block</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s hindi pa nababasa]</item>
+        <item quantity="other">[%1$s (na) hindi pa nababasa]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">%d bagong mensahe</item>
+        <item quantity="other">%d na bagong mensahe</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d chat</item>
+        <item quantity="other">%d (na) chat</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d mensahe</item>
+        <item quantity="other">%d (na) mensahe</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d chatbot ng serbisyo ang nahanap</item>
+        <item quantity="other">%1$d (na) chatbot ng serbisyo ang nahanap</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">I-recover ang %d pag-uusap?</item>
+        <item quantity="other">I-recover ang %d (na) pag-uusap?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d bagong notification</item>
+        <item quantity="other">%d (na) bagong notification</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">Permanteng made-delete ang %s pag-uusap mula sa device na ito.</item>
+        <item quantity="other">Permanenteng made-delete ang%s (na) pag-uusap mula sa device na ito.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">Permanenteng made-delete ang %s mensahe sa device na ito.</item>
+        <item quantity="other">Permanenteng made-delete ang %s (na) mensahe sa device na ito.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d mensahe]</item>
+        <item quantity="other">[%1$d mensahe]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d event</item>
+        <item quantity="other">%d (na) event</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d contact</item>
+        <item quantity="other">%d (na) contact</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d kalahok</item>
+        <item quantity="other">%d na kalahok</item>
+    </plurals>
+</resources>

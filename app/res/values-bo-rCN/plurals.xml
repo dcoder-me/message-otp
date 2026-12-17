@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">རྣམ་གྲངས་ %1$d %2$s</item>
+        <item quantity="other">རྣམ་གྲངས་ %1$d %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">ཟུར་བཀོད་ %d ཉར་ཚགས་བྱེད་མ་ཐུབ།</item>
+        <item quantity="other">ཟུར་བཀོད་ %d ཉར་ཚགས་བྱེད་མ་ཐུབ།</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="one">ཐེངས་སྔོན་མའི་སྨིན་བདུན་འཁོར་སྐར་སྦྲེལ་མཐུད་བྱེད་པར་ད་དུང་སྐར་ཆ་ %d བར་གསེང་གཏོང་དགོས།</item>
+        <item quantity="other">ཐེངས་སྔོན་མའི་སྨིན་བདུན་འཁོར་སྐར་སྦྲེལ་མཐུད་བྱེད་པར་ད་དུང་སྐར་ཆ་ %d བར་གསེང་གཏོང་དགོས།</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">ཤོག་ངོས་%1$d དང་ཁྱོན་ཤོག་ངོས་ %2$d ཡོད།</item>
+        <item quantity="other">ཤོག་ངོས་%1$d དང་ཁྱོན་ཤོག་ངོས་ %2$d ཡོད།</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d</item>
+        <item quantity="other">%1$d</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">ཉིན་%dརྗེས་སུ་བསུབ་པ་ཡིན།</item>
+        <item quantity="other">ཉིན%dརྗེས་སུ་བསུབ་པ་ཡིན།</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">ཆ་འཕྲིན་%s སྒྲིག་ཆས་འདི་ནས་གསུབ་སྲིད། བསུབས་རྗེས་ཉེ་ཆར་བསུབས་པ་ཞེས་པའི་ཁྲོད་དུ་ཉིན་ 30 ལ་སོར་ཉར་བྱེད།</item>
+        <item quantity="other">ཆ་འཕྲིན་%s སྒྲིག་ཆས་འདི་ནས་གསུབ་སྲིད། བསུབས་རྗེས་ཉེ་ཆར་བསུབས་པ་ཞེས་པའི་ཁྲོད་དུ་ཉིན་ 30 ལ་སོར་ཉར་བྱེད།</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">ཆ་འཕྲིན%sབསུབ་དགོས་སམ།</item>
+        <item quantity="other">ཆ་འཕྲིན%sབསུབ་དགོས་སམ།</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">གླེང་མོལ་ཚོགས་པ%s སྒྲིག་ཆས་འདི་ནས་གསུབ་སྲིད། བསུབས་རྗེས་ཉེ་ཆར་བསུབས་པ་ཞེས་པའི་ཁྲོད་དུ་ཉིན་ 30 ལ་སོར་ཉར་བྱེད།</item>
+        <item quantity="other">གླེང་མོལ་ཚོགས་པ%s སྒྲིག་ཆས་འདི་ནས་གསུབ་སྲིད། བསུབས་རྗེས་ཉེ་ཆར་བསུབས་པ་ཞེས་པའི་ཁྲོད་དུ་ཉིན་ 30 ལ་སོར་ཉར་བྱེད།</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">གླེང་མོལ་ཚོགས་པ %s བསུབ་དགོས་སམ།</item>
+        <item quantity="other">གླེང་མོལ་ཚོགས་པ %s བསུབ་དགོས་སམ།</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">ཆ་འཕྲིན%dསླར་གསོ་བྱེད་དགོས་སམ།</item>
+        <item quantity="other">ཆ་འཕྲིན%dསླར་གསོ་བྱེད་དགོས་སམ།</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="one">ཆེས་མང་ན་དུས་མཉམ་དུ་རྩིས་ལེན་མཁན་ %d ལ་སྐུར་ཆོག</item>
+        <item quantity="other">ཆེས་མང་ན་དུས་མཉམ་དུ་རྩིས་ལེན་མཁན་ %d ལ་སྐུར་ཆོག</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">གཙོ་ཚིག་ %1$s</item>
+        <item quantity="other">གཙོ་ཚིག་ %1$s</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="one">ཆེས་མང་ན་ལེན་མཁན་ %d</item>
+        <item quantity="other">ཆེས་མང་ན་ལེན་མཁན་ %d</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">འཕྲིན་ཐུང་ %1$d འགོག་འདུག</item>
+        <item quantity="other">འཕྲིན་ཐུང་ %1$d འགོག་འདུག</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s མ་ཀློག་པ།]</item>
+        <item quantity="other">[%1$s མ་ཀློག་པ།]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">ཁ་བརྡ་ %d</item>
+        <item quantity="other">ཁ་བརྡ་ %d</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">ཆ་འཕྲིན་ %d</item>
+        <item quantity="other">ཆ་འཕྲིན་ %d</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">ཉེར་སྤྱོད་ཨང་ %1$d རྙེད།</item>
+        <item quantity="other">ཉེར་སྤྱོད་ཨང་ %1$d རྙེད།</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">གླེང་མོལ་ཚོགས་པ%dསླར་གསོ་བྱེད་དགོས་སམ།</item>
+        <item quantity="other">གླེང་མོལ་ཚོགས་པ%dསླར་གསོ་བྱེད་དགོས་སམ།</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">བརྡ་ཐོ་གསར་བ་%dཡོད།</item>
+        <item quantity="other">བརྡ་ཐོ་གསར་བ་%dཡོད།</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">གླེང་མོལ་ཚོགས་པ%sསྒྲིག་ཆས་འདི་ནས་རྦད་དེ་བསུབ་འདོར་བྱེད།</item>
+        <item quantity="other">གླེང་མོལ་ཚོགས་པ%sསྒྲིག་ཆས་འདི་ནས་རྦད་དེ་བསུབ་འདོར་བྱེད།</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">ཆ་འཕྲིན་%sསྒྲིག་ཆས་འདི་ནས་རྦད་དེ་བསུབ་འདོར་བྱེད།</item>
+        <item quantity="other">ཆ་འཕྲིན་%sསྒྲིག་ཆས་འདི་ནས་རྦད་དེ་བསུབ་འདོར་བྱེད།</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[ཚན་པ%1$d]</item>
+        <item quantity="other">[ཚན་པ%1$d]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">བྱ་འགུལ་རྣམ་གྲངས་ %d</item>
+        <item quantity="other">བྱ་འགུལ་རྣམ་གྲངས་ %d</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">འབྲེལ་གཏུག་མི་སྣ་ %d</item>
+        <item quantity="other">འབྲེལ་གཏུག་མི་སྣ་ %d</item>
+    </plurals>
+</resources>

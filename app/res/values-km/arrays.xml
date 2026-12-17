@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="empty_subject_strings">
+        <item>គ្មាន​ប្រធានបទ</item>
+        <item>គ្មាន​ប្រធាន​បទ</item>
+    </string-array>
+</resources>

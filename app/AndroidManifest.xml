@@ -1,0 +1,968 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" package="com.android.mms" platformBuildVersionCode="36" platformBuildVersionName="16">
+    <compatible-screens/>
+    <uses-permission android:name="com.oppo.permission.safe.SAU"/>
+    <uses-permission android:name="oppo.permission.OPPO_COMPONENT_SAFE"/>
+    <uses-permission android:name="com.oppo.permission.safe.SECURITY"/>
+    <uses-permission android:name="com.oppo.permission.safe.SETTINGS"/>
+    <original-package android:name="com.android.mms"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.READ_SMS"/>
+    <uses-permission android:name="android.permission.WRITE_SMS"/>
+    <uses-permission android:name="android.permission.RECEIVE_SMS"/>
+    <uses-permission android:name="android.permission.RECEIVE_MMS"/>
+    <uses-permission android:name="android.permission.SEND_SMS"/>
+    <uses-permission android:name="android.permission.RECEIVE_WAP_PUSH"/>
+    <uses-permission android:name="android.permission.WRITE_APN_SETTINGS"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.READ_PROFILE"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:maxSdkVersion="32" android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:maxSdkVersion="32" android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.DEVICE_POWER"/>
+    <uses-permission android:name="com.oplus.permission.safe.WINDOW"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.front" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+    <uses-feature android:name="android.hardware.screen.portrait" android:required="false"/>
+    <uses-permission android:name="oplus.permission.OPLUS_COMPONENT_SAFE"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <uses-permission android:name="com.oplus.permission.safe.SAU"/>
+    <uses-permission android:name="heytap.speechassist.permission.INCOMING_SMS"/>
+    <uses-permission android:name="android.permission.START_ACTIVITIES_FROM_BACKGROUND"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="com.oplus.permission.safe.SECURITY"/>
+    <uses-permission android:name="android.permission.MODIFY_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="com.oplus.permission.safe.MMS"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="com.oplus.permission.safe.SETTINGS"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO"/>
+    <uses-permission android:name="com.oplus.codebook.permission.ACCESS_AUTO_FILL"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="com.oplus.permission.safe.ASSISTANT"/>
+    <queries>
+        <intent>
+            <action android:name="android.provider.action.PICK_CONTACTS"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.OPEN_DOCUMENT"/>
+            <category android:name="android.intent.category.OPENABLE"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+        <package android:name="com.coloros.colordirectservice"/>
+        <package android:name="com.google.android.documentsui"/>
+        <package android:name="com.android.documentsui"/>
+        <package android:name="com.heytap.accessory"/>
+        <package android:name="com.nearme.instant.platform"/>
+        <package android:name="org.hapjs.debugger"/>
+        <package android:name="com.nearme.instant.card"/>
+        <package android:name="com.google.android.apps.maps"/>
+        <provider android:authorities="com.oplus.dcc.provider.TrackContentProvider" android:name="com.oplus.dcc.provider.TrackContentProvider"/>
+        <package android:name="com.oplus.framework.network.drs"/>
+        <package android:name="com.heytap.htms"/>
+        <package android:name="com.heytap.mcs"/>
+    </queries>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <permission android:name="com.juphoon.rcs.notify.permission"/>
+    <uses-permission android:name="com.heytap.mcs.permission.RECIEVE_MCS_MESSAGE"/>
+    <uses-permission android:name="com.coloros.mcs.permission.RECIEVE_MCS_MESSAGE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_NUMBERS"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS"/>
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="com.oplus.permission.safe.PHONE"/>
+    <uses-permission android:name="com.oplus.permission.safe.SETTINGS_SEARCH"/>
+    <uses-permission android:name="android.permission.TURN_SCREEN_ON"/>
+    <uses-permission android:name="com.oplus.permission.safe.APP_MANAGER"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="com.heytap.accessory.permission.ACCESSORY_FRAMEWORK"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="com.oplus.permission.safe.CONNECTIVITY"/>
+    <uses-feature android:glEsVersion="0x20000" android:required="true"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <permission android:name="com.android.mms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.android.mms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="false" android:allowClearUserData="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="true" android:icon="@drawable/mms_launcher_icon" android:label="@string/app_name" android:name="com.oplus.mms.ServiceApplication" android:networkSecurityConfig="@xml/network_security_config" android:preserveLegacyExternalStorage="true" android:requestLegacyExternalStorage="true" android:supportsRtl="true" android:theme="@style/BugleBaseTheme" android:usesCleartextTraffic="true">
+        <meta-data android:name="color.support.options" android:value="@string/color_support_value"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="true" android:name="com.android.mms.ui.conversation.LaunchConversationActivity" android:noHistory="true" android:screenOrientation="behind" android:theme="@style/BugleTheme.DialogActivity">
+            <intent-filter>
+                <action android:name="oppo.intent.action.OPPO_SENDTO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <action android:name="android.intent.action.SENDTO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="sms"/>
+                <data android:scheme="smsto"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <action android:name="android.intent.action.SENDTO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="mms"/>
+                <data android:scheme="mmsto"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <action android:name="oplus.intent.action.OPLUS_SENDTO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android-dir/mms-sms"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:documentLaunchMode="always" android:exported="true" android:name="com.oppo.mms.activity.BlockedMessageActivity" android:noHistory="true" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:targetActivity="com.android.mms.ui.conversation.LaunchConversationActivity">
+            <intent-filter>
+                <action android:name="coloros.intent.action.BLOCK_MESSAGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android-dir/mms-sms"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oplusos.intent.action.BLOCK_MESSAGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android-dir/mms-sms"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:documentLaunchMode="always" android:exported="true" android:name="com.ted.push.PushBlockedMessageListActivity" android:noHistory="true" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:targetActivity="com.android.mms.ui.conversation.LaunchConversationActivity">
+            <intent-filter>
+                <action android:name="coloros.intent.action.PUSH_BLOCK_MESSAGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android-dir/mms-sms"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oplusos.intent.action.PUSH_BLOCK_MESSAGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android-dir/mms-sms"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:documentLaunchMode="always" android:exported="true" android:name="com.oplus.mms.activity.BlockedMessageActivity" android:noHistory="true" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:targetActivity="com.android.mms.ui.conversation.LaunchConversationActivity">
+            <intent-filter>
+                <action android:name="oplusos.intent.action.BLOCK_MESSAGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android-dir/mms-sms"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:allowTaskReparenting="false" android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="@string/message_block_rule" android:name="com.oplus.mms.ui.BlockMessageSettingActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:taskAffinity="com.oplus.mms.activity.MessagingPreferenceBasicActivity" android:theme="@style/AppNoTitleTheme.PreferenceFragment">
+            <intent-filter>
+                <action android:name="oppo.intent.action.BLOCK_MESSAGE_SETTING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oplus.intent.action.BLOCK_MESSAGE_SETTING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:allowTaskReparenting="false" android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:icon="@drawable/mms_ic_oppo_message" android:label="@string/preferences_title" android:name="com.oplus.mms.ui.MessagingPreferenceBasicActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:taskAffinity="com.oplus.mms.activity.MessagingPreferenceBasicActivity" android:theme="@style/MessagingPreferenceBasicActivityTheme">
+            <intent-filter>
+                <action android:name="oppo.intent.action.APP_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.oplus.mms.activity.MessagingPreferenceBasicActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oplus.intent.action.APP_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="com.android.settings.APP_PRIORITY" android:value="10030"/>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:name="com.oplus.mms.statement.StatementActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppBaseTheme.NoActionBar">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="oppo.intent.action.OPPO_STATEMENT_SHOW"/>
+            </intent-filter>
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="oplus.intent.action.MESSAGE_STATEMENT_SHOW"/>
+            </intent-filter>
+        </activity>
+        <activity android:allowTaskReparenting="false" android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:name="com.oplus.mms.ui.QuickReplySettingActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:resizeableActivity="false" android:screenOrientation="behind" android:taskAffinity="com.oplus.mms.activity.QuickReplySettingActivity" android:theme="@style/AppBaseTheme.NoActionBar" android:uiOptions="splitActionBarWhenNarrow" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android-dir/oppomms-dial"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android-dir/oplusmms-dial"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.oplus.mms.activity.QuickReplySettingActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="true" android:name="com.oplus.mms.cloudbackup.MsgSyncAgent" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="com.coloros.cloud.OPPO_SYNC_MODULE"/>
+                <category android:name="android.intent.category.default"/>
+            </intent-filter>
+            <meta-data android:name="module" android:value="sms"/>
+            <meta-data android:name="hasSmallBinaryFiles" android:value="false"/>
+            <intent-filter>
+                <action android:name="com.oplusos.cloud.MSG_SYNC_MODULE"/>
+                <category android:name="android.intent.category.default"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="com.oplus.mms.service.SmsBRPluginService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <meta-data android:name="isColorOSSupport" android:value="true"/>
+            <meta-data android:name="uniqueID" android:value="2"/>
+            <meta-data android:name="version" android:value="1"/>
+            <meta-data android:name="backup_name_resId" android:value="@string/app_label"/>
+            <meta-data android:name="backup_icon_resId" android:value="@drawable/ic_launcher"/>
+            <intent-filter>
+                <action android:name="com.coloros.br.service"/>
+                <category android:name="android.intent.category.default"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.heytap.br.service"/>
+                <category android:name="android.intent.category.default"/>
+            </intent-filter>
+        </service>
+        <receiver android:exported="true" android:name="com.android.mms.transaction.PrivilegedSmsReceiver" android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="0">
+                <action android:name="oppo.intent.action.OPPO_BLOCK_SMS_DELIVER_ACTION"/>
+            </intent-filter>
+            <intent-filter android:priority="0">
+                <action android:name="oplus.intent.action.OPLUS_BLOCK_SMS_DELIVER_ACTION"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.android.mms.transaction.PushReceiver" android:permission="android.permission.BROADCAST_WAP_PUSH">
+            <intent-filter android:priority="0">
+                <action android:name="oppo.intent.action.WAP_PUSH_DELIVER_ACTION_OEM_BLOCK_MMS"/>
+                <data android:mimeType="application/vnd.wap.mms-message"/>
+            </intent-filter>
+            <intent-filter android:priority="0">
+                <action android:name="oplus.intent.action.WAP_PUSH_DELIVER_ACTION_OEM_BLOCK_MMS"/>
+                <data android:mimeType="application/vnd.wap.mms-message"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.oplus.mms.datamodel.BlockMessageUpdateReceiver" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="oppo.intent.action.BLACKLIST_DATA_CHANGE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oplus.intent.action.BLACKLIST_DATA_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.android.mms.receiver.ColorSmsVerifyCodeReceiver" android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter>
+                <action android:name="oppo.intent.action.verify_code_copied"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oplus.intent.action.verify_code_copied"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.oppo.mms.receiver.ColorUssdSmsReceiver" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="oppo.intent.action.USSD_SMS_RECEIVED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oplus.intent.action.USSD_SMS_RECEIVED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.oplus.mms.sos.SOSMessageReceiver" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="oppo.intent.action.SEND_SOS_MESSAGE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oplus.intent.action.SEND_SOS_MESSAGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="true" android:exported="true" android:name="com.android.mms.transaction.MmsSystemEventReceiver" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="oppo.intent.action.CONTENT_CHANGED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oppo.intent.action.PRIVACY_ZONE_STATUS_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <meta-data android:name="support_foreign_number" android:value="true"/>
+        <meta-data android:name="get_mms_setting_keys" android:value="use_sim1_rule_switch,                            smart_interception_switch_key,                            ad_interception_switch,                            strange_number_interception_switch,                            0_pref_key_mms_interception_choose_item,                            1_pref_key_mms_interception_choose_item,                            mms_interception_switch_key,                            block_oversea_unknown_number_info_switch,                            unblock_roaming_location_number_switch"/>
+        <meta-data android:name="AppCode" android:value="20002"/>
+        <meta-data android:name="oplus.support.options" android:value="@string/color_support_value"/>
+        <meta-data android:name="oplus.support.iphone" android:value="true"/>
+        <meta-data android:name="CALL_ME_CHANNEL" android:value="\00300040000"/>
+        <meta-data android:name="TD_CHANNEL" android:value="20200100"/>
+        <meta-data android:name="OppoPermissionKey" android:value="@string/permission_key"/>
+        <meta-data android:name="upgrade_product_code" android:value="30001"/>
+        <meta-data android:name="rcs_group_chat" android:value="close"/>
+        <meta-data android:name="rcs_chatbot" android:value="merge"/>
+        <meta-data android:name="theme_version_metadata" android:value="1700.007.000"/>
+        <meta-data android:name="photo_style" android:value="true"/>
+        <meta-data android:name="com.google.android.geo.API_KEY" android:value="AIzaSyB0NAAKEDfjDtAQ1iYdAffOhZmo6aWyRZQ"/>
+        <meta-data android:name="color_material_enable" android:value="true"/>
+        <meta-data android:name="AppPlatformKey" android:value="ATBFAiBRq3qL4Q6cnelpfPVjmlyGfwCAXdMiYcEuvAuIov5SgQIhAOuTPsqLmhD4d85sWTZiuwmDWZd8zhMdQyOze0Xt3W91aZBlE2Vwb25hLFNldHRpbmdzLlN5c3RlbSxTZXR0aW5ncy5HbG9iYWwlAAAA;ATBFAiAFvD5SnzAj4QidVg/mnln2Ga1cVTRk8PtEv312GsvfzAIhANt6Tkr5xF456VTKE06u4eckoldTlSsRMjPqAy5liOXPaZBlE2Vwb25hLFNldHRpbmdzLlN5c3RlbSxTZXR0aW5ncy5HbG9iYWwlAAAA;ATBFAiEAnJpP4Y50PDz7jX3y3q+eipuhSgbmoyGL3BIdV7dmQYkCIFm9sRHQlke3bcXPNDxVLXDcnxxTI6OFqiwXkf9EslJAaZBlE2Vwb25hLFNldHRpbmdzLlN5c3RlbSxTZXR0aW5ncy5HbG9iYWwlAAAA;ATBEAiBkzLgyPBzbMY2YaekxkVgKkn/7DtLMfso3ep9WvAHCFQIgL3jHDCcSEs2OqWeOrGgrIF/s3qqr0p6oi3iIkllc1vhpkGUTZXBvbmEsU2V0dGluZ3MuU3lzdGVtLFNldHRpbmdzLkdsb2JhbCUAAAA="/>
+        <meta-data android:name="application_do_not_disable" android:value="true"/>
+        <meta-data android:name="sos.report.message" android:value="true"/>
+        <meta-data android:name="block_notifications_support" android:value="true"/>
+        <meta-data android:name="verify_code_report_support" android:value="health,satellite"/>
+        <meta-data android:name="ForbidStop" android:value="true"/>
+        <meta-data android:name="is_support_ring_sync" android:value="true"/>
+        <meta-data android:name="blacklist_reconstruct_support" android:value="true"/>
+        <meta-data android:name="support_security_guard_mode" android:value="true"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="@string/app_name" android:launchMode="singleTop" android:name="com.android.mms.ui.ConversationList" android:screenOrientation="behind" android:theme="@style/StartingTheme.LauncherActivity" android:windowSoftInputMode="stateAlwaysHidden|adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.APP_MESSAGING"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android-dir/mms-sms"/>
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+        </activity>
+        <activity-alias android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:label="@string/app_name" android:launchMode="singleTop" android:name="com.android.mms.ui.ConversationListAlias" android:screenOrientation="behind" android:targetActivity="com.android.mms.ui.ConversationList" android:theme="@style/BugleTheme.ConversationListActivity" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:name="com.android.mms.ui.conversation.ConversationActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/BugleTheme.ConversationActivity" android:windowSoftInputMode="stateAlwaysHidden|adjustResize">
+            <intent-filter>
+                <action android:name="com.oplus.mms.ui.conversation.launch_conversation"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.android.mms.ui.conversation.NewConversationActivity" android:screenOrientation="behind" android:targetActivity="com.android.mms.ui.conversation.ConversationActivity" android:theme="@style/StartingTheme.NewConversationActivity" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:label="@string/photo_view_activity_title" android:name="com.android.mms.ui.photoviewer.BuglePhotoViewActivity" android:resizeableActivity="false" android:screenOrientation="behind" android:theme="@style/BuglePhotoViewTheme"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTop" android:name="com.android.mms.ui.conversationlist.ShareIntentActivity" android:screenOrientation="behind" android:theme="@style/TransparentActivity">
+            <intent-filter android:label="@string/share_intent_label">
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+                <data android:mimeType="text/x-vCard"/>
+                <data android:mimeType="text/x-vcard"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="audio/*"/>
+                <data android:mimeType="video/*"/>
+                <data android:mimeType="application/ogg"/>
+            </intent-filter>
+            <intent-filter android:label="@string/share_intent_label">
+                <action android:name="android.intent.action.SEND_MULTIPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="@string/menu_license" android:name="com.android.mms.ui.LicenseActivity" android:screenOrientation="behind" android:theme="@style/BugleBaseTheme"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.android.mms.ui.OpenSourceSoftwareNoticeActivity" android:screenOrientation="behind" android:theme="@style/AppBaseTheme.NoActionBar"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.android.mms.ui.RemoteInputEntrypointActivity" android:screenOrientation="behind" android:theme="@style/Invisible"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.android.mms.ui.TestActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.android.mms.ui.debug.DebugMmsConfigActivity" android:screenOrientation="behind" android:theme="@style/BugleTheme.DialogActivity"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:name="com.oplus.mms.activity.GlobalSearchActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AlertBaseTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="search"/>
+            </intent-filter>
+            <meta-data android:name="android.app.searchable" android:resource="@xml/searchable"/>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.oplus.mms.ted.agent.AgentConversationActivity" android:screenOrientation="behind" android:theme="@style/BugleTheme.ConversationActivity" android:windowSoftInputMode="stateAlwaysHidden|adjustResize"/>
+        <provider android:authorities="com.android.mms.AgentProvider" android:exported="false" android:name="com.oplus.mms.ted.agent.provider.AgentContentProvider"/>
+        <provider android:authorities="com.android.mms.datamodel.MessagingContentProvider" android:exported="false" android:label="@string/app_name" android:name="com.android.mms.datamodel.MessagingContentProvider"/>
+        <provider android:authorities="com.android.mms.datamodel.MmsFileProvider" android:exported="false" android:grantUriPermissions="true" android:name="com.android.mms.datamodel.MmsFileProvider"/>
+        <provider android:authorities="com.android.mms.datamodel.MediaScratchFileProvider" android:exported="false" android:grantUriPermissions="true" android:name="com.android.mms.datamodel.MediaScratchFileProvider"/>
+        <provider android:authorities="com.android.mms.SuggestionsProvider" android:exported="true" android:name="com.oplus.mms.search.SuggestionsProvider" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <path-permission android:pathPrefix="/search_suggest_query" android:readPermission="android.permission.GLOBAL_SEARCH"/>
+            <path-permission android:pathPrefix="/search_suggest_shortcut" android:readPermission="android.permission.GLOBAL_SEARCH"/>
+        </provider>
+        <service android:name="com.android.mms.datamodel.action.ActionServiceImpl"/>
+        <service android:name="com.android.mms.datamodel.action.BackgroundWorkerService"/>
+        <service android:exported="true" android:name="com.oplus.mms.service.MmsSettingBRPluginService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <meta-data android:name="uniqueID" android:value="970"/>
+            <meta-data android:name="version" android:value="1"/>
+            <meta-data android:name="backup_name_resId" android:value="@string/app_label"/>
+            <meta-data android:name="backup_icon_resId" android:value="@drawable/ic_launcher"/>
+            <meta-data android:name="isColorOSSupport" android:value="true"/>
+            <meta-data android:name="groupID" android:value="384"/>
+            <intent-filter>
+                <action android:name="com.coloros.br.service"/>
+                <category android:name="android.intent.category.default"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.heytap.br.service"/>
+                <category android:name="android.intent.category.default"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="com.oplus.mms.service.MmsBRPluginService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <meta-data android:name="uniqueID" android:value="4"/>
+            <meta-data android:name="version" android:value="1"/>
+            <meta-data android:name="backup_name_resId" android:value="@string/app_label"/>
+            <meta-data android:name="backup_icon_resId" android:value="@drawable/ic_launcher"/>
+            <meta-data android:name="isColorOSSupport" android:value="true"/>
+            <intent-filter>
+                <action android:name="com.coloros.br.service"/>
+                <category android:name="android.intent.category.default"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.heytap.br.service"/>
+                <category android:name="android.intent.category.default"/>
+            </intent-filter>
+        </service>
+        <receiver android:enabled="false" android:exported="true" android:name="com.android.mms.receiver.SmsReceiver" android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="2147483647">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED"/>
+            </intent-filter>
+            <intent-filter android:priority="2147483647">
+                <action android:name="android.provider.Telephony.MMS_DOWNLOADED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.android.mms.receiver.MmsWapPushDeliverReceiver" android:permission="android.permission.BROADCAST_WAP_PUSH">
+            <intent-filter>
+                <action android:name="android.provider.Telephony.WAP_PUSH_DELIVER"/>
+                <data android:mimeType="application/vnd.wap.mms-message"/>
+                <data android:mimeType="application/vnd.wap.sic"/>
+                <data android:mimeType="text/vnd.wap.si"/>
+                <data android:mimeType="application/vnd.wap.slc"/>
+                <data android:mimeType="text/vnd.wap.sl"/>
+                <data android:mimeType="application/vnd.wap.coc"/>
+                <data android:mimeType="text/vnd.wap.co"/>
+                <data android:mimeType="application/vnd.wap.emn+wbxml"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.android.mms.receiver.SmsDeliverReceiver" android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter>
+                <action android:name="android.provider.Telephony.SMS_DELIVER"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.android.mms.receiver.SendStatusReceiver">
+            <intent-filter>
+                <action android:name="com.android.messaging.receiver.SendStatusReceiver.MESSAGE_SENT"/>
+                <data android:scheme="content"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.messaging.receiver.SendStatusReceiver.MESSAGE_DELIVERED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.messaging.receiver.SendStatusReceiver.MMS_SENT"/>
+                <data android:scheme="content"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.messaging.receiver.SendStatusReceiver.MMS_DOWNLOADED"/>
+                <data android:scheme="content"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="true" android:name="com.android.mms.datamodel.NoConfirmationSmsSendService" android:permission="android.permission.SEND_RESPOND_VIA_MESSAGE">
+            <intent-filter>
+                <action android:name="android.intent.action.RESPOND_VIA_MESSAGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="sms"/>
+                <data android:scheme="smsto"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:label="" android:launchMode="singleTask" android:name="com.android.mms.ui.ClassZeroActivity" android:screenOrientation="behind" android:taskAffinity="com.android.mms.ClassZeroActivity" android:theme="@style/BugleTheme.DialogActivity"/>
+        <receiver android:exported="true" android:name="com.android.mms.receiver.BootAndPackageReplacedReceiver" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.android.mms.receiver.NotificationReceiver"/>
+        <receiver android:exported="false" android:name="com.android.mms.datamodel.action.ActionServiceImpl$PendingActionReceiver">
+            <intent-filter>
+                <action android:name="com.android.messaging.datamodel.PENDING_ACTION"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="versionDate" android:value="261014"/>
+        <meta-data android:name="versionCommit" android:value="83ae8f4"/>
+        <meta-data android:name="support_send_success_statistics" android:value="true"/>
+        <meta-data android:name="forbidUninstallUpdate" android:value="true"/>
+        <service android:exported="false" android:name="com.oplus.mms.datamodel.romupdate.AppConfUpdateService"/>
+        <service android:exported="false" android:name="com.oplus.mms.datamodel.blockupdate.BlockConfUpdateService"/>
+        <provider android:authorities="com.android.mms" android:exported="true" android:name="com.oplus.mms.datamodel.CallRejectSmsProvider" android:permission="oppo.permission.OPPO_COMPONENT_SAFE"/>
+        <provider android:authorities="com.android.mms.datamodel.SearchContentProvider" android:exported="false" android:label="@string/app_name" android:name="com.oplus.mms.search.SearchContentProvider"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:label="@string/app_name" android:name="com.oplus.mms.search.SearchSpecificActivity" android:screenOrientation="behind" android:theme="@style/BugleTheme.ConversationListActivity"/>
+        <activity android:allowTaskReparenting="false" android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="@string/advanced_settings_activity_title" android:name="com.oplus.mms.ui.MessagingPreferenceActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:taskAffinity="com.android.mms.ui.MessagingPreferenceActivity" android:theme="@style/AppNoTitleTheme.PreferenceFragment">
+            <intent-filter>
+                <action android:name="com.android.mms.ui.MessagingPreferenceActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:allowTaskReparenting="false" android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:label="@string/sim_selected_dialog_title" android:name="com.oplus.mms.ui.ListPreferenceActivity" android:screenOrientation="behind" android:taskAffinity="com.oplus.mms.activity.ListPreferenceActivity" android:theme="@style/AppNoTitleTheme.PreferenceFragment"/>
+        <activity android:allowTaskReparenting="false" android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:label="@string/sim_selected_dialog_title" android:name="com.oplus.mms.ui.SelectCardPreferenceActivity" android:screenOrientation="behind" android:taskAffinity="com.oplus.mms.sim.SelectCardPreferenceActivity" android:theme="@style/AppNoTitleTheme.PreferenceFragment"/>
+        <activity android:allowTaskReparenting="false" android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:name="com.oplus.mms.ui.NetworkMessageSettingsActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:taskAffinity="com.oplus.mms.activity.MessagingPreferenceBasicActivity" android:theme="@style/AppNoTitleTheme.PreferenceFragment">
+            <intent-filter>
+                <action android:name="com.ted.sdk.intent.NETWORK_MESSAGE_SERVICE_SETTING"/>
+                <action android:name="com.ted.sdk.intent.SMS_PARSER_SETTING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="netmsg_service" android:scheme="sms_setting"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:host="aim_service" android:scheme="sms_setting"/>
+            </intent-filter>
+        </activity>
+        <activity android:allowTaskReparenting="false" android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:label="@string/sim_manage_messages_title" android:launchMode="singleTop" android:name="com.oplus.mms.ui.simcard.SimMessagesActivity" android:screenOrientation="behind" android:taskAffinity="com.android.mms.ui.SimMessagesActivity" android:theme="@style/AppBaseTheme.NoActionBar" android:uiOptions="splitActionBarWhenNarrow"/>
+        <receiver android:exported="true" android:name="com.oplus.mms.datamodel.SmsReceivedReceiver" android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="0">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.android.mms.datamodel.BugleNotifications$NotificationButtonClickReceiver" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="oplusos.intent.action.NOTIFICATION_BTN_ACTION"/>
+                <action android:name="com.mms.NOTIFICATION_TRANS_ACTION"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="@string/app_name" android:name="com.oplus.mms.ui.lock.LockMessageActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/BugleTheme.ConversationListActivity">
+            <intent-filter>
+                <action android:name="oplus.intent.action.LOCK_MESSAGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="@string/app_name" android:name="com.oplus.mms.ui.block.BlockConversationListActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/BugleTheme.BlackListActivity">
+            <intent-filter>
+                <action android:name="com.oplus.mms.intent.BLOCK_CONVERSATION_LIST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:enabled="false" android:exported="true" android:label="@string/app_name" android:launchMode="singleTop" android:name="com.oplus.mms.ui.shopblacklist.ShopBlackListActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/BugleTheme.ConversationActivity">
+            <intent-filter>
+                <action android:name="com.oplus.mms.intent.SHOP_BLACKLIST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="@string/app_name" android:launchMode="singleTop" android:name="com.oplus.mms.ui.rcschatbotblacklist.RcsChatbotBlackListActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/BugleTheme.ConversationActivity">
+            <intent-filter>
+                <action android:name="com.oplus.mms.intent.RCS_CHATBOT_BLACKLIST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <receiver android:enabled="true" android:exported="true" android:name="com.oplus.mms.ted.push.HangupReceiver" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="com.ted.android.intent.action.HANG_UP"/>
+            </intent-filter>
+        </receiver>
+        <service android:name="com.ted.android.common.update.TedJobScheduler" android:permission="android.permission.BIND_JOB_SERVICE">
+            <meta-data android:name="PackageName" android:value="com.android.mms"/>
+            <meta-data android:name="JobId" android:value="300008001"/>
+        </service>
+        <service android:name="com.oplus.mms.blocknotifications.BlockNotificationsManager$BlockNotificationsTimeoutWorker" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="true" android:name="com.android.mms.transaction.SmsReceiver" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="com.android.mms.transaction.MESSAGE_SENT"/>
+                <data android:scheme="content"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MESSAGE"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.oplus.mms.datamodel.BlockMessageUpdateService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="com.oplusos.action.UPDATE_BLOCK_MESSAGE"/>
+            </intent-filter>
+        </service>
+        <activity android:allowTaskReparenting="false" android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="@string/pref_title_service_number_recognition" android:name="com.oplus.mms.ui.TedUpdateSettingActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:resizeableActivity="false" android:screenOrientation="behind" android:taskAffinity="com.oplus.mms.activity.MessagingPreferenceBasicActivity" android:theme="@style/StartingTheme.NumberSettingActivity">
+            <intent-filter>
+                <action android:name="com.ted.sdk.intent.UPDATE_SETTING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:allowTaskReparenting="false" android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:name="com.oplus.mms.ui.TedAboutActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:taskAffinity="com.oplus.mms.activity.MessagingPreferenceBasicActivity" android:theme="@style/AppBaseTheme.NoActionBar">
+            <intent-filter>
+                <action android:name="com.ted.sdk.intent.ABOUT_INFO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:name="com.oplus.mms.statement.InfoCollectionListActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppNoTitleTheme.PreferenceFragment">
+            <intent-filter>
+                <action android:name="oplus.intent.action.MESSAGE_INFO_COLLECTION_LIST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.oplus.mms.statement.InfoCollectionDetailActivity" android:screenOrientation="behind" android:theme="@style/AppNoTitleTheme.PreferenceFragment"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.oplus.mms.ui.TedUploadBugActivity" android:screenOrientation="behind" android:theme="@style/AppNoTitleTheme.PreferenceFragment" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.oplus.mms.ui.ShowVcardDetailActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/BugleTheme.NoActionBar"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.oplus.mms.ui.ShowVcardListActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/BugleTheme.NoActionBar"/>
+        <provider android:authorities="com.android.mms.files" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <service android:name="com.oplus.mms.sos.SOSMessageService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE"/>
+        <service android:exported="true" android:name="com.oplus.mms.cloudbackup.newsdk.MsgSyncAgent" android:permission="heytap.permission.cloud.ACCESS_SYNC_SERVICE">
+            <meta-data android:name="module" android:value="sms"/>
+            <meta-data android:name="hasSmallBinaryFiles" android:value="false"/>
+            <intent-filter>
+                <action android:name="com.heytap.cloud.action.SYNC_MODULE"/>
+                <category android:name="android.intent.category.default"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:name="com.oplus.mms.scopedstorage.DataMigrationService"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.oplus.mms.ui.TedTipOffActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppNoTitleTheme.PreferenceFragment" android:windowSoftInputMode="adjustPan"/>
+        <provider android:authorities="message-external" android:exported="true" android:multiprocess="false" android:name="com.oplus.mms.datamodel.MessageExternalProvider" android:readPermission="oppo.permission.OPPO_COMPONENT_SAFE" android:writePermission="oppo.permission.OPPO_COMPONENT_SAFE"/>
+        <provider android:authorities="mms-sms-local" android:exported="true" android:multiprocess="false" android:name="com.oplus.mms.datamodel.MessageProvider" android:readPermission="oppo.permission.OPPO_COMPONENT_SAFE" android:writePermission="oppo.permission.OPPO_COMPONENT_SAFE"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.oplus.mms.permission.ProtocolRequestActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/BugleTheme.NoActionBar"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.android.mms.ui.DeleteConfirmDialogActivity" android:screenOrientation="behind" android:taskAffinity="com.android.mms.ui.DeleteConfirmDialogActivity" android:theme="@style/DeleteConfirmDialogActivityTheme"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.oplus.mms.satellite.SatelliteSmsRemindActivity" android:noHistory="true" android:resizeableActivity="false" android:screenOrientation="behind" android:taskAffinity="com.android.mms.satellite" android:theme="@style/DeleteConfirmDialogActivityTheme"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.oplus.mms.ui.contact.ContactPickerActivity" android:screenOrientation="behind" android:theme="@style/BugleTheme.ConversationListActivity" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.oplus.mms.ui.conversation.DisplayEnlargeMessageActivity" android:screenOrientation="behind" android:theme="@style/StartingTheme.DisplayEnlargeMessageActivity"/>
+        <receiver android:exported="true" android:name="com.android.mms.receiver.OplusSmsVerifyCodeReceiver" android:permission="com.oplus.permission.safe.MMS">
+            <intent-filter>
+                <action android:name="oplus.intent.action.verify_code_copied_reply"/>
+            </intent-filter>
+        </receiver>
+        <service android:name="com.oplus.mms.nlp.upload.UpLoadModelService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.oplus.mms.dmp.DmpLegacySyncJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.oplus.mms.ui.AboutActivity" android:screenOrientation="behind" android:theme="@style/AppNoTitleTheme.PreferenceFragment"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.oplus.mms.ui.SettingAboutActivity" android:screenOrientation="behind" android:theme="@style/AppNoTitleTheme.PreferenceFragment"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:name="com.oplus.mms.ui.PrivacyActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppNoTitleTheme.PreferenceFragment">
+            <intent-filter>
+                <action android:name="oplus.intent.action.MMS_PRIVACY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.oplus.mms.ui.GalleryPickerActivity" android:screenOrientation="behind" android:theme="@style/BugleTheme.ConversationListActivity"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|smallestScreenSize" android:exported="false" android:name="com.oplus.mms.ui.CameraMediaPickerActivity" android:resizeableActivity="false" android:screenOrientation="behind" android:theme="@style/BugleTheme.ConversationListActivity"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.oplus.mms.business.recyclerbin.ui.RecentlyDeleteListActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/RecentlyDeleteListActivity"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:launchMode="singleTop" android:name="com.oplus.mms.business.recyclerbin.ui.RecentlyDeleteListPublicActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/BugleTheme.RecentlyDeleteListActivity">
+            <intent-filter>
+                <action android:name="oplus.intent.action.MMS_RECENTLY_DELETE_LIST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:launchMode="singleTop" android:name="com.oplus.mms.business.satellitebd.ui.BDConversationListActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/BugleTheme.ConversationListActivity">
+            <intent-filter>
+                <action android:name="oplus.intent.action.MMS_BD_CONVERSATION_LIST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:launchMode="singleTop" android:name="com.oplus.mms.business.otherphone.ui.OtherPhoneConversationListActivity" android:screenOrientation="behind" android:theme="@style/BugleTheme.ConversationListActivity"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.oplus.mms.shortcuts.ClearAppDataActivity" android:noHistory="true" android:resizeableActivity="false" android:screenOrientation="behind" android:taskAffinity="com.android.mms.ui.ClearAppDataActivity" android:theme="@style/RealTransparentActivityTheme"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:label="@string/auto_delete_message" android:name="com.oplus.mms.activity.AutoDeleteMessageSettingActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppNoTitleTheme.PreferenceFragment"/>
+        <receiver android:exported="true" android:name="com.oplus.mms.communicationshare.operation.SyncCallRejectSmsReceiver" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="oplus.intent.action.RESPOND_VIA_SMS_SYN"/>
+            </intent-filter>
+        </receiver>
+        <activity android:exported="true" android:name="com.oplus.mms.ui.ExternalLaunchActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:theme="@style/Invisible">
+            <intent-filter>
+                <action android:name="oplus.intent.action.MMS_HELP_FEEDBACK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:allowTaskReparenting="false" android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="@string/settings_block_overseas_unknown_number_information" android:name="com.oplus.mms.ui.overseaunknown.OverseaUnknownNumberSettingActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:taskAffinity="com.oplus.mms.activity.MessagingPreferenceBasicActivity" android:theme="@style/AppNoTitleTheme.PreferenceFragment">
+            <intent-filter>
+                <action android:name="oplus.intent.action.OVERSEA_UNKNOWN_NUMBER_SETTING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="false" android:name="com.juphoon.receiver.RcsReceiverService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE"/>
+        <service android:name="com.juphoon.receiver.RcsSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <provider android:authorities="rms_group" android:exported="true" android:multiprocess="false" android:name="com.juphoon.rcs.provider.GroupProvider" android:permission="oppo.permission.OPPO_COMPONENT_SAFE"/>
+        <provider android:authorities="capability;phoneinfo" android:exported="true" android:multiprocess="false" android:name="com.juphoon.rcs.provider.NumbersProvider" android:permission="oppo.permission.OPPO_COMPONENT_SAFE"/>
+        <service android:exported="true" android:name="com.juphoon.service.rcs.RcsService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="com.juphoon.service.rcsservice.action"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="com.juphoon.service.im.RcsImService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="com.juphoon.service.imservice.action"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="com.juphoon.service.cap.RcsCapService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="com.juphoon.service.capservice.action"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="com.juphoon.service.ffmpeg.RcsFfmpegService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:process=":remote">
+            <intent-filter>
+                <action android:name="com.juphoon.service.ffmpegservice.action"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <activity android:allowTaskReparenting="false" android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:name="com.oplus.mms.business.netmessageexport.settings.ui.activity.SmartMmsSettingsActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:taskAffinity="com.oplus.mms.activity.MessagingPreferenceBasicActivity" android:theme="@style/AppNoTitleTheme.PreferenceFragment">
+            <intent-filter>
+                <action android:name="com.opos.smart.mms.sdk.intent.NETWORK_MESSAGE_SERVICE_SETTING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:allowTaskReparenting="false" android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:name="com.oplus.mms.business.netmessageexport.settings.ui.activity.SmartMmsAboutActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:taskAffinity="com.oplus.mms.activity.MessagingPreferenceBasicActivity" android:theme="@style/AppNoTitleTheme.PreferenceFragment"/>
+        <activity android:allowTaskReparenting="false" android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:name="com.oplus.mms.business.netmessageexport.settings.ui.activity.SmartMmsProtocolActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:taskAffinity="com.oplus.mms.activity.MessagingPreferenceBasicActivity" android:theme="@style/AppNoTitleTheme.PreferenceFragment"/>
+        <service android:name="com.oplus.mms.business.netmessageexport.activate.logic.ExportActivateService"/>
+        <receiver android:exported="true" android:name="com.oplus.mms.business.netmessageexport.activate.logic.receiver.SmsSentReceiver" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="SENT_SMS_ACTION"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:name="com.oplus.mms.business.netmessageexport.activate.logic.receiver.SmsReceiver" android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="2147483647">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED"/>
+            </intent-filter>
+            <intent-filter android:priority="2147483647">
+                <action android:name="android.provider.Telephony.MMS_DOWNLOADED"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.oplus.mms.business.netmessageexport.fcm.ExportFirebaseMessagingService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="firebase_messaging_auto_init_enabled" android:value="false"/>
+        <uses-library android:name="com.google.android.maps"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:label="@string/location_picker" android:launchMode="singleTask" android:name="com.oplus.mms.framework.locationpickexp.searchmap.MapsActivity" android:screenOrientation="behind" android:theme="@style/AppBaseTheme.NoActionBar" android:windowSoftInputMode="stateHidden"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:label="@string/title_activity_search_list" android:name="com.oplus.mms.framework.locationpickexp.searchmap.SearchListActivity" android:screenOrientation="behind" android:theme="@style/AppBaseTheme.NoActionBar"/>
+        <service android:exported="false" android:name="com.oplus.mms.framework.locationpickexp.searchmap.LocationPickerFetchAddressIntentService"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.oplus.mms.framework.locationpickexp.googlemap.OpenGoogleMapPositionActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppBaseTheme.NoActionBar"/>
+        <service android:exported="false" android:name="com.oplus.mms.framework.locationpickexp.googlemap.RcsUiFetchAddressIntentService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.oplus.mms.framework.locationpickexp.googlemap.SelectGoogleMapPositionActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppBaseTheme.NoActionBar"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:label="@string/rcs_message_5G" android:name="com.oplus.rcs.ui.setting.RcsSettingActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppNoTitleTheme.PreferenceFragment">
+            <intent-filter>
+                <action android:name="com.oplus.rcs.ui.setting.RcsSettingActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:finishOnTaskLaunch="false" android:label="@string/attachment_video" android:name="com.oplus.rcs.ui.MoviePlayerActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:resizeableActivity="false" android:screenOrientation="behind" android:theme="@style/ActivityNoTitleBar"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:finishOnTaskLaunch="false" android:label="@string/attachment_video" android:name="com.oplus.rcs.ui.RcsVideoPlayerActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:resizeableActivity="false" android:screenOrientation="behind" android:theme="@style/ActivityNoTitleBar"/>
+        <activity android:allowTaskReparenting="false" android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:label="@string/all_number" android:name="com.oplus.rcs.ui.group.RcsGroupChatMembersListActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:taskAffinity="com.android.oppomms" android:theme="@style/AppNoTitleTheme.PreferenceFragment"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.oplus.rcs.ui.group.RcsGoogleGroupChatDetailActivity" android:screenOrientation="behind" android:theme="@style/AppNoTitleTheme.PreferenceFragment">
+            <intent-filter>
+                <action android:name="com.suntek.mway.rcs.nativeui.ACTION_LUNCH_RCS_GROUPCHATDETAIL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.oplus.rcs.ui.group.RcsGoogleSetRemindPolicyActivity" android:screenOrientation="behind" android:theme="@style/AppNoTitleTheme.PreferenceFragment"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.oplus.rcs.ui.group.RcsGoogleInputActivity" android:screenOrientation="behind" android:theme="@style/AppNoTitleTheme.PreferenceFragment"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.oplus.rcs.ui.RcsGoogleCreateGroupActivity" android:screenOrientation="behind" android:theme="@style/CreateGroupStyle"/>
+        <activity android:allowTaskReparenting="false" android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:label="@string/config_rcs_server_info" android:name="com.oplus.rcs.ui.setting.ConfigServerInfoSettingActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppNoTitleTheme.PreferenceFragment"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:label="@string/advanced_message" android:name="com.oplus.rcs.ui.setting.RcsGoogleSettingActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppNoTitleTheme.PreferenceFragment"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:label="@string/rcs_register" android:name="com.oplus.rcs.ui.setting.RcsRegisterActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppBaseTheme.NoActionBar"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.oplus.rcs.ui.setting.RcsSettingsSecondaryActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppBaseTheme.NoActionBar"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:label="@string/select_country" android:name="com.oplus.rcs.ui.setting.country.CountryActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppBaseTheme.NoActionBar"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:label="@string/save_attachment" android:name="com.oplus.rcs.ui.RcsDisplayOtherFileActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppBaseTheme.NoActionBar">
+            <intent-filter>
+                <action android:name="com.rcs.RcsDisplayOtherFileActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:label="" android:name="com.oplus.rcs.ui.RcsCFSDialogActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/Theme.COUI.Dialog"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:label="@string/rcs_message_detail" android:launchMode="singleTop" android:name="com.oplus.rcs.ui.OneToManyStatusActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppBaseTheme.NoActionBar">
+            <intent-filter>
+                <action android:name="com.suntek.mway.rcs.nativeui.ui.ACTION_VIEW_MESSAGE_STATUS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:label="@string/rcs_chatbot_detail_account" android:name="com.oplus.rcs.ui.ChatbotDetailActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppNoTitleTheme.PreferenceFragment"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:label="@string/rcs_chatbot_report" android:name="com.oplus.rcs.ui.ChatbotReportActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppBaseTheme.NoActionBar.Card"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="google.zxing.client.android.CaptureActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:resizeableActivity="false" android:screenOrientation="behind" android:theme="@style/AppBaseTheme.NoActionBar.FullScreen">
+            <intent-filter>
+                <action android:name="com.oplus.mms.intent.SCAN_CHATBOT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:exported="false" android:label="" android:launchMode="singleTop" android:name="com.oplus.rcs.ui.SpaceNotEnoughInfoActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:taskAffinity="com.oplus.rcs.ui.SpaceNotEnoughInfoActivity" android:theme="@style/AlertBaseTheme"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.oplus.rcs.ui.SearchChatbotListActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppBaseTheme.NoActionBar"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.oplus.rcs.ui.ChatbotSearchContentActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/AppBaseTheme.NoActionBar" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="true" android:name="com.oplus.rcs.ui.ChatbotPhotoViewActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:screenOrientation="behind" android:theme="@style/ChatbotPhotoViewTheme">
+            <intent-filter>
+                <action android:name="com.android.messaging.LOAD_IMAGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.oplus.rcs.ui.DiscoverChatbotActivity" android:screenOrientation="behind" android:theme="@style/AppBaseTheme.NoActionBar"/>
+        <meta-data android:name="com.opos.smart.mms.middleware.utils.TedGlideModule" android:value="GlideModule"/>
+        <meta-data android:name="feedback_product_code" android:value="30002"/>
+        <activity android:configChanges="mcc|mnc|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.oplus.mms.business.netmessage.NetMsgServiceHomePageActivity" android:resizeableActivity="true" android:screenOrientation="behind" android:theme="@style/NetMsgServiceHomeStyle" android:windowSoftInputMode="stateAlwaysHidden|adjustResize">
+            <intent-filter>
+                <action android:name="com.oplus.mms.business.netmessage.NET_MSG_SERVICE_HOME_PAGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.suntek.mway.rcs.app.service.capability" android:exported="true" android:name="com.oplus.mms.librcs.datamodel.provider.CapabilityProvider" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:process=":mms_service"/>
+        <provider android:authorities="com.suntek.mway.rcs.app.service.groupchat" android:exported="true" android:name="com.oplus.mms.librcs.datamodel.provider.GroupChatProvider" android:permission="oppo.permission.OPPO_COMPONENT_SAFE"/>
+        <provider android:authorities="com.suntek.mway.rcs.app.service.specific.chatbots" android:exported="true" android:name="com.oplus.mms.librcs.datamodel.provider.SpecificChatbotsProvider" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:process=":mms_service"/>
+        <provider android:authorities="com.suntek.mway.rcs.app.service.chatbots" android:exported="true" android:name="com.oplus.mms.librcs.datamodel.provider.ChatbotsProvider" android:permission="oppo.permission.OPPO_COMPONENT_SAFE"/>
+        <service android:exported="false" android:name="com.oplus.mms.librcs.flavor.juphoon.RcsMessageSendService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE"/>
+        <receiver android:exported="true" android:name="com.oplus.mms.librcs.flavor.juphoon.RcsWakeupReceiver" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="rcs_action_im_notify"/>
+                <action android:name="rcs_action_cli_notify"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.oplus.mms.librcs.flavor.juphoon.RcsImReceiverService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE"/>
+        <receiver android:exported="true" android:name="com.oplus.mms.librcs.sdk.cmdc.transaction.RcsBroadcastReceiver" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="org.rcs.service.action.NEW_MESSAGE_NOTIFY"/>
+                <action android:name="org.rcs.service.action.NEW_FILE_MESSAGE"/>
+                <action android:name="org.rcs.service.action.ACTION_FALLBACK_SMS"/>
+                <action android:name="org.rcs.service.action.MESSAGE_STATUS_CHANGE"/>
+                <action android:name="org.rcs.service.action.ACTION_MESSAGE_REPORT_STATUS_CHANGE"/>
+                <action android:name="org.rcs.service.action.ACTION_DOWNLOAD_FILE_PROGRESS"/>
+                <action android:name="org.rcs.service.action.ACTION_CHATBOT_SUGGESTEDLIST"/>
+                <action android:name="org.rcs.service.action.ACTION_REPORT_CHATBOT"/>
+                <action android:name="org.rcs.service.action.ACTION_FILE_START_DOWNLOAD"/>
+                <action android:name="org.rcs.service.action.ACTION_FILE_DOWNLOAD_SUCCESS"/>
+                <action android:name="org.rcs.service.action.ACTION_FILE_DOWNLOAD_FAILURE"/>
+                <action android:name="org.rcs.service.action.ACTION_FILE_UPLOAD_SUCCESS"/>
+                <action android:name="org.rcs.service.action.ACTION_FILE_UPLOAD_FAILURE"/>
+                <action android:name="org.rcs.service.action.ACTION_UPLOAD_FILE_PROGRESS"/>
+                <action android:name="org.rcs.service.action.ACTION_CRITICAL_CHATBOT_ADD_BLACKLIST"/>
+                <action android:name="org.rcs.service.action.ACTION_FILE_DOWNLOAD_PAUSE"/>
+                <action android:name="org.rcs.service.action.ACTION_FILE_UPLOAD_PAUSE"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.oplus.mms.librcs.sdk.cmdc.transaction.RcsReceiverService"/>
+        <meta-data android:name="com.oplus.ocs.oaf.AUTH_CODE" android:value="ATBGAiEA3qxySsaIfPflJKfV0dvZV/MsmU/r4P6Vw2ezXbjBDE8CIQCADH0HaDcDbNvbO8vlAKXVAvfBeVY6nVzVsf/SIq2p0WyQiAnwAAAA;ATBEAiBuRMCvkb2x8j30eBTE9iRVkZQHqp++ziPKuHLawQ7ZngIgKr+XMpjQpXvJyxuIxYFPhD0/j4ehuBYg7r/3i4HsZ2ty8kF68AAAAA=="/>
+        <meta-data android:name="AccessoryServicesLocation" android:value="/res/xml/accessoryservices.xml"/>
+        <provider android:authorities="com.oplus.mms.search.SearchDataProvider" android:exported="true" android:grantUriPermissions="true" android:name="com.oplus.mms.framework.search.SearchDataProvider" android:permission="android.permission.READ_SEARCH_INDEXABLES">
+            <meta-data android:name="oplus.setting.search_index_mode" android:value="2"/>
+            <meta-data android:name="oplus.setting.search_index_mode_2_type" android:value="1"/>
+            <intent-filter>
+                <action android:name="android.content.action.GLOBAL_SEARCH_INDEXABLES_PROVIDER"/>
+            </intent-filter>
+        </provider>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:exported="false" android:launchMode="standard" android:name="com.customer.feedback.sdk.activity.FeedbackActivity" android:screenOrientation="behind" android:theme="@style/Fb_Style">
+            <intent-filter>
+                <action android:name="com.customer.feedback.START"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="fb" android:path="/main" android:scheme="fat"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="true" android:name="com.oplus.mms.foundation.libpush.PushMessageAppService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:stopWithTask="true">
+            <intent-filter>
+                <action android:name="com.heytap.mcs.action.RECEIVE_MCS_MESSAGE"/>
+                <action android:name="com.heytap.msp.push.RECEIVE_MCS_MESSAGE"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="com.oplus.mms.foundation.libpush.PushMessageService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:stopWithTask="true">
+            <intent-filter>
+                <action android:name="com.coloros.mcs.action.RECEIVE_MCS_MESSAGE"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="minOsdkVersion" android:value="26.1"/>
+        <receiver android:exported="true" android:name="com.oplus.mms.foundation.libutil.systemcore.DefaultSmsChangeReceiver" android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter>
+                <action android:name="android.provider.action.DEFAULT_SMS_PACKAGE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="rcs-message-external" android:exported="true" android:multiprocess="false" android:name="com.oplus.mms.cust.business.government.provider.RcsMessageExternalProvider" android:readPermission="android.permission.READ_SMS" android:writePermission="oplus.permission.OPLUS_COMPONENT_SAFE"/>
+        <receiver android:exported="true" android:name="com.heytap.accessory.platform.ServiceConnectionIndicationReceiver" android:permission="com.oplus.permission.safe.CONNECTIVITY">
+            <intent-filter>
+                <action android:name="com.heytap.accessory.action.SERVICE_CONNECTION_REQUESTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.heytap.accessory.platform.RegisterUponInstallReceiver" android:permission="com.oplus.permission.safe.CONNECTIVITY">
+            <intent-filter>
+                <action android:name="com.heytap.accessory.action.REGISTER_AGENT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.heytap.accessory.stream.StreamConnReceiver" android:permission="com.oplus.permission.safe.CONNECTIVITY">
+            <intent-filter>
+                <action android:name="com.heytap.accessory.streamconnection"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="coui.support.appcompat.version" android:value="17.0.21-alphababc2fb"/>
+        <meta-data android:name="sau_aar_type" android:value="coui"/>
+        <meta-data android:name="sau_aar_version_code" android:value="16000000"/>
+        <meta-data android:name="sau_aar_version_name" android:value="16.0.0-betada713f8"/>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED" android:value="true"/>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="com.android.mms.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <provider android:authorities="com.android.mms.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <provider android:authorities="com.android.mms.Track.TrackCommonProvider" android:exported="false" android:multiprocess="false" android:name="com.oplus.nearx.track.internal.storage.db.common.dao.TrackCommonProvider"/>
+        <provider android:authorities="com.android.mms.Track.TrackEventProvider" android:exported="false" android:multiprocess="false" android:name="com.oplus.nearx.track.internal.storage.db.app.track.dao.TrackEventProvider"/>
+        <provider android:authorities="com.android.mms.Track.BalanceEventProvider" android:exported="false" android:multiprocess="false" android:name="com.oplus.nearx.track.internal.storage.db.app.balance.dao.BalanceEventProvider"/>
+        <provider android:authorities="com.android.mms.EventContentProvider" android:exported="false" android:multiprocess="false" android:name="com.oplus.nearx.track.internal.storage.data.EventContentProvider"/>
+        <provider android:authorities="com.android.mms.Track.MultiProcessSharedPreferencesProvider" android:exported="false" android:multiprocess="false" android:name="com.oplus.nearx.track.internal.storage.sp.MultiProcessSharedPreferencesProvider"/>
+        <meta-data android:name="com.oplus.support:api-adapter" android:value="13.0.0"/>
+        <provider android:authorities="com.android.mms.tingle" android:directBootAware="true" android:exported="false" android:multiprocess="true" android:name="com.oplus.tingle.ipc.internal.TingleProvider"/>
+        <meta-data android:name="com.oplus.tingle:tingle" android:value="3.1.0"/>
+        <meta-data android:name="com.oplus.appplatform:sysapi" android:value="13.0.4"/>
+        <provider android:authorities="com.android.mms.oplus.epona" android:directBootAware="true" android:exported="true" android:multiprocess="true" android:name="com.oplus.epona.internal.EponaProvider" android:permission="com.oplus.permission.safe.SECURITY"/>
+        <meta-data android:name="com.oplus.epona:epona" android:value="2.6.2"/>
+        <provider android:authorities="com.android.mms.epona" android:directBootAware="true" android:exported="true" android:multiprocess="true" android:name="com.heytap.epona.internal.EponaProvider" android:permission="com.oppo.permission.safe.SECURITY"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <meta-data android:name="dependencies:implementation:com.oplus.appprovider:settings" android:value="1.0.3"/>
+        <meta-data android:name="sdkVersion" android:value="3400"/>
+        <meta-data android:name="dependencies:implementation:com.oplus.utils:reflect" android:value="2.1.1"/>
+        <meta-data android:name="com.oplus.utils:loggerUtils" android:value="1.0.1"/>
+        <receiver android:exported="false" android:name="com.oplus.mms.otpx.OtpActionReceiver"/>
+    </application>
+</manifest>

@@ -1,0 +1,53 @@
+.class Lcom/coui/appcompat/material/navigation/NavigationBarItemView$e;
+.super Lcom/coui/appcompat/material/navigation/NavigationBarItemView$d;
+.source "NavigationBarItemView.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/coui/appcompat/material/navigation/NavigationBarItemView;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0xa
+    name = "e"
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 1
+    invoke-direct {p0, v0}, Lcom/coui/appcompat/material/navigation/NavigationBarItemView$d;-><init>(Lcom/coui/appcompat/material/navigation/NavigationBarItemView$a;)V
+
+    return-void
+.end method
+
+.method synthetic constructor <init>(Lcom/coui/appcompat/material/navigation/NavigationBarItemView$a;)V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0}, Lcom/coui/appcompat/material/navigation/NavigationBarItemView$e;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method protected c(FF)F
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Lcom/coui/appcompat/material/navigation/NavigationBarItemView$d;->b(FF)F
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method

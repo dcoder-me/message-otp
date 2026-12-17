@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="change_to_sms_send">
+        <item>@string/always_ask</item>
+        <item>@string/change_to_sms_open</item>
+        <item>@string/change_to_sms_close</item>
+    </string-array>
+    <string-array name="compose_add_contact">
+        <item>ٴماتىن</item>
+        <item>vCard</item>
+    </string-array>
+    <string-array name="country_code_list">
+        <item>البانيا +355+AL</item>
+        <item>الجيريا +213+DZ</item>
+        <item>اۋعانستان +93+AF</item>
+        <item>ارگەنتينا +54+AR</item>
+        <item>اراب بىرىككەن امىرلىگىAE+971+</item>
+        <item>ارۋبا+297+AW</item>
+        <item>امان OM+968+</item>
+        <item>ازەربايجان+994+AZ</item>
+        <item>ەگيپەت+20+EG</item>
+        <item>ەفيوپيا+251+ET</item>
+        <item>يرلانديا+353+IE</item>
+        <item>ەستونيا+372+EE</item>
+        <item>اندوررا+376+AD</item>
+        <item>انگولا+244+AO</item>
+        <item>انگولا+1264+AI</item>
+        <item>انتيگۋا جانە باربۋدا+1268+AG</item>
+        <item>اۆستريا+43+AT</item>
+        <item>وران توپ ارالى AX+35818+</item>
+        <item>اۆستراليا+61+AU</item>
+        <item>جۇڭگو (اۋمىن) +853+MO</item>
+        <item>باربادوس+1246+BB</item>
+        <item>پاپۋا-جاڭا گۆينەيا+675+PG</item>
+        <item>باحاما+1242+BS</item>
+        <item>پاكيستان+92+PK</item>
+        <item>پاراگۆاي+595+PY</item>
+        <item>پالەستين تەرريتورياسىPS+970+</item>
+        <item>باحرەيىن+973+BH</item>
+        <item>پاناما+507+PA</item>
+        <item>برازيليا+55+BR</item>
+        <item>بەلورۋسسيا+375+BY</item>
+        <item>بەرمۋدا+1441+BM</item>
+        <item>بولگاريا+359+BG</item>
+        <item>سولتۇستىك ماريانا توپ ارالى+1670+MP</item>
+        <item>سولتۇستىك ماكەدونيا MK+389+</item>
+        <item>بەنين+229+BJ</item>
+        <item>بەلگيا+32+BE</item>
+        <item>يسلانديا+354+IS</item>
+        <item>پۋەرتو-ريكو+1787+PR</item>
+        <item>پولشا+48+PL</item>
+        <item>بوسنيا جانە گەرتسەگوۆنياBA+387+</item>
+        <item>بوليۆيا+591+BO</item>
+        <item>بەليز+501+BZ</item>
+        <item>بوتسۆانا+267+BW</item>
+        <item>بۋتانBT+975+</item>
+        <item>بۋركينافاسو+226+BF</item>
+        <item>بۋرۋندي+257+BI</item>
+        <item>چاۋشيان+850+KP</item>
+        <item>ەكۆاتور گۆينەياGQ+240+</item>
+        <item>دانيا+45+DK</item>
+        <item>گەرمانيا+49+DE</item>
+        <item>شىعىس تيمورTL+670+</item>
+        <item>توگو+228+TG</item>
+        <item>دومينيكا رەسپۋبليكاسى+1890+DO</item>
+        <item>دومينيكDM+1767+</item>
+        <item>رەسەي+7+RU</item>
+        <item>ەكۆادور+593+EC</item>
+        <item>ەريترەياER+291+</item>
+        <item>فرانسيا+33+FR</item>
+        <item>فارەر ارالدارىFO+298+</item>
+        <item>فرانسياعا تاۋەلدى پولينەزيا+689+PF</item>
+        <item>فرانسياعا تاۋەلدى گۆيانا+594+GF</item>
+        <item>فرانسيا يەلىگىندەگى سان-مارتينMF+590+</item>
+        <item>فيليپپين+63+PH</item>
+        <item>فيجي+679+FJ</item>
+        <item>فينلانديا+358+FI</item>
+        <item>ۆەرد ٴمۇيىسى+238+CV</item>
+        <item>گامبيا+220+GM</item>
+        <item>كونگو رەسپۋبليكاسى+242+CG</item>
+        <item>كونگوCD+243+</item>
+        <item>كولۋمبيا+57+CO</item>
+        <item>كوستا-ريكا+506+CR</item>
+        <item>گرەنادا+1473+GD</item>
+        <item>گرۋزيا+995+GE</item>
+        <item>گەرنسي+441481+GG</item>
+        <item>كۋبا+53+CU</item>
+        <item>گۆادەلۋپا+590+GP</item>
+        <item>گۋام ارالى+1671+GU</item>
+        <item>گۆيانا+592+GY</item>
+        <item>قازاقستان+7+KZ</item>
+        <item>گايتي+509+HT</item>
+        <item>كورەيا+82+KR</item>
+        <item>نيدەرلاند+31+NL</item>
+        <item>گوللانديا يەلىگىندەگى كارايپ رايونى BQ+599+</item>
+        <item>گوللانديا يەلگىندەگى سان-مارتين SX+721+</item>
+        <item>قاراتاۋ +382+ME</item>
+        <item>گوندۋراس+504+HN</item>
+        <item>كيريباتي+686+KI</item>
+        <item>دجيبۋتي+253+DJ</item>
+        <item>قىرعىزستان+996+KG</item>
+        <item>گۆينەيا+224+GN</item>
+        <item>گۆينەيا بيساۋ+245+GW</item>
+        <item>كانادا+1+CA</item>
+        <item>گانا+233+GH</item>
+        <item>گاناري توپ ارالى+34+IC</item>
+        <item>گابون+241+GA</item>
+        <item>كامبودجا+855+KH</item>
+        <item>چەح+420+CZ</item>
+        <item>زيمبابۆە+263+ZW</item>
+        <item>كامەرۋن+237+CM</item>
+        <item>كاتار+974+QA</item>
+        <item>كايمان ارالدارى+1345+KY</item>
+        <item>كوكوس (كرين) توپ ارالى+61891+CC</item>
+        <item>كومورو+269+KM</item>
+        <item>كوتديۆۋار+225+CI</item>
+        <item>كۋەيت+965+KW</item>
+        <item>حورۆاتيا+385+HR</item>
+        <item>كەنيا+254+KE</item>
+        <item>كۋككا ارالدارى+682+CK</item>
+        <item>كۋراساۋ+5999+AN</item>
+        <item>لاتۆيا+371+LV</item>
+        <item>لەسوتو+266+LS</item>
+        <item>لاوس+856+LA</item>
+        <item>ليۆان+961+LB</item>
+        <item>ليتۆا+370+LT</item>
+        <item>ليبەريا+231+LR</item>
+        <item>ليۆيا+218+LY</item>
+        <item>ليحتەنشتەين+423+LI</item>
+        <item>رەنيون+262+RE</item>
+        <item>ليۋكسەمبۋرگ+352+LU</item>
+        <item>رۋاندا+250+RW</item>
+        <item>رۋمينيا+40+RO</item>
+        <item>ماداگاسكار+261+MG</item>
+        <item>ٴمان ارالى+441624+IM</item>
+        <item>مالديۆ+960+MV</item>
+        <item>مالتا+356+MT</item>
+        <item>مالاۆي+265+MW</item>
+        <item>مالايزيا+60+MY</item>
+        <item>مالي+223+ML</item>
+        <item>مارشال ارالدارى+692+MH</item>
+        <item>مارتينيكا+596+MQ</item>
+        <item>ماۋريتيۋس+230+MU</item>
+        <item>ماۆريتانيا+222+MR</item>
+        <item>ا ق ش+1+US</item>
+        <item>ا ق ش قاراستىلىعىنداعى سامايا+1684+AS</item>
+        <item>ا ق ش قاراستىلىعىنداعى ۆيرگين توپ ارالى+1340+VI</item>
+        <item>موڭعۇليا+976+MN</item>
+        <item>مونتسەررات+1664+MS</item>
+        <item>بانگلادەش+880+BD</item>
+        <item>پەرۋ+51+PE</item>
+        <item>ميكرونەزيا+691+FM</item>
+        <item>بيرما+95+MM</item>
+        <item>مولدوۆا+373+MD</item>
+        <item>ماروككو+212+MA</item>
+        <item>موناكو+377+MC</item>
+        <item>موزامبيك+258+MZ</item>
+        <item>مەكسيكا+52+MX</item>
+        <item>ناميبيا+264+NA</item>
+        <item>وڭتۇستىك افريكا+27+ZA</item>
+        <item>وڭتۇستىك سۋدان +211+SS</item>
+        <item>ناۋرۋ+674+NR</item>
+        <item>نەپال+977+NP</item>
+        <item>نيكاراگۋا+505+NI</item>
+        <item>نيگەريا+234+NG</item>
+        <item>نيۋە+683+NU</item>
+        <item>نورۆەگيا+47+NO</item>
+        <item>نورفولك ارالى+6723+NF</item>
+        <item>پالاۋك+680+PW</item>
+        <item>پيتكەرن ارالدارى+649+PN</item>
+        <item>پورتۋگاليا+351+PT</item>
+        <item>جاپونيا+81+JP</item>
+        <item>شۆەتسيا+46+SE</item>
+        <item>شۆەتساريا+41+CH</item>
+        <item>سالۆادور+503+SV</item>
+        <item>سامويا+685+WS</item>
+        <item>سەربيا+381+RS</item>
+        <item>سەررا-لەون+232+SL</item>
+        <item>سەنەگال+221+SN</item>
+        <item>كيپر+357+CY</item>
+        <item>سەيشەل+248+SC</item>
+        <item>ساۋد ارابياسى+966+SA</item>
+        <item>سانت-بارتەلەمي+590+BL</item>
+        <item>روجدەستۆا ارالى+672+CX</item>
+        <item>سان-تومە جانە پرينسيپي+239+ST</item>
+        <item>اۋليە ەلەنا+290+SH</item>
+        <item>سەنت كيتس جانە نەۆيس+1869+KN</item>
+        <item>سەنت-ليۋسيا+1758+LC</item>
+        <item>سان-مارينو+378+SM</item>
+        <item>سەن-پيەر جانە ميكەلون توپ ارالى+508+PM</item>
+        <item>سەنت ۆينسەنت جانە گرەنادينەس+1784+VC</item>
+        <item>شريلانكا+94+LK</item>
+        <item>سلوۆاكيا+421+SK</item>
+        <item>سلوۆەنيا+386+SI</item>
+        <item>شپيتسەرگەن جانە يامايان+47+SJ</item>
+        <item>سۋازيلەند+268+SZ</item>
+        <item>سۋدان+249+SD</item>
+        <item>سۋرينام+597+SR</item>
+        <item>سولومون ارالدارى+677+SB</item>
+        <item>سومالي+252+SO</item>
+        <item>تاجىكستان+992+TJ</item>
+        <item>تايبي+886+TW</item>
+        <item>تايلاند+66+TH</item>
+        <item>تانزانيا+255+TZ</item>
+        <item>تونگا+676+TO</item>
+        <item>تەكەلىس جانە كايكوس توپ ارالى+1649+TC</item>
+        <item>ترينيداد جانە توباگو+1868+TT</item>
+        <item>تۋنيس+216+TN</item>
+        <item>تۋالۋ+688+TV</item>
+        <item>تۇركيا+90+TR</item>
+        <item>تۇركمەنستان+993+TM</item>
+        <item>توقلاۋ+690+TK</item>
+        <item>ۆالليس جانە فۋتۋنا+681+WF</item>
+        <item>ۆانۋاتۋ+678+VU</item>
+        <item>گۋاتەمالا+502+GT</item>
+        <item>ۆەنەسۋەلا+58+VE</item>
+        <item>برۋنەي+673+BN</item>
+        <item>ۋگاندا+256+UG</item>
+        <item>ۋكراين+380+UA</item>
+        <item>ۋرۋگۆاي+598+UY</item>
+        <item>وزبەكستان+998+UZ</item>
+        <item>يسپانيا+34+ES</item>
+        <item>گرەتسيا+30+GR</item>
+        <item>جۇڭگو (شياڭگاڭ)+852+HK</item>
+        <item>سينگاپۋر+65+SG</item>
+        <item>جاڭا كالەدونيا+687+NC</item>
+        <item>جاڭا زەلانديا+64+NZ</item>
+        <item>ۆەنگر+36+HU</item>
+        <item>سيريا+963+SY</item>
+        <item>يامايكا+1876+JM</item>
+        <item>ارمەن+374+AM</item>
+        <item>يەمەن+967+YE</item>
+        <item>يراق+964+IQ</item>
+        <item>يران+98+IR</item>
+        <item>يزرايل+972+IL</item>
+        <item>يتاليا+39+IT</item>
+        <item>ٴۇندىستان+91+IN</item>
+        <item>يندونەزيا+62+ID</item>
+        <item>انگليا+44+UK</item>
+        <item>انگليا قاراستىلىعىنداعى ۆيرگين توپ ارالى+1284+VG</item>
+        <item>يوردانيا+962+JO</item>
+        <item>ۆيەتنام+84+VN</item>
+        <item>زامبيا+260+ZM</item>
+        <item>دجەرسي ارالى+441534+JE</item>
+        <item>چاد+235+TD</item>
+        <item>چيلي+56+CL</item>
+        <item>ورتا افريكا رەسپۋبليكاسى+236+CF</item>
+        <item>جۇڭگو+86+CN</item>
+    </string-array>
+    <string-array name="default_message_send_way">
+        <item>@string/automatic</item>
+        <item>@string/always_send_by_sms</item>
+        <item>@string/always_send_by_rcs</item>
+    </string-array>
+    <string-array name="dial_reply_messages_exp">
+        <item>كەشىرىڭىز، قازىر تەلەفون كوتەرۋگە قولايسىز.“</item>
+        <item>سالدەن كەيىن تەلەفون قايتارايىن، جاراي ما؟</item>
+        <item>قازىر قولايسىز، سالدەن كەيىن جالعاساڭ بولا ما؟</item>
+        <item>كەشىرىڭىز، دەرەۋ جەتەمىن.</item>
+    </string-array>
+    <string-array name="image_compression">
+        <item>@string/always_ask</item>
+        <item>@string/original_image</item>
+        <item>@string/high</item>
+        <item>@string/medium</item>
+        <item>@string/low</item>
+    </string-array>
+    <string-array name="prefEntries_mms_size">
+        <item>KB 50</item>
+        <item>100 KB</item>
+        <item>KB 150</item>
+        <item>KB 200</item>
+        <item>KB 300</item>
+    </string-array>
+    <string-array name="prefEntries_mms_validity">
+        <item>2 كۇن</item>
+        <item>3 كۇن</item>
+        <item>ەڭ ۇلكەن ٴمانى</item>
+    </string-array>
+    <string-array name="prefEntries_set_sms_input_mode">
+        <item>GSM ٴارىپ جۇيەسى</item>
+        <item>جالاڭ ٴنومىر</item>
+        <item>اۆتوماتتى</item>
+    </string-array>
+    <string-array name="prefEntries_sms_validity">
+        <item>تەڭشەلمەدى</item>
+        <item>1 ساعات</item>
+        <item>6 ساعات</item>
+        <item>12 ساعات</item>
+        <item>1 كۇن</item>
+        <item>ەڭ ۇلكەن ٴمانى</item>
+    </string-array>
+    <string-array name="prefValues_mms_size">
+        <item>50</item>
+        <item>100</item>
+        <item>150</item>
+        <item>200</item>
+        <item>300</item>
+    </string-array>
+    <string-array name="prefValues_mms_validity">
+        <item>2</item>
+        <item>3</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="prefValues_sms_validity">
+        <item>-1</item>
+        <item>11</item>
+        <item>71</item>
+        <item>143</item>
+        <item>167</item>
+        <item>255</item>
+    </string-array>
+    <string-array name="send_message_type">
+        <item>@string/seamless</item>
+        <item>@string/integrated</item>
+    </string-array>
+    <string-array name="video_compression">
+        <item>@string/always_ask</item>
+        <item>@string/original</item>
+        <item>@string/compression_video</item>
+    </string-array>
+</resources>

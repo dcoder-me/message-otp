@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d elementu, %2$s</item>
+        <item quantity="other">%1$d elementu, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Ezin izan da gorde %d eranskin</item>
+        <item quantity="other">Ezin izan dira gorde %d eranskin</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">%1$d/%2$d orria</item>
+        <item quantity="other">%1$d/%2$d orria</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d kontaktu</item>
+        <item quantity="other">%1$d kontaktu</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d egun barru ezabatuko dira</item>
+        <item quantity="other">%d egun barru ezabatuko dira</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s mezu ezabatuko da gailutik. Ezabatutako mezuak \"Azkenaldian ezabatutakoak\" karpetan gordeko dira 30 egunez.</item>
+        <item quantity="other">%s mezu ezabatuko dira gailutik. Ezabatutako mezuak \"Azkenaldian ezabatutakoak\" karpetan gordeko dira 30 egunez.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s mezu ezabatu?</item>
+        <item quantity="other">%s mezu ezabatu?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s elkarrizketa ezabatuko da gailutik. Ezabatutako elkarrizketak \"Azkenaldian ezabatutakoak\" karpetan gordeko dira 30 egunez.</item>
+        <item quantity="other">%s elkarrizketa ezabatuko dira gailutik. Ezabatutako elkarrizketak \"Azkenaldian ezabatutakoak\" karpetan gordeko dira 30 egunez.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s elkarrizketa ezabatu?</item>
+        <item quantity="other">%s elkarrizketa ezabatu?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d mezu berreskuratu?</item>
+        <item quantity="other">%d mezu berreskuratu?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s gako-hitz</item>
+        <item quantity="other">%1$s gako-hitz</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d mezu blokeatuta</item>
+        <item quantity="other">%1$d mezu blokeatuta</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s irakurri gabe]</item>
+        <item quantity="other">[%1$s irakurri gabe]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d txat</item>
+        <item quantity="other">%d txat</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d mezu</item>
+        <item quantity="other">%d mezu</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d zerbitzu txat-bot aurkitu da</item>
+        <item quantity="other">Zerbitzu txat-bot %1$d aurkitu dira</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d elkarrizketa berreskuratu?</item>
+        <item quantity="other">%d elkarrizketa berreskuratu?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d jakinarazpen berri</item>
+        <item quantity="other">%d jakinarazpen berri</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s elkarrizketa betiko ezabatuko da gailutik.</item>
+        <item quantity="other">%s elkarrizketa betiko ezabatuko dira gailutik.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s mezu betiko ezabatuko da gailutik.</item>
+        <item quantity="other">%s mezu betiko ezabatuko dira gailutik.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d mezu]</item>
+        <item quantity="other">[%1$d mezu]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d gertaera</item>
+        <item quantity="other">%d gertaera</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kontaktu</item>
+        <item quantity="other">%d kontaktu</item>
+    </plurals>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|bottom" android:orientation="vertical" android:id="@id/layout_teddy_brand" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/DP_16" android:layout_marginBottom="@dimen/DP_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/SP_12" android:textColor="?couiColorLabelSecondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ted_brand_show" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/ted_official_website_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/DP_4">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/SP_12" android:textColor="?couiColorLabelTertiary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ted_text_official_website" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/SP_12" android:textColor="?couiColorLabelTertiary" android:id="@id/text_url" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/ted_official_tel_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/SP_12" android:textColor="?couiColorLabelTertiary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ted_text_official_tel" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/SP_12" android:textColor="?couiColorLabelTertiary" android:id="@id/text_phone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ted_official_tel" />
+    </LinearLayout>
+</LinearLayout>

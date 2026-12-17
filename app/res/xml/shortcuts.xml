@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:icon="@drawable/mms_new_message_short" android:enabled="true" android:shortcutId="compose" android:shortcutShortLabel="@string/launcher_new_sms" android:shortcutLongLabel="@string/launcher_new_sms" android:shortcutDisabledMessage="@string/launcher_new_sms">
+        <intent android:targetPackage="com.android.mms" android:action="oppo.intent.action.NEW_MMS_CONVERSATION_LIST" android:targetClass="com.android.mms.ui.conversation.NewConversationActivity" />
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+</shortcuts>

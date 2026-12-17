@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/chatbot_action_go_to_chat" android:orderInCategory="110" android:title="@string/rcs_chatbot_go_to_chat" app:showAsAction="never" />
+    <item android:id="@id/chatbot_action_save_to_local" android:orderInCategory="120" android:title="@string/rcs_chatbot_save_to_local" app:showAsAction="never" />
+    <item android:id="@id/chatbot_action_add_to_blacklist" android:orderInCategory="130" android:title="@string/rcs_chatbot_add_to_blacklist" app:showAsAction="never" />
+    <item android:id="@id/chatbot_action_report" android:orderInCategory="140" android:title="@string/rcs_chatbot_report" app:showAsAction="never" />
+    <item android:icon="@drawable/mms_dr_change_contacts" android:id="@id/action_add_contact" android:background="@drawable/mms_bg_ripple_click_icon" android:visible="false" android:orderInCategory="90" android:forceDarkAllowed="true" app:showAsAction="always" />
+</menu>

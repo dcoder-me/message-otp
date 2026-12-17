@@ -1,0 +1,190 @@
+.class public final Lkotlin/reflect/jvm/internal/k$a;
+.super Lkotlin/reflect/jvm/internal/KPropertyImpl$Getter;
+.source "KProperty2Impl.kt"
+
+# interfaces
+.implements Lbw/i$b;
+.implements Luv/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lkotlin/reflect/jvm/internal/k;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "a"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<D:",
+        "Ljava/lang/Object;",
+        "E:",
+        "Ljava/lang/Object;",
+        "V:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lkotlin/reflect/jvm/internal/KPropertyImpl$Getter<",
+        "TV;>;",
+        "Lbw/i$b;",
+        "Luv/p;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u000c\u0018\u0000*\u0004\u0008\u0003\u0010\u0001*\u0004\u0008\u0004\u0010\u0002*\u0006\u0008\u0005\u0010\u0003 \u00012\u0008\u0012\u0004\u0012\u00028\u00050\u00042\u0014\u0012\u0004\u0012\u00028\u0003\u0012\u0004\u0012\u00028\u0004\u0012\u0004\u0012\u00028\u00050\u0005B!\u0012\u0018\u0010\u0007\u001a\u0014\u0012\u0004\u0012\u00028\u0003\u0012\u0004\u0012\u00028\u0004\u0012\u0004\u0012\u00028\u00050\u0006\u00a2\u0006\u0004\u0008\u0008\u0010\tJ \u0010\u000c\u001a\u00028\u00052\u0006\u0010\n\u001a\u00028\u00032\u0006\u0010\u000b\u001a\u00028\u0004H\u0096\u0002\u00a2\u0006\u0004\u0008\u000c\u0010\rR,\u0010\u0007\u001a\u0014\u0012\u0004\u0012\u00028\u0003\u0012\u0004\u0012\u00028\u0004\u0012\u0004\u0012\u00028\u00050\u00068\u0016X\u0096\u0004\u00a2\u0006\u000c\n\u0004\u0008\u000e\u0010\u000f\u001a\u0004\u0008\u0010\u0010\u0011\u00a8\u0006\u0012"
+    }
+    d2 = {
+        "Lkotlin/reflect/jvm/internal/k$a;",
+        "D",
+        "E",
+        "V",
+        "Lkotlin/reflect/jvm/internal/KPropertyImpl$Getter;",
+        "",
+        "Lkotlin/reflect/jvm/internal/k;",
+        "property",
+        "<init>",
+        "(Lkotlin/reflect/jvm/internal/k;)V",
+        "receiver1",
+        "receiver2",
+        "invoke",
+        "(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;",
+        "j",
+        "Lkotlin/reflect/jvm/internal/k;",
+        "z",
+        "()Lkotlin/reflect/jvm/internal/k;",
+        "kotlin-reflection"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+.end annotation
+
+
+# instance fields
+.field private final j:Lkotlin/reflect/jvm/internal/k;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lkotlin/reflect/jvm/internal/k<",
+            "TD;TE;TV;>;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lkotlin/reflect/jvm/internal/k;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlin/reflect/jvm/internal/k<",
+            "TD;TE;+TV;>;)V"
+        }
+    .end annotation
+
+    .line 1
+    const-string v0, "property"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/i;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-direct {p0}, Lkotlin/reflect/jvm/internal/KPropertyImpl$Getter;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object p1, p0, Lkotlin/reflect/jvm/internal/k$a;->j:Lkotlin/reflect/jvm/internal/k;
+
+    .line 10
+    .line 11
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic b()Lbw/i;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lkotlin/reflect/jvm/internal/k$a;->z()Lkotlin/reflect/jvm/internal/k;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TD;TE;)TV;"
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Lkotlin/reflect/jvm/internal/k$a;->z()Lkotlin/reflect/jvm/internal/k;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    invoke-virtual {p0, p1, p2}, Lkotlin/reflect/jvm/internal/k;->D(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p0
+
+    .line 9
+    return-object p0
+.end method
+
+.method public bridge synthetic x()Lkotlin/reflect/jvm/internal/KPropertyImpl;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lkotlin/reflect/jvm/internal/k$a;->z()Lkotlin/reflect/jvm/internal/k;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public z()Lkotlin/reflect/jvm/internal/k;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lkotlin/reflect/jvm/internal/k<",
+            "TD;TE;TV;>;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object p0, p0, Lkotlin/reflect/jvm/internal/k$a;->j:Lkotlin/reflect/jvm/internal/k;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method

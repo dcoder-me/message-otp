@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Érvénytelen névjegy</item>
+        <item quantity="other">Érvénytelen névjegy</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Egy melléklet készen áll a küldésre</item>
+        <item quantity="other">%d melléklet készen áll a küldésre</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d elem, %2$s</item>
+        <item quantity="other">%1$d elem, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d mellékletet nem sikerült menteni</item>
+        <item quantity="other">%d mellékletet nem sikerült menteni</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">%1$d/%2$d. oldal</item>
+        <item quantity="other">%1$d/%2$d. oldal</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d névjegy</item>
+        <item quantity="other">%1$d névjegy</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Törlés %d napon belül</item>
+        <item quantity="other">Törlés %d napon belül</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s üzenet törölve lesz erről az eszközről. A törölt üzeneteket a rendszer 30 napig a „Nemrég törölt” mappában tárolja.</item>
+        <item quantity="other">%s üzenet törölve lesz erről az eszközről. A törölt üzeneteket a rendszer 30 napig a „Nemrég törölt” mappában tárolja.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Töröl %s üzenetet?</item>
+        <item quantity="other">Töröl %s üzenetet?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s beszélgetés törölve lesz erről az eszközről. A törölt beszélgetéseket a rendszer 30 napig a „Nemrég törölt” mappában tárolja.</item>
+        <item quantity="other">%s beszélgetés törölve lesz erről az eszközről. A törölt beszélgetéseket a rendszer 30 napig a „Nemrég törölt” mappában tárolja.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Töröl %s beszélgetést?</item>
+        <item quantity="other">Töröl %s beszélgetést?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Visszaállít %d üzenetet?</item>
+        <item quantity="other">Visszaállít %d üzenetet?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s kulcsszó</item>
+        <item quantity="other">%1$s kulcsszó</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d új értesítés</item>
+        <item quantity="other">%d új értesítés</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d üzenet blokkolva</item>
+        <item quantity="other">%1$d üzenet blokkolva</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s olvasatlan]</item>
+        <item quantity="other">[%1$s olvasatlan]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Új üzenet</item>
+        <item quantity="other">%d új üzenet</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d perce</item>
+        <item quantity="other">%d perc</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d csevegés</item>
+        <item quantity="other">%d csevegés</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d üzenet</item>
+        <item quantity="other">%d üzenet</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d szolgáltatási csevegőbot található</item>
+        <item quantity="other">%1$d szolgáltatási csevegőbot található</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Visszaállít %d beszélgetést?</item>
+        <item quantity="other">Visszaállít %d beszélgetést?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d új értesítés</item>
+        <item quantity="other">%d új értesítés</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s beszélgetés végleg törölve lesz erről az eszközről.</item>
+        <item quantity="other">%s beszélgetés végleg törölve lesz erről az eszközről.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s üzenet végleg törölve lesz erről az eszközről.</item>
+        <item quantity="other">%s üzenet végleg törölve lesz erről az eszközről.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d-üzenet]</item>
+        <item quantity="other">[%1$d-üzenetek]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d Esemény</item>
+        <item quantity="other">%d események</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d névjegy</item>
+        <item quantity="other">%d névjegy</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d résztvevő</item>
+        <item quantity="other">%d résztvevő</item>
+    </plurals>
+</resources>

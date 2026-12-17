@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:minHeight="@dimen/DP_50"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/SP_12" android:textColor="@color/coui_preference_secondary_text_color" android:id="@id/message_text" android:paddingBottom="@dimen/DP_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/DP_10" android:layout_marginStart="@dimen/DP_35" android:layout_marginEnd="@dimen/DP_22" />
+    </LinearLayout>
+</RelativeLayout>

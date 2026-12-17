@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rcs_maap_card_root" android:paddingTop="@dimen/DP_20" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.mms.librcs.ui.conversation.RcsMaapCardView android:id="@id/rcs_maap_card" android:background="@drawable/mms_bg_common_card" android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="@dimen/DP_16">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+            <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <com.oplus.mms.foundation.libui.widget.LineLimitTextView android:ellipsize="end" android:id="@id/tv_rcs_card_title_with_content" android:paddingTop="@dimen/DP_20" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="8" android:paddingStart="@dimen/DP_20" android:paddingEnd="@dimen/DP_12" app:layout_constraintBottom_toTopOf="@id/ll_suggestion_container" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_goneMarginBottom="@dimen/DP_20" />
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/SP_14" android:textColor="?couiColorLabelTheme" android:id="@id/tv_expand_content" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/expand_content_description" android:paddingStart="@dimen/DP_20" app:layout_constraintBottom_toTopOf="@id/ll_suggestion_container" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_rcs_card_title_with_content" />
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_suggestion_container" android:padding="@dimen/DP_12" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_rcs_card_title_with_content" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <FrameLayout android:layout_gravity="center_vertical" android:id="@id/media_container" android:layout_width="wrap_content" android:layout_height="match_parent">
+                <ImageView android:id="@id/iv_rcs_card" android:layout_width="@dimen/card_horizon_image_width" android:layout_height="match_parent" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+                <ImageView android:layout_gravity="center" android:id="@id/image_play" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/rcs_ic_video_play" />
+            </FrameLayout>
+        </LinearLayout>
+    </com.oplus.mms.librcs.ui.conversation.RcsMaapCardView>
+</RelativeLayout>

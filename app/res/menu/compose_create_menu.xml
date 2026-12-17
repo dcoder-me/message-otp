@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:appcompat="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/action_cancel" android:orderInCategory="0" android:title="@string/share_cancel" appcompat:showAsAction="always" />
+    <item android:enabled="false" android:id="@id/action_none" android:orderInCategory="0" android:title="" appcompat:showAsAction="always" />
+    <item android:icon="@drawable/mms_btn_save" android:id="@id/ust_create_group" android:visible="false" appcompat:showAsAction="always" />
+</menu>

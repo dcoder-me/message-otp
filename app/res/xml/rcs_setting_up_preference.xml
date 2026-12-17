@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUISwitchPreference android:layout="@layout/coui_preference" android:title="@string/advanced_message" android:key="switch_key_rcs_message" android:defaultValue="false" />
+    <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/enter_account" android:key="pref_key_change_account" android:dependency="switch_key_rcs_message" />
+    <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/send_message_type" android:key="pref_key_send_message_type" android:dependency="switch_key_rcs_message">
+        <intent android:targetPackage="com.android.mms" android:targetClass="com.oplus.rcs.ui.setting.RcsSettingsSecondaryActivity">
+            <extra android:name="package" android:value="com.android.mms" />
+            <extra android:name="navigate_title_text" android:value="@string/app_label" />
+            <extra android:name="toolbar_title" android:value="@string/send_message_type" />
+            <extra android:name="settings_type" android:value="4" />
+        </intent>
+    </com.coui.appcompat.preference.COUIJumpPreference>
+    <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/default_message_send" android:key="pref_key_default_message_send" android:dependency="switch_key_rcs_message">
+        <intent android:targetPackage="com.android.mms" android:targetClass="com.oplus.rcs.ui.setting.RcsSettingsSecondaryActivity">
+            <extra android:name="package" android:value="com.android.mms" />
+            <extra android:name="navigate_title_text" android:value="@string/app_label" />
+            <extra android:name="toolbar_title" android:value="@string/default_message_send" />
+            <extra android:name="settings_type" android:value="0" />
+        </intent>
+    </com.coui.appcompat.preference.COUIJumpPreference>
+    <com.coui.appcompat.preference.COUIJumpPreference android:layout="@layout/coui_preference" android:title="@string/change_to_sms_send_failed" android:key="pref_key_rcs_message_failure_change_to_sms" android:summary="@string/change_to_sms_send_failed_summary" android:dependency="switch_key_rcs_message">
+        <intent android:targetPackage="com.android.mms" android:targetClass="com.oplus.rcs.ui.setting.RcsSettingsSecondaryActivity">
+            <extra android:name="package" android:value="com.android.mms" />
+            <extra android:name="navigate_title_text" android:value="@string/app_label" />
+            <extra android:name="toolbar_title" android:value="@string/change_to_sms_send_failed" />
+            <extra android:name="settings_type" android:value="3" />
+        </intent>
+    </com.coui.appcompat.preference.COUIJumpPreference>
+    <com.coui.appcompat.preference.COUIPreferenceCategory>
+        <com.coui.appcompat.preference.COUISwitchPreference android:layout="@layout/coui_preference" android:title="@string/vcard_nick_name" android:key="pref_key_nickname" android:dependency="switch_key_rcs_message" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:layout="@layout/coui_preference" android:title="@string/read_receipt" android:key="pref_key_read_receipt" android:summary="@string/read_receipt_summary" android:dependency="switch_key_rcs_message" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:layout="@layout/coui_preference" android:title="@string/pref_title_rcs_auto_retrieval" android:key="pref_key_auto_download" android:dependency="switch_key_rcs_message" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:layout="@layout/coui_preference" android:title="@string/pref_title_rcs_retrieval_during_roaming" android:key="pref_key_auto_download_when_roaming" android:dependency="pref_key_auto_download" android:defaultValue="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory>
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/image_press_settings" android:key="pref_key_image_press_settings" android:dependency="switch_key_rcs_message">
+            <intent android:targetPackage="com.android.mms" android:targetClass="com.oplus.rcs.ui.setting.RcsSettingsSecondaryActivity">
+                <extra android:name="package" android:value="com.android.mms" />
+                <extra android:name="navigate_title_text" android:value="@string/app_label" />
+                <extra android:name="toolbar_title" android:value="@string/image_press_settings" />
+                <extra android:name="settings_type" android:value="1" />
+            </intent>
+        </com.coui.appcompat.preference.COUIJumpPreference>
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/video_press_settings" android:key="pref_key_video_press_settings" android:dependency="switch_key_rcs_message">
+            <intent android:targetPackage="com.android.mms" android:targetClass="com.oplus.rcs.ui.setting.RcsSettingsSecondaryActivity">
+                <extra android:name="package" android:value="com.android.mms" />
+                <extra android:name="navigate_title_text" android:value="@string/app_label" />
+                <extra android:name="toolbar_title" android:value="@string/video_press_settings" />
+                <extra android:name="settings_type" android:value="2" />
+            </intent>
+        </com.coui.appcompat.preference.COUIJumpPreference>
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</androidx.preference.PreferenceScreen>

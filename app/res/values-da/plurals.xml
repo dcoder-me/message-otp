@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Ugyldige kontaktpersoner</item>
+        <item quantity="other">Ugyldige kontaktpersoner</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">%d vedhæftede filer er klar til at blive sendt</item>
+        <item quantity="other">%d vedhæftede filer er klar til at blive sendt</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Kunne ikke gemme %d vedhæftning</item>
+        <item quantity="other">Kunne ikke gemme %d vedhæftning</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s nøgleord</item>
+        <item quantity="other">%1$s nøgleord</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ny notifikation</item>
+        <item quantity="other">%d nye notifikationer</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d besked blokeret</item>
+        <item quantity="other">%1$d besked blokeret</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">%d nye beskeder</item>
+        <item quantity="other">%d nye beskeder</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d min.</item>
+        <item quantity="other">%d min.</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kontaktpersoner</item>
+        <item quantity="other">%d kontaktpersoner</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d deltagere</item>
+        <item quantity="other">%d deltagere</item>
+    </plurals>
+</resources>

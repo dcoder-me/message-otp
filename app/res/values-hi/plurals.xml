@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">अमान्‍य संपर्क</item>
+        <item quantity="other">अमान्‍य संपर्क</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">%d अटैचमेंट भेजे जाने के लिए तैयार हैं</item>
+        <item quantity="other">%d अटैचमेंट भेजे जाने के लिए तैयार हैं</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d आइटम, %2$s</item>
+        <item quantity="other">%1$d आइटम, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d अनुलग्‍नक सहेजने में विफल</item>
+        <item quantity="other">%d अनुलग्‍नक सहेजने में विफल</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="one">%d सेकंड में फिर कोशिश करें</item>
+        <item quantity="other">%d सेकंड में फिर कोशिश करें</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">%2$d का %1$d पेज</item>
+        <item quantity="other">%2$d का %1$d पेज</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d संपर्क</item>
+        <item quantity="other">%1$d संपर्क</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d दिन में हटाया जा रहा है</item>
+        <item quantity="other">%d दिनों में हटाया जा रहा है</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">इस डिवाइस से %s संदेश हटा दिया जाएगा। हटाए गए संदेश 30 दिनों के लिए \"हाल ही में हटाए गए\" में रखे जाएंगे।</item>
+        <item quantity="other">इस डिवाइस से %s संदेश हटा दिये जाएंगे। हटाए गए संदेश 30 दिनों के लिए \"हाल ही में हटाए गए\" में रखे जाएंगे।</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s संदेश हटाएँ?</item>
+        <item quantity="other">%s संदेशों को हटाएँ?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s बातचीत इस डिवाइस से हटा दी जाएगी। हटायी गयीं बातचीत 30 दिनों के लिए \"हाल ही में हटाए गए\" में रखी जाएंगी।</item>
+        <item quantity="other">%s बातचीत इस डिवाइस से हटा दी जाएंगी। हटायी गयीं बातचीत 30 दिनों के लिए \"हाल ही में हटाए गए\" में रखी जाएंगी।</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s बातचीत हटाएँ?</item>
+        <item quantity="other">%s बातचीतों को हटाएँ?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d संदेश पुनर्प्राप्त करें?</item>
+        <item quantity="other">%d संदेश पुनर्प्राप्त करें?</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="one">%d से अधिक प्राप्तकर्ता नहीं जोड़े जा सकते हैं</item>
+        <item quantity="other">%d से अधिक प्राप्तकर्ता नहीं जोड़े जा सकते हैं</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s मुख्य शब्द</item>
+        <item quantity="other">%1$s मुख्य शब्द</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="one">अधिकतम %d प्राप्तकर्ता जोड़ें</item>
+        <item quantity="other">अधिकतम %d प्राप्तकर्ता जोड़ें</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d नई सूचनाएं</item>
+        <item quantity="other">%d नई सूचनाएं</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d संदेश अवरोधित</item>
+        <item quantity="other">%1$d संदेश अवरोधित</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s unread]</item>
+        <item quantity="other">[%1$s unread]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">%d नए संदेश</item>
+        <item quantity="other">%d नए संदेश</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d मिनट</item>
+        <item quantity="other">%d मिनट</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d चैट</item>
+        <item quantity="other">%d चैट</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d संदेश</item>
+        <item quantity="other">%d संदेश</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d सेवा चैटबॉट मिला</item>
+        <item quantity="other">%1$d सेवा चैटबॉट मिले</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d बातचीत पुनर्प्राप्त करें?</item>
+        <item quantity="other">%d बातचीत को पुनर्प्राप्त करें?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d नई सूचना</item>
+        <item quantity="other">%d नई सूचनाएँ</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s बातचीत इस डिवाइस से स्थाई रूप से हटा दी जाएगी।</item>
+        <item quantity="other">%s बातचीत इस डिवाइस से स्थाई रूप से हटा दी जाएंगी।</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s संदेश इस डिवाइस से स्थाई रूप से हटा दिया जाएगा।</item>
+        <item quantity="other">%s संदेश इस डिवाइस से स्थाई रूप से हटा दिये जाएंगे।</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d संदेश]</item>
+        <item quantity="other">[%1$d संदेश]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d इवेंट</item>
+        <item quantity="other">%d इवेंट</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d संपर्क</item>
+        <item quantity="other">%d संपर्क</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d प्रतिभागी</item>
+        <item quantity="other">%d प्रतिभागी</item>
+    </plurals>
+</resources>

@@ -1,0 +1,46 @@
+.class public final synthetic Lcom/coui/appcompat/poplist/n0;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Lcom/coui/appcompat/poplist/l0;
+
+
+# instance fields
+.field public final synthetic a:Lcom/coui/appcompat/poplist/PopupMenuLocateHelper;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/coui/appcompat/poplist/PopupMenuLocateHelper;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/coui/appcompat/poplist/n0;->a:Lcom/coui/appcompat/poplist/PopupMenuLocateHelper;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lcom/coui/appcompat/poplist/m0;)V
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/coui/appcompat/poplist/n0;->a:Lcom/coui/appcompat/poplist/PopupMenuLocateHelper;
+
+    .line 2
+    .line 3
+    invoke-static {p0, p1}, Lcom/coui/appcompat/poplist/PopupMenuLocateHelper;->a(Lcom/coui/appcompat/poplist/PopupMenuLocateHelper;Lcom/coui/appcompat/poplist/m0;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

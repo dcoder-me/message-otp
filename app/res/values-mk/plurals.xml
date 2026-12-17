@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Неважечки контакт</item>
+        <item quantity="other">Неважечки контакти</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">%d прилог е подготвен за испраќање</item>
+        <item quantity="other">%d прилози се подготвени за испраќање</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Не можеше да се зачува %d прилог</item>
+        <item quantity="other">Не можеше да се зачуваат %d прилози</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ново известување</item>
+        <item quantity="other">%d нови известувања</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">%d нова порака</item>
+        <item quantity="other">%d нови пораки</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d мин.</item>
+        <item quantity="other">%d мин.</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d контакт</item>
+        <item quantity="other">%d контакти</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d учесник</item>
+        <item quantity="other">%d учесници</item>
+    </plurals>
+</resources>

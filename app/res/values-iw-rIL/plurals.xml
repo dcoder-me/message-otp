@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">איש קשר לא חוקי</item>
+        <item quantity="two">אנשי קשר לא חוקיים</item>
+        <item quantity="many">אנשי קשר לא חוקיים</item>
+        <item quantity="other">אנשי קשר לא חוקיים</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">קובץ מצורף אחד מוכן לשליחה</item>
+        <item quantity="two">%d קבצים מצורפים מוכנים לשליחה</item>
+        <item quantity="many">%d קבצים מצורפים מוכנים לשליחה</item>
+        <item quantity="other">%d קבצים מצורפים מוכנים לשליחה</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d פריט, %2$s</item>
+        <item quantity="two">%1$d פריטים, %2$s</item>
+        <item quantity="many">%1$d פריטים, %2$s</item>
+        <item quantity="other">%1$d פריטים, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">שמירת %d קובץ מצורף נכשלה</item>
+        <item quantity="two">שמירת %d קבצים מצורפים נכשלה</item>
+        <item quantity="many">שמירת %d קבצים מצורפים נכשלה</item>
+        <item quantity="other">שמירת %d קבצים מצורפים נכשלה</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">דף %1$d מתוך %2$d</item>
+        <item quantity="two">דף %1$d מתוך %2$d</item>
+        <item quantity="many">דף %1$d מתוך %2$d</item>
+        <item quantity="other">דף %1$d מתוך %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d איש קשר</item>
+        <item quantity="two">%1$d אנשי קשר</item>
+        <item quantity="many">%1$d אנשי קשר</item>
+        <item quantity="other">%1$d אנשי קשר</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">מוחק בעוד יום %d</item>
+        <item quantity="two">מוחק בעוד %d ימים</item>
+        <item quantity="many">מוחק בעוד %d ימים</item>
+        <item quantity="other">מוחק בעוד %d ימים</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s הודעה תמחק ממכשיר זה. הודעות שנמחקו נשמרות בתיקייה \"נמחקו לאחרונה\" במשך 30 יום.</item>
+        <item quantity="two">%s הודעות יימחקו ממכשיר זה. הודעות שנמחקו נשמרות בתיקייה \"נמחקו לאחרונה\" במשך 30 יום.</item>
+        <item quantity="many">%s הודעות יימחקו ממכשיר זה. הודעות שנמחקו נשמרות בתיקייה \"נמחקו לאחרונה\" במשך 30 יום.</item>
+        <item quantity="other">%s הודעות יימחקו ממכשיר זה. הודעות שנמחקו נשמרות בתיקייה \"נמחקו לאחרונה\" במשך 30 יום.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">האם למחוק הודעה %s?</item>
+        <item quantity="two">האם למחוק %s הודעות?</item>
+        <item quantity="many">האם למחוק %s הודעות?</item>
+        <item quantity="other">האם למחוק %s הודעות?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s שיחה תמחק ממכשיר זה. שיחות שנמחקו נשמרות בתיקייה \"נמחקו לאחרונה\" במשך 30 יום.</item>
+        <item quantity="two">%s שיחות יימחקו ממכשיר זה. שיחות שנמחקו נשמרות בתיקייה \"נמחקו לאחרונה\" במשך 30 יום.</item>
+        <item quantity="many">%s שיחות יימחקו ממכשיר זה. שיחות שנמחקו נשמרות בתיקייה \"נמחקו לאחרונה\" במשך 30 יום.</item>
+        <item quantity="other">%s שיחות יימחקו ממכשיר זה. שיחות שנמחקו נשמרות בתיקייה \"נמחקו לאחרונה\" במשך 30 יום.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">למחוק %s שיחה?</item>
+        <item quantity="two">למחוק %s שיחות?</item>
+        <item quantity="many">למחוק %s שיחות?</item>
+        <item quantity="other">למחוק %s שיחות?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">האם לשחזר הודעה %d?</item>
+        <item quantity="two">האם לשחזר %d הודעות?</item>
+        <item quantity="many">האם לשחזר %d הודעות?</item>
+        <item quantity="other">האם לשחזר %d הודעות?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s מילת מפתח</item>
+        <item quantity="two">%1$s מילות מפתח</item>
+        <item quantity="many">%1$s מילות מפתח</item>
+        <item quantity="other">%1$s מילות מפתח</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d הודעה שנחסמה</item>
+        <item quantity="two">%1$d הודעות נחסמו</item>
+        <item quantity="many">%1$d הודעות נחסמו</item>
+        <item quantity="other">%1$d הודעות שנחסמו</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s לא נקרא]</item>
+        <item quantity="two">[%1$s לא נקראו]</item>
+        <item quantity="many">[%1$s לא נקראו]</item>
+        <item quantity="other">[%1$s לא נקרא]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">הודעה חדשה</item>
+        <item quantity="two">%d הודעות חדשות</item>
+        <item quantity="many">%d הודעות חדשות</item>
+        <item quantity="other">%d הודעות חדשות</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d דקה</item>
+        <item quantity="two">"%d ד'"</item>
+        <item quantity="many">"%d ד'"</item>
+        <item quantity="other">"%d דק'"</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">"%d שיחת צ'אט"</item>
+        <item quantity="two">"%d שיחות צ'אט"</item>
+        <item quantity="many">"%d שיחות צ'אט"</item>
+        <item quantity="other">"%d שיחות צ'אט"</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">הודעה %d</item>
+        <item quantity="two">%d הודעות</item>
+        <item quantity="many">%d הודעות</item>
+        <item quantity="other">%d הודעות</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">"נמצא צ'אטבוט לשירות %1$d"</item>
+        <item quantity="two">"נמצאו %1$d צ'אטבוטים לשירות"</item>
+        <item quantity="many">"נמצאו %1$d צ'אטבוטים לשירות"</item>
+        <item quantity="other">"נמצאו %1$d צ'אטבוטים לשירות"</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">האם לשחזר שיחה %d?</item>
+        <item quantity="two">האם לשחזר %d שיחות?</item>
+        <item quantity="many">האם לשחזר %d שיחות?</item>
+        <item quantity="other">האם לשחזר %d שיחות?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d הודעות חדשות</item>
+        <item quantity="two">%d הודעות חדשות</item>
+        <item quantity="many">%d הודעות חדשות</item>
+        <item quantity="other">%d הודעות חדשות</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">שיחה %s תימחק לצמיתות ממכשיר זה.</item>
+        <item quantity="two">%s שיחות יימחקו לצמיתות ממכשיר זה.</item>
+        <item quantity="many">%s שיחות יימחקו לצמיתות ממכשיר זה.</item>
+        <item quantity="other">%s שיחות יימחקו לצמיתות ממכשיר זה.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">הודעה %s תימחק לצמיתות ממכשיר זה.</item>
+        <item quantity="two">%s הודעות יימחקו לצמיתות ממכשיר זה.</item>
+        <item quantity="many">%s הודעות יימחקו לצמיתות ממכשיר זה.</item>
+        <item quantity="other">%s הודעות יימחקו לצמיתות ממכשיר זה.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[הודעה %1$d]</item>
+        <item quantity="two">[%1$d הודעות]</item>
+        <item quantity="many">[%1$d הודעות]</item>
+        <item quantity="other">[%1$d הודעות]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">אירוע %d</item>
+        <item quantity="two">%d אירועים</item>
+        <item quantity="many">%d אירועים</item>
+        <item quantity="other">%d אירועים</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d איש קשר</item>
+        <item quantity="two">%d אנשי קשר</item>
+        <item quantity="many">%d אנשי קשר</item>
+        <item quantity="other">%d אנשי קשר</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d משתתף</item>
+        <item quantity="two">%d משתתפים</item>
+        <item quantity="many">%d משתתפים</item>
+        <item quantity="other">%d משתתפים</item>
+    </plurals>
+</resources>

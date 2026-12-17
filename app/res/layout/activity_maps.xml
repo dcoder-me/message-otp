@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/appbar_with_divider_layout" />
+    <com.oplus.common.widget.CustomSearchViewAnimate android:layout_gravity="center" android:id="@id/couiSearchViewAnimate" android:layout_width="match_parent" android:layout_height="43.0dp" android:layout_marginTop="6.0dp" android:layout_marginStart="@dimen/oplus_list_margin_end" android:layout_marginEnd="@dimen/oplus_list_margin_start" app:couiSearchIcon="@drawable/coui_search_view_icon" app:searchHint="@string/search_hint" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/frame" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/finish_button">
+            <com.google.android.gms.maps.MapView android:id="@id/mapView" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:paddingBottom="@dimen/oplus_padding_bottom" android:layout_width="40.0dp" android:layout_height="@dimen/oplus_liear_hight">
+                <View android:layout_gravity="center" android:background="@drawable/mms_ic_map_pin" android:layout_width="@dimen/oplus_location_hight" android:layout_height="@dimen/oplus_location_hight" />
+                <View android:layout_gravity="center" android:visibility="invisible" android:layout_width="1.0dp" android:layout_height="40.0dp" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/SP_13" android:textColor="@android:color/white" android:layout_gravity="bottom" android:id="@id/textView" android:background="@android:color/background_dark" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/DP_12" android:paddingEnd="@dimen/DP_12" />
+        </FrameLayout>
+        <Button android:textSize="@dimen/SP_15" android:textColor="@color/C20" android:id="@id/finish_button" android:background="@drawable/mms_bg_finish_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/complete" android:singleLine="false" android:layout_alignParentBottom="true" android:paddingVertical="@dimen/coui_panel_bottom_button_vertical_padding" android:forceDarkAllowed="false" />
+    </RelativeLayout>
+</LinearLayout>

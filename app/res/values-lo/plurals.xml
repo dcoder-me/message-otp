@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">ລາຍ​ຊື່​ຕິດ​ຕໍ່​ບໍ່​ຖືກ​ຕ້ອງ</item>
+        <item quantity="other">ລາຍ​ຊື່​ຕິດ​ຕໍ່​ບໍ່​ຖືກ​ຕ້ອງ</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">ໜຶ່ງ​ໄຟ​ລ໌​ຄັດ​ຕິດ​ພ້ອມ​ສົ່ງ​ໄດ້​ແລ້ວ</item>
+        <item quantity="other">%d ​ໄຟ​ລ໌​ຄັດ​ຕິດ​ພ້ອມ​ສົ່ງ​ໄດ້​ແລ້ວ</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">ບໍ່​ສາ​ມາດ​ບັນ​ທຶກ %d ໄຟ​ລ໌​ຄັດ​ຕິດ​ໄດ້</item>
+        <item quantity="other">ບໍ່​ສາ​ມາດ​ບັນ​ທຶກ %d ໄຟ​ລ໌​ຄັດ​ຕິດ​ໄດ້</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ການແຈ້ງເຕືອນໃໝ່</item>
+        <item quantity="other">%d ການແຈ້ງເຕືອນໃໝ່</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">ຂໍ້ຄວາມ​ໃໝ່.</item>
+        <item quantity="other">%d ຂໍ້ຄວາມ​ໃໝ່.</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d ນ​ທ</item>
+        <item quantity="other">%d ນ​ທ</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d ລາຍ​ຊື່</item>
+        <item quantity="other">%d ລາຍ​ຊື່</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d ຜູ້ເຂົ້າ​ຮ່ວມ</item>
+        <item quantity="other">%d ຜູ້ເຂົ້າ​ຮ່ວມ</item>
+    </plurals>
+</resources>

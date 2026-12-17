@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/buttons_container_item_text" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.opos.smart.mms.interfaces.netmsg.message.view.ResizeCircleCOUILoadingButton android:textSize="@dimen/SP_12" android:textColor="?couiColorLabelSecondary" android:gravity="center" android:id="@id/item_button" android:background="@drawable/mms_bg_suggest_list_item" android:clickable="false" android:layout_width="wrap_content" android:layout_height="@dimen/DP_26" android:paddingStart="@dimen/DP_12" android:paddingEnd="@dimen/DP_12" android:forceDarkAllowed="false" app:loadingCircleRadius="@dimen/DP_2" app:loadingCircleSpacing="@dimen/DP_4" />
+</LinearLayout>

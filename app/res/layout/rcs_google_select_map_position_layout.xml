@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/content_layout" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" android:background="@drawable/coui_toolbar_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/toolbar_height" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <com.google.android.gms.maps.MapView android:id="@id/mapview" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <ImageView android:id="@id/map_pin" android:layout_width="12.0dp" android:layout_height="30.0dp" android:layout_marginBottom="24.0dp" android:src="@drawable/rcs_ic_map_pin" />
+        </FrameLayout>
+        <ImageView android:id="@id/my_location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:src="@drawable/rcs_ic_back_origin_normal" android:layout_alignParentBottom="true" android:layout_marginEnd="14.0dp" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <View style="@style/FixedHeightDividerStyle" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="276.0dp">
+        <com.coui.appcompat.progressbar.COUILoadingView android:layout_gravity="center" android:id="@id/location_loading" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="6.0dp" android:layout_marginBottom="5.0dp" style="?couiLoadingViewMediumStyle" />
+        <androidx.recyclerview.widget.COUIRecyclerView android:id="@id/address_list" android:paddingTop="@dimen/DP_10" android:visibility="gone" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

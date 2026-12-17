@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.scrollview.COUINestedScrollView android:id="@id/container" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/common_margin" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/common_margin" android:paddingEnd="@dimen/common_margin">
+        <TextView android:id="@id/chatbot_centification_pass" android:paddingTop="@dimen/panel_ordinary_first_level_content_first_title_margin_top" style="@style/panel_ordinary_first_level_content_title" />
+        <TextView android:id="@id/chatbot_centification_pass_value" style="@style/panel_ordinary_first_level_content_text" />
+        <TextView android:id="@id/chatbot_centification_owner" style="@style/panel_ordinary_first_level_content_title" />
+        <TextView android:id="@id/chatbot_centification_owner_value" style="@style/panel_ordinary_first_level_content_text" />
+        <TextView android:id="@id/chatbot_centification_expiry" style="@style/panel_ordinary_first_level_content_title" />
+        <TextView android:id="@id/chatbot_centification_expiry_value" style="@style/panel_ordinary_first_level_content_text" />
+    </LinearLayout>
+</com.coui.appcompat.scrollview.COUINestedScrollView>

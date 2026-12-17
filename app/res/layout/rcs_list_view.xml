@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:id="@id/container" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/OplusCoordinatorLayoutStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.coui.appcompat.list.COUIListView android:id="@id/listview" android:paddingTop="@dimen/DP_12" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" />
+    <include layout="@layout/appbar_with_divider_layout" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

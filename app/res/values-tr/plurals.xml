@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Geçersiz kişi</item>
+        <item quantity="other">Geçersiz kişiler</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Bir ek gönderilmeye hazır</item>
+        <item quantity="other">%d ek gönderilmeye hazır</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d öğe, %2$s</item>
+        <item quantity="other">%1$d öğe, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d ek kaydetme başarısız</item>
+        <item quantity="other">%d ek kaydetme başarısız</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Sayfa %1$d / %2$d</item>
+        <item quantity="other">Sayfa %1$d / %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d kişi</item>
+        <item quantity="other">%1$d kişi</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d gün sonra silinecek</item>
+        <item quantity="other">%d gün sonra silinecek</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s mesaj bu cihazdan silinecek. Silinen mesajlar \"En son silinenler\"de 30 gün boyunca tutulur.</item>
+        <item quantity="other">%s mesaj bu cihazdan silinecek. Silinen mesajlar \"En son silinenler\"de 30 gün boyunca tutulur.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s mesaj silinsin mi?</item>
+        <item quantity="other">%s mesaj silinsin mi?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s konuşma bu cihazdan silinecek. Silinen konuşmalar \"En son silinenler\"de 30 gün boyunca tutulur.</item>
+        <item quantity="other">%s konuşma bu cihazdan silinecek. Silinen konuşmalar \"En son silinenler\"de 30 gün boyunca tutulur.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s konuşma silinsin mi?</item>
+        <item quantity="other">%s konuşma silinsin mi?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d mesaj geri kurtarılsın mı?</item>
+        <item quantity="other">%d mesaj kurtarılsın mı?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s anahtar kelime</item>
+        <item quantity="other">%1$s anahtar kelime</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d yeni bildirim</item>
+        <item quantity="other">%d yeni bildirim</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d mesaj engellendi</item>
+        <item quantity="other">%1$d mesaj engellendi</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s okunmamış]</item>
+        <item quantity="other">[%1$s okunmamış]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Yeni ileti</item>
+        <item quantity="other">%d yeni ileti</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d dk.</item>
+        <item quantity="other">%d dk.</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d sohbet</item>
+        <item quantity="other">%d sohbet</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d mesaj</item>
+        <item quantity="other">%d mesaj</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d hizmet sohbet robotu bulundu</item>
+        <item quantity="other">%1$d hizmet sohbet robotu bulundu</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d konuşma kurtarılsın mı?</item>
+        <item quantity="other">%d konuşma kurtarılsın mı?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d yeni bildirim</item>
+        <item quantity="other">%d yeni bildirim</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s konuşma bu cihazdan kalıcı olarak silinecek.</item>
+        <item quantity="other">%s konuşma bu cihazdan kalıcı olarak silinecek.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s mesaj bu cihazdan kalıcı olarak silinecek.</item>
+        <item quantity="other">%s mesaj bu cihazdan kalıcı olarak silinecek.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d mesaj]</item>
+        <item quantity="other">[%1$d mesaj]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d etkinlik</item>
+        <item quantity="other">%d etkinlik</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kişi</item>
+        <item quantity="other">%d kişi</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d katılımcı</item>
+        <item quantity="other">%d katılımcı</item>
+    </plurals>
+</resources>

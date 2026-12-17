@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/DP_64"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.imageview.COUIRoundImageView android:layout_gravity="start" android:id="@id/avatar" android:background="@null" android:clickable="false" android:layout_width="@dimen/DP_36" android:layout_height="@dimen/DP_36" android:layout_centerVertical="true" style="@style/ContactIconTypeStyle" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@dimen/DP_16" android:layout_toEndOf="@id/avatar">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView android:id="@id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" style="@style/LargeTextStyle" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/SP_10" android:textColor="@color/coui_color_white" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/admin" android:background="@drawable/rcs_admin_tag_bg" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rcs_admin" android:singleLine="true" android:layout_marginStart="@dimen/DP_8" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="number" android:singleLine="true" style="@style/DetailSmallTextStyle" />
+    </LinearLayout>
+    <ImageView android:id="@id/remove_member" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/rcs_ic_remove_member" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/DP_2" android:layout_alignParentEnd="true" />
+    <View android:id="@id/divider" android:background="?couiColorDivider" android:layout_width="match_parent" android:layout_height="0.33000004dp" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/DP_16" android:layout_toEndOf="@id/avatar" />
+</RelativeLayout>

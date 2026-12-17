@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.mms.satellite.CustomSatelliteRemindLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.scrollview.COUIScrollView android:paddingBottom="@dimen/DP_12" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" style="@style/COUIAlertDialogTitleScrollViewStyle">
+        <LinearLayout android:orientation="vertical" android:paddingTop="@dimen/DP_24" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/DP_20">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_satellite" />
+                <com.android.mms.ui.AutoFontSizeTextView android:textColor="?couiColorLabelPrimary" android:ellipsize="end" android:gravity="start" android:layout_gravity="center" android:id="@id/title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:textDirection="locale" android:textAlignment="viewStart" android:layout_marginStart="@dimen/DP_6" style="@style/couiTextBodyXS" />
+            </LinearLayout>
+            <com.coui.appcompat.imageview.COUIRoundImageView android:id="@id/card_image" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/DP_90" android:layout_marginTop="@dimen/DP_20" android:scaleType="centerCrop" android:importantForAccessibility="no" app:couiBorderRadius="8.0dp" app:couiType="round" />
+            <com.android.mms.ui.AutoFontSizeTextView android:textColor="?couiColorLabelPrimary" android:ellipsize="end" android:gravity="start" android:id="@id/sub_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/DP_20" android:fontFamily="sans-serif-semibold" android:textDirection="locale" android:textAlignment="viewStart" style="@style/couiTextHeadlineM" />
+            <LinearLayout android:orientation="vertical" android:id="@id/content_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/DP_8" />
+        </LinearLayout>
+    </com.coui.appcompat.scrollview.COUIScrollView>
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="?couiColorContainerTheme" android:gravity="center" android:id="@id/button" android:background="?android:selectableItemBackground" android:paddingTop="@dimen/DP_12" android:paddingBottom="@dimen/DP_22" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" style="@style/couiTextHeadlineXS" />
+</com.oplus.mms.satellite.CustomSatelliteRemindLayout>

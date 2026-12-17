@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:topLeftRadius="@dimen/sms_export_DP_24" android:topRightRadius="@dimen/sms_export_DP_24" android:bottomLeftRadius="@dimen/sms_export_DP_24" android:bottomRightRadius="@dimen/sms_export_DP_24" />
+    <solid android:color="@color/mms_bg_card_receive_pressed" />
+</shape>

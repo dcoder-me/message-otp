@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@null" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.mms.ui.mediapicker.GalleryGridView android:gravity="center" android:id="@id/gallery_grid_view" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:horizontalSpacing="@dimen/spacing" android:verticalSpacing="@dimen/spacing" android:stretchMode="columnWidth" android:columnWidth="@dimen/gallery_image_cell_size" android:numColumns="4" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/mediapicker_permission" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/common_margin" android:paddingEnd="@dimen/common_margin">
+        <TextView android:gravity="center" android:id="@id/missing_permission_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/enable_permission_procedure" android:layout_centerHorizontal="true" android:contentDescription="@string/enable_permission_procedure_description" style="@style/SmallTextStyle" />
+        <TextView android:textSize="@dimen/SP_14" android:textColor="?couiColorContainerTheme" android:gravity="center" android:id="@id/permission_guide" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/DP_6" android:text="@string/settings" />
+    </LinearLayout>
+</FrameLayout>

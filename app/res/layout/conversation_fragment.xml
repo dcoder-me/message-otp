@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:weightSum="1.0" android:splitMotionEvents="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/chat_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <FrameLayout android:id="@id/content_container" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.oplus.mms.ui.MmsRecyclerView android:id="@android:id/list" android:background="@android:color/transparent" android:paddingBottom="@dimen/message_list_margin_bottom_navigation_tab" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:listSelector="@android:color/transparent" android:importantForAccessibility="no" />
+            <com.coui.appcompat.scrollview.COUIScrollView android:id="@id/empty_list" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+        <LinearLayout android:layout_gravity="center|bottom" android:orientation="vertical" android:id="@id/conversation_fragment_bottom_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/suggestion_view_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <FrameLayout android:layout_gravity="center|bottom" android:background="@drawable/mms_bg_conversation_message_container" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ViewStub android:layout_gravity="bottom" android:id="@id/message_compose_view_stub" android:layout="@layout/compose_message_view" android:inflatedId="@id/message_compose_view_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/menu_view_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </FrameLayout>
+            <View android:id="@id/compose_nav_bar_color_spacer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" />
+        </LinearLayout>
+        <ViewStub android:layout_gravity="center|bottom" android:id="@id/navigation_view_stub" android:visibility="gone" android:layout="@layout/navigation_view_stub" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <ViewStub android:id="@id/ust_banner_stub" android:visibility="gone" android:layout="@layout/ust_conversation_banner" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/mediapicker_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="0.0" android:forceDarkAllowed="false" />
+</LinearLayout>

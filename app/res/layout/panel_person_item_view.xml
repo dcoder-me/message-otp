@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.mms.ui.ContactIconView android:layout_gravity="center_vertical" android:id="@id/contact_icon" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/coui_preference_icon_margin_top" android:layout_marginBottom="@dimen/coui_preference_icon_margin_bottom" android:scaleType="centerCrop" android:importantForAccessibility="no" android:layout_marginEnd="@dimen/coui_preference_icon_margin_right" app:icon_size="normal" style="@style/ContactIconTypeStyle" />
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/details_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/PreferenceContent">
+        <TextView android:ellipsize="end" android:id="@id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" style="@style/COUIPreferenceTitleStyle" />
+        <TextView android:ellipsize="end" android:id="@id/details" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" style="@style/COUIPreferenceSummaryStyle" />
+    </LinearLayout>
+</merge>

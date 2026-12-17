@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:layout="@layout/coui_preference_category_layout" android:title="@string/quick_reply_header_text" android:key="pref_key_display_settings" app:isFirstCategory="true">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/number_input_hint" android:key="quick_reply_preference_one" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/number_input_hint" android:key="quick_reply_preference_two" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/number_input_hint" android:key="quick_reply_preference_three" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/number_input_hint" android:key="quick_reply_preference_four" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/quick_reply_footer_text" />
+</androidx.preference.PreferenceScreen>

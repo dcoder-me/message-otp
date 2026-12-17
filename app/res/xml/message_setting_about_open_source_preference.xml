@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/about_message" android:key="pref_key_about"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.oplus.mms.ui.AppInfoPreference android:layout="@layout/preference_application_info" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory app:isFirstCategory="true">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/open_source_software_notice" android:key="pref_key_function_about_open_source" android:defaultValue="true" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <androidx.preference.Preference android:layout="@layout/oplus_preference_bottom" android:selectable="false" />
+</androidx.preference.PreferenceScreen>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">‫‏%1$d‬ آئٹم، %2$s</item>
+        <item quantity="other">‫‏%1$d‬ آئٹمز، %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">‫‏%d‬ منسلکہ محفوظ کرنے میں ناکامی</item>
+        <item quantity="other">‫‏%d‬ منسلکات محفوظ کرنے میں ناکامی</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">صفحہ %1$d از %2$d</item>
+        <item quantity="other">صفحہ %1$d از %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">‫‏%1$d‬ رابطہ</item>
+        <item quantity="other">‫‏%1$d‬ رابطے</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d دن میں حذف کر دیا جائے گا</item>
+        <item quantity="other">%d دنوں میں حذف کر دیا جائے گا</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s پیغام کو اس ڈیوائس سے حذف کر دیا جائے گا۔ حذف کردہ پیغامات 30 دن تک \"حالیہ حذف کردہ\" میں رکھے جاتے ہیں۔</item>
+        <item quantity="other">%s پیغامات کو اس ڈیوائس سے حذف کر دیا جائے گا۔ حذف کردہ پیغامات 30 دن تک \"حالیہ حذف کردہ\" میں رکھے جاتے ہیں۔</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s پیغام حذف کریں؟</item>
+        <item quantity="other">%s پیغامات حذف کریں؟</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s گفتگو کو اس ڈیوائس سے حذف کر دیا جائے گا۔ حذف کردہ گفتگوئیں 30 دن تک \"حالیہ حذف کردہ\" میں رکھی جاتی ہیں۔</item>
+        <item quantity="other">%s گفتگوئیں اس ڈیوائس سے حذف کر دی جائیں گی۔ حذف کردہ گفتگوئیں 30 دن تک \"حالیہ حذف کردہ\" میں رکھی جاتی ہیں۔</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s گفتگو حذف کریں؟</item>
+        <item quantity="other">%s گفتگوئیں حذف کریں؟</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d پیغام بازیافت کریں؟</item>
+        <item quantity="other">%d پیغامات بازیافت کریں؟</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s کلیدی لفظ</item>
+        <item quantity="other">%1$s کلیدی الفاظ</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d پیغام مسدود کردیا گیا</item>
+        <item quantity="other">%1$d پیغامات مسدود کیے گئے</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s ان پڑھا]</item>
+        <item quantity="other">[%1$s ان پڑھے]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">‫‏%d‬ چیٹ</item>
+        <item quantity="other">‫‏%d‬ چیٹس</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">‫‏%d‬ پیغام</item>
+        <item quantity="other">‫‏%d‬ پیغامات</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d سروس چیٹ بوٹ ملا</item>
+        <item quantity="other">%1$d سروس چیٹ بوٹس ملے</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d گفتگو بازیافت کریں؟</item>
+        <item quantity="other">%d گفتگوئیں بازیافت کریں؟</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d نئی اطلاع</item>
+        <item quantity="other">%d نئے اعلانات</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s گفتگو کو اس ڈیوائس سے مستقلاً حذف کر دیا جائے گا۔</item>
+        <item quantity="other">%s گفتگوئیں اس ڈیوائس سے مستقلاً حذف کر دی جائیں گی۔</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s پیغام کو اس ڈیوائس سے مستقلاً حذف کر دیا جائے گا۔</item>
+        <item quantity="other">%s پیغامات کو اس ڈیوائس سے مستقلاً حذف کر دیا جائے گا۔</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[‫‏%1$d‬ پیغام]</item>
+        <item quantity="other">[‫‏%1$d‬ پیغامات]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">‫‏%d‬ ایونٹ</item>
+        <item quantity="other">‫‏%d‬ ایونٹس</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">‫‏%d‬ رابطہ</item>
+        <item quantity="other">‫‏%d‬ رابطے</item>
+    </plurals>
+</resources>

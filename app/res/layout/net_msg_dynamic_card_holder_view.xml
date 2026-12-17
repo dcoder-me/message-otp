@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/net_msg_dynamic_card_holder_view_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/message_metadata" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/DP_10" android:importantForAccessibility="noHideDescendants">
+        <TextView android:id="@id/date_gap_text" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="4.0dp" style="@style/MessageTimeShowStyle" />
+        <TextView android:id="@id/sim_name" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/MessageTimeShowStyle" />
+        <ImageView android:id="@id/small_sim_icon_view" android:tag="binding_3" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="2.0dp" style="@style/MessageTimeShowStyle" />
+    </LinearLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/checkbox_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+            <ViewStub android:id="@id/net_msg_listview_scrollchoice_checkbox_stub" android:layout="@layout/net_msg_listview_checkbox_layout" android:inflatedId="@id/listview_scrollchoice_checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </FrameLayout>
+        <FrameLayout android:gravity="center_horizontal" android:id="@id/dynamic_content_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toStartOf="@id/checkbox_container" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/locked_indicator_wrapper" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/dynamic_content_container" android:layout_marginStart="@dimen/common_margin" android:layout_alignStart="@id/dynamic_content_container">
+            <ImageView android:id="@id/locked_indicator" android:tag="binding_4" android:src="@drawable/mms_smart_card_view_lock_icon" style="@style/LockedStyle" />
+            <com.opos.smart.mms.interfaces.netmsg.message.view.AutoReSizeTextView android:textSize="@dimen/SP_10" android:textColor="@color/coui_color_orange" android:id="@id/block_type_tag" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mms_push_message_blocktag_margin_top" android:layout_marginStart="@dimen/mms_push_message_blocktag_margin_start" app:text_scale="G4" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

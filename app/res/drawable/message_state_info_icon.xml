@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="16.0dp" android:width="16.0dp" android:viewportWidth="16.0" android:viewportHeight="16.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <clip-path android:pathData="M0,0h16v16h-16z" />
+        <path android:fillColor="?couiColorLabelSecondary" android:pathData="M8.001,7.065C8.227,7.065 8.415,7.226 8.458,7.438L8.468,7.532V10.532L8.458,10.626C8.415,10.839 8.227,10.999 8.001,10.999C7.743,10.999 7.534,10.79 7.534,10.532V7.532L7.544,7.438C7.587,7.226 7.775,7.065 8.001,7.065Z" />
+        <path android:fillColor="?couiColorLabelSecondary" android:pathData="M7.997,4.957C8.328,4.957 8.597,5.226 8.597,5.558C8.596,5.889 8.328,6.157 7.997,6.157C7.666,6.157 7.397,5.889 7.396,5.558C7.396,5.226 7.666,4.957 7.997,4.957Z" />
+        <path android:fillColor="?couiColorLabelSecondary" android:pathData="M8.001,0.867C11.94,0.867 15.134,4.062 15.134,8.001C15.134,11.94 11.94,15.134 8.001,15.134C4.062,15.134 0.867,11.94 0.867,8.001C0.867,4.062 4.062,0.867 8.001,0.867ZM8.001,1.801C4.577,1.801 1.801,4.577 1.801,8.001C1.801,11.425 4.577,14.2 8.001,14.2C11.425,14.2 14.2,11.425 14.2,8.001C14.2,4.577 11.425,1.801 8.001,1.801Z" android:fillType="evenOdd" />
+    </group>
+</vector>

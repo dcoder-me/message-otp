@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.mms.ui.contact.NestedScrollingListView android:id="@id/all_contacts_list" android:visibility="gone" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" android:dividerHeight="0.0px" android:fastScrollEnabled="false" style="@style/ListViewStyle" />
+    <com.coui.appcompat.touchsearchview.COUITouchSearchView android:layout_gravity="end" android:id="@id/spell_bar" android:visibility="gone" android:layout_width="@dimen/touch_search_view_width" android:layout_height="match_parent" android:layout_marginTop="@dimen/touch_search_view_margin_top" android:layout_marginBottom="@dimen/message_list_margin_bottom_navigation_tool" android:layout_marginEnd="@dimen/touch_search_view_margin_end" app:couiUnionEnable="true" />
+    <include android:id="@id/search_result_container" layout="@layout/contact_picker_search_result_panel" />
+    <com.coui.appcompat.searchview.COUISearchBar android:layout_gravity="top" android:id="@id/search_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/search_view_height" android:paddingStart="@dimen/coui_search_view_padding_start_in_toolbar" android:paddingEnd="@dimen/coui_search_view_padding_start_in_toolbar" app:searchHint="@string/search_contact" />
+    <ViewStub android:id="@id/empty_view_stub" android:layout="@layout/list_empty_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

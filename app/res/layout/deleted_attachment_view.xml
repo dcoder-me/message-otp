@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/attachment_deleted_icon" android:layout_width="@dimen/DP_40" android:layout_height="@dimen/DP_40" android:src="@drawable/mms_ic_file_deleted" />
+</merge>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/color_transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/normal_bottom_sheet_toolbar" android:background="@null" android:layout_width="match_parent" android:layout_height="@dimen/sms_export_DP_50" />
+    <com.coui.appcompat.edittext.COUIEditText android:id="@id/normal_bottom_sheet_edit_text" style="@style/sms_export_PanelInputEditView" />
+</LinearLayout>

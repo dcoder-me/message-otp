@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="compose_add_contact">
+        <item>Տեքստ</item>
+        <item>vCard</item>
+    </string-array>
+    <string-array name="dial_reply_messages_exp">
+        <item>Ներողություն, ես հիմա չեմ կարող պատասխանել զանգին։</item>
+        <item>Կարո՞ղ եմ ձեզ ավելի ուշ զանգել։</item>
+        <item>Հիմա չեմ կարող խոսել: Կարո՞ղ եք ինձ ավելի ուշ զանգահարել։</item>
+        <item>Ես մի րոպեից այնտեղ կլինեմ։</item>
+    </string-array>
+    <string-array name="prefEntries_mms_size">
+        <item>50 ԿԲ</item>
+        <item>100 ԿԲ</item>
+        <item>150 ԿԲ</item>
+        <item>200 ԿԲ</item>
+        <item>300 ԿԲ</item>
+    </string-array>
+    <string-array name="prefEntries_set_sms_input_mode">
+        <item>GSM այբուբենի համակարգ</item>
+        <item>Յունիկոդ</item>
+        <item>Ավտոմատ</item>
+    </string-array>
+    <string-array name="prefEntries_sms_validity">
+        <item>Սահմանված չէ</item>
+        <item>1 ժամ</item>
+        <item>6 ժամ</item>
+        <item>12 ժամ</item>
+        <item>1 օր</item>
+        <item>առավելագույնը</item>
+    </string-array>
+    <string-array name="prefValues_mms_size">
+        <item>50</item>
+        <item>100</item>
+        <item>150</item>
+        <item>200</item>
+        <item>300</item>
+    </string-array>
+    <string-array name="prefValues_mms_validity">
+        <item>2</item>
+        <item>3</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="prefValues_sms_validity">
+        <item>-1</item>
+        <item>11</item>
+        <item>71</item>
+        <item>143</item>
+        <item>167</item>
+        <item>255</item>
+    </string-array>
+</resources>

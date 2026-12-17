@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/enlarge_message_detail" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/common_margin" android:paddingEnd="@dimen/common_margin">
+        <androidx.appcompat.widget.AppCompatTextView android:linksClickable="false" android:id="@id/message_text" android:paddingBottom="@dimen/DP_30" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textIsSelectable="true" style="@style/StyleMmsEnlarge" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/single_image_layout" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.mms.ui.AsyncImageView android:id="@id/attachment_image_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitCenter" android:adjustViewBounds="true" android:maxWidth="@dimen/single_attachment_max_width" android:maxHeight="@dimen/single_attachment_max_height" android:minWidth="@dimen/single_attachment_min_dimen" android:minHeight="@dimen/single_attachment_min_dimen" app:cornerRadius="@dimen/corner_radius_single_file" app:fadeIn="false" />
+    <TextView android:ellipsize="end" android:id="@id/caption" android:background="@color/message_bubble_color_outgoing" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:maxLines="3" style="@style/ConversationMessage" />
+</LinearLayout>

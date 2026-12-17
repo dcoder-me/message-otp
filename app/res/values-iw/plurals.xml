@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">איש קשר לא חוקי</item>
+        <item quantity="two">אנשי קשר לא חוקיים</item>
+        <item quantity="many">אנשי קשר לא חוקיים</item>
+        <item quantity="other">אנשי קשר לא חוקיים</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">יש קובץ מצורף אחד המוכן לשליחה</item>
+        <item quantity="two">יש %d קבצים מצורפים המוכנים לשליחה</item>
+        <item quantity="many">יש %d קבצים מצורפים המוכנים לשליחה</item>
+        <item quantity="other">יש %d קבצים מצורפים המוכנים לשליחה</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">לא ניתן היה לשמור קובץ מצורף %d</item>
+        <item quantity="two">לא ניתן היה לשמור %d קבצים מצורפים</item>
+        <item quantity="many">לא ניתן היה לשמור %d קבצים מצורפים</item>
+        <item quantity="other">לא ניתן היה לשמור %d קבצים מצורפים</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">התראה חדשה אחת (%d)</item>
+        <item quantity="two">%d התראות חדשות</item>
+        <item quantity="many">%d התראות חדשות</item>
+        <item quantity="other">%d התראות חדשות</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">הודעה חדשה</item>
+        <item quantity="two">%d הודעות חדשות</item>
+        <item quantity="many">%d הודעות חדשות</item>
+        <item quantity="other">%d הודעות חדשות</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">דקה %d</item>
+        <item quantity="two">%d דקות</item>
+        <item quantity="many">%d דקות</item>
+        <item quantity="other">%d דקות</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">איש קשר %d</item>
+        <item quantity="two">%d אנשי קשר</item>
+        <item quantity="many">%d אנשי קשר</item>
+        <item quantity="other">%d אנשי קשר</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">משתתף %d</item>
+        <item quantity="two">%d משתתפים</item>
+        <item quantity="many">%d משתתפים</item>
+        <item quantity="other">%d משתתפים</item>
+    </plurals>
+</resources>

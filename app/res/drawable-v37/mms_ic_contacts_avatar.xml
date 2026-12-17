@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="36.0dp" android:width="36.0dp" android:viewportWidth="36.0" android:viewportHeight="36.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/mms_default_avatar_bg" android:pathData="M18,18m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0" />
+    <path android:fillColor="@color/mms_default_avatar_fg" android:pathData="M17.991,23.479C22.955,23.48 27.263,25.878 29.419,29.394C26.516,32.344 22.479,34.175 18.013,34.175C13.534,34.175 9.485,32.333 6.581,29.366C8.742,25.866 13.04,23.479 17.991,23.479ZM17.99,9.482C21.027,9.483 23.49,11.945 23.49,14.982C23.49,18.02 21.027,20.482 17.99,20.482C14.952,20.482 12.49,18.02 12.49,14.982C12.49,11.945 14.952,9.482 17.99,9.482Z" />
+</vector>

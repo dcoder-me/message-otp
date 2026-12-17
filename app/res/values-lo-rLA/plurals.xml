@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="other">%1$d ລາຍການ, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="other">ບັນທຶກ %d ໄຟລ໌ຕິດຄັດບໍ່ສຳເລັດ</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="other">ລອງໃໝ່ອີກຄັ້ງໃນ %d ວິນາທີ</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="other">ໜ້າທີ %1$d ຈາກ %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="other">%1$d ລາຍຊື່ຕິດຕໍ່</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="other">ການ​ລຶບ​ໃນ %d ມື້</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="other">%s ຂໍ້ຄວາມ ຈະຖືກລຶບອອກຈາກອຸປະກອນເຄື່ອງນີ້. ຂໍ້ຄວາມທີ່ລຶບຖືກເກັບໄວ້ໃນ \"ລຶບເມື່ອບໍ່ດົນມານີ້\" ເປັນເວລາ 30 ມື້.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="other">ລຶບ %s ຂໍ້ຄວາມບໍ?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="other">%s ການສົນທະນາ ຈະຖືກລຶບອອກຈາກອຸປະກອນເຄື່ອງນີ້. ການສົນທະນາທີ່ລຶບຖືກເກັບໄວ້ໃນ \"ລຶບເມື່ອບໍ່ດົນມານີ້\" ເປັນເວລາ 30 ມື້.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="other">ລຶບ %s ການສົນທະນາບໍ?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="other">ກູ້ %d ຂໍ້ຄວາມຄືນ​ບໍ?</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="other">ສາມາດເພີ່ມໄດ້ບໍ່ເກີນ %d ຜູ້ຮັບ</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="other">%1$s ຄຳສຳຄັນ</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="other">ເພີ່ມໄດ້ເຖິງ %d ຜູ້ຮັບ</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="other">ບລັອກ %1$d ຂໍ້ຄວາມແລ້ວ</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="other">[%1$s ຍັງບໍ່ໄດ້ອ່ານ]</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="other">%d ນທ</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="other">ການສົນທະນາ %d ລາຍການ</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="other">ຂໍ້ຄວາມ %d ລາຍການ</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="other">ພົບ %1$d ແຊັດບຸດທ໌ການບໍລິການ</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="other">ກູ້​ %d ການສົນທະນາຄືນ​ບໍ?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="other">%d ການແຈ້ງເຕືອນໃໝ່</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="other">%s ການສົນທະນາ ຈະຖືກລຶບອອກຈາກອຸປະກອນເຄື່ອງນີ້ຢ່າງ​ຖາ​ວອນ.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="other">%s ຂໍ້ຄວາມຈະຖືກລຶບອອກຈາກອຸປະກອນເຄື່ອງນີ້ຢ່າງຖາວອນ.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="other">[%1$d ຂໍ້ຄວາມ]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="other">%d ເຫດການ</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="other">%d ລາຍຊື່ຕິດຕໍ່</item>
+    </plurals>
+</resources>

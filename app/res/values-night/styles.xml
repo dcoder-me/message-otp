@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="BaseActivityDialog" parent="@style/Theme.COUI">
+        <item name="android:forceDarkAllowed">true</item>
+        <item name="android:isLightTheme">true</item>
+        <item name="enableFollowSystemForceDarkRank">true</item>
+    </style>
+    <style name="BugleTheme.ConversationActivity" parent="@style/BugleTheme.ConversationActivityBase">
+        <item name="android:colorBackground">@color/Black</item>
+        <item name="android:windowBackground">@color/Black</item>
+    </style>
+    <style name="CommSupportBaseTheme" parent="@style/CommBaseTheme">
+        <item name="android:windowBackground">?couiColorBackground</item>
+    </style>
+</resources>

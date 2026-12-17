@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <fraction name="camera_shutter_max_alpha">70.00001%</fraction>
+    <fraction name="oplus_letter_to_tile_ratio">50.0%</fraction>
+    <fraction name="sim_identifier_to_tile_ratio">27.999996%</fraction>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/container" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/appbar_with_divider_and_searchview_layout" />
+    <FrameLayout android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/appBarLayout" android:layout_marginStart="@dimen/DP_12" android:layout_marginEnd="@dimen/DP_8">
+        <com.coui.appcompat.list.COUIListView android:id="@id/country_lv_list" android:focusable="false" android:visibility="visible" android:scrollbars="none" android:fadingEdge="none" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:scrollingCache="false" android:cacheColorHint="@color/coui_preference_title_color" android:divider="@null" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/DP_30" android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/country_dialog" android:background="@drawable/rcs_bg_show_index_toast" android:visibility="invisible" android:layout_width="80.0dp" android:layout_height="80.0dp" />
+        <com.oplus.rcs.ui.setting.country.SideBar android:layout_gravity="end|center" android:id="@id/country_sidebar" android:layout_width="30.0dp" android:layout_height="match_parent" android:layout_marginBottom="5.0dp" />
+    </FrameLayout>
+</RelativeLayout>

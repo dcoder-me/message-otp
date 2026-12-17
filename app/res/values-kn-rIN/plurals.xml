@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d ಐಟಂ, %2$s</item>
+        <item quantity="other">%1$d ಐಟಂಗಳು, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d ಲಗತ್ತನ್ನು ಉಳಿಸಲು ವಿಫಲವಾಗಿದೆ</item>
+        <item quantity="other">%d ಅಟ್ಯಾಚ್‌ಮೆಂಟ್ಗಳನ್ನು ಸೇ ವ್ ಮಾಡಲು ವಿಫಲರಾಗಿದ್ದಾರೆ</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">ಪುಟ %2$d ರಲ್ಲಿ %1$d</item>
+        <item quantity="other">ಪುಟ %2$d ರಲ್ಲಿ %1$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d ಸಂಪರ್ಕ</item>
+        <item quantity="other">%1$d ಸಂಪರ್ಕಗಳು</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d ದಿನದಲ್ಲಿ ಅಳಿಸಲಾಗುತ್ತಿದೆ</item>
+        <item quantity="other">%d ದಿನಗಳಲ್ಲಿ ಅಳಿಸಲಾಗುತ್ತಿದೆ</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s ಸಂದೇಶವನ್ನು ಈ ಸಾಧನದಿಂದ ಅಳಿಸಲಾಗುತ್ತದೆ. ಅಳಿಸಲಾದ ಸಂದೇಶಗಳನ್ನು \"ಇತ್ತೀಚೆಗೆ ಅಳಿಸಿದ್ದು\" ನಲ್ಲಿ 30 ದಿನಗಳವರೆಗೆ ಇರಿಸಲಾಗುತ್ತದೆ.</item>
+        <item quantity="other">%s ಸಂದೇಶಗಳನ್ನು ಈ ಸಾಧನದಿಂದ ಅಳಿಸಲಾಗುತ್ತದೆ. ಅಳಿಸಲಾದ ಸಂದೇಶಗಳನ್ನು \"ಇತ್ತೀಚೆಗೆ ಅಳಿಸಿದ್ದು\" ನಲ್ಲಿ 30 ದಿನಗಳವರೆಗೆ ಇರಿಸಲಾಗುತ್ತದೆ.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s ಸಂದೇಶವನ್ನು ಅಳಿಸುವುದೇ?</item>
+        <item quantity="other">%s ಸಂದೇಶಗಳನ್ನು ಅಳಿಸುವುದೇ?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s ಸಂವಾದವನ್ನು ಈ ಸಾಧನದಿಂದ ಅಳಿಸಲಾಗುತ್ತದೆ. ಅಳಿಸಲಾದ ಸಂವಾದಗಳನ್ನು \"ಇತ್ತೀಚೆಗೆ ಅಳಿಸಿದ್ದು\" ನಲ್ಲಿ 30 ದಿನಗಳವರೆಗೆ ಇರಿಸಲಾಗುತ್ತದೆ.</item>
+        <item quantity="other">%s ಸಂವಾದಗಳನ್ನು ಈ ಸಾಧನದಿಂದ ಅಳಿಸಲಾಗುತ್ತದೆ. ಅಳಿಸಲಾದ ಸಂವಾದಗಳನ್ನು \"ಇತ್ತೀಚೆಗೆ ಅಳಿಸಿದ್ದು\" ನಲ್ಲಿ 30 ದಿನಗಳವರೆಗೆ ಇರಿಸಲಾಗುತ್ತದೆ.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s ಸಂವಾದವನ್ನು ಅಳಿಸುವುದೇ?</item>
+        <item quantity="other">%s ಸಂವಾದಗಳನ್ನು ಅಳಿಸುವುದೇ?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d ಸಂದೇಶವನ್ನು ಮರುಪಡೆಯುವುದೇ?</item>
+        <item quantity="other">%d ಸಂದೇಶಗಳನ್ನು ಮರುಪಡೆಯುವುದೇ?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s ಕೀವರ್ಡ್</item>
+        <item quantity="other">%1$s ಕೀವರ್ಡ್ ಗಳು</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d ಸಂದೇಶ ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ</item>
+        <item quantity="other">%1$d ಸಂದೇಶಗಳನ್ನು ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s ಓದದಿರುವುದು]</item>
+        <item quantity="other">[%1$s ಓದದಿರುವುದು]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d ಚಾಟ್</item>
+        <item quantity="other">%d ಚಾಟ್‌ಗಳು</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d ಸಂದೇಶ</item>
+        <item quantity="other">%d ಸಂದೇಶಗಳು</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d ಸೇವಾ ಚಾಟ್‌ಬಾಟ್ ಕಂಡುಬಂದಿದೆ</item>
+        <item quantity="other">%1$d ಸೇವಾ ಚಾಟ್‌ಬಾಟ್‌ಗಳು ಕಂಡುಬಂದಿವೆ</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d ಸಂವಾದವನ್ನು ಮರುಪಡೆಯುವುದೇ?</item>
+        <item quantity="other">%d ಸಂವಾದಗಳನ್ನು ಮರುಪಡೆಯುವುದೇ?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d ಹೊಸ ಅಧಿಸೂಚನೆ</item>
+        <item quantity="other">%d ಹೊಸ ಅಧಿಸೂಚನೆಗಳು</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s ಸಂವಾದವನ್ನು ಈ ಸಾಧನದಿಂದ ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ.</item>
+        <item quantity="other">%s ಸಂವಾದಗಳನ್ನು ಈ ಸಾಧನದಿಂದ ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">ಈ ಸಾಧನದಿಂದ %s ಸಂದೇಶವನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ.</item>
+        <item quantity="other">ಈ ಸಾಧನದಿಂದ %s ಸಂದೇಶಗಳನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d ಸಂದೇಶ]</item>
+        <item quantity="other">[%1$d ಸಂದೇಶಗಳು]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d ಈವೆಂಟ್</item>
+        <item quantity="other">%d ಈವೆಂಟ್‍ಗಳು</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d ಸಂಪರ್ಕ</item>
+        <item quantity="other">%d ಸಂಪರ್ಕಗಳು</item>
+    </plurals>
+</resources>

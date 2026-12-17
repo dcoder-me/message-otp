@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/settings_block_overseas_unknown_number_information" android:key="pref_key_block_oversea_unknown_number_info_root"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/oversea_unknown_number_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_block_unknown_number_info_category">
+        <com.coui.appcompat.preference.COUISwitchPreference android:persistent="false" android:title="@string/settings_block_overseas_unknown_number_information" android:key="pref_key_block_oversea_unknown_number_info" android:summary="@string/settings_block_overseas_unknown_number_information_summary" android:defaultValue="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_unblock_roaming_location_unknown_number_category" app:isFirstCategory="true">
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/setting_unblock_roaming_locations_unknown_number" android:key="pref_key_unblock_roaming_location_unknown_number" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/setting_unblock_specified_countries_regions_number" android:key="pref_key_unblock_specified_countries_regions_number" app:couiAssignment="" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <androidx.preference.Preference android:layout="@layout/oplus_preference_bottom" android:selectable="false" />
+</androidx.preference.PreferenceScreen>

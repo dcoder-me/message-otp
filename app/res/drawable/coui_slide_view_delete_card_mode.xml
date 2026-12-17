@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/coui_color_container_theme_red" />
+            <size android:height="@dimen/card_slide_delete_icon_size" android:width="@dimen/card_slide_delete_icon_size" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="@dimen/DP_24" android:width="@dimen/DP_24" android:drawable="@drawable/coui_slide_view_delete" />
+</layer-list>

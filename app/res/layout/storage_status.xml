@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:paddingBottom="@dimen/content_left_right_distance" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/common_margin" android:paddingEnd="@dimen/common_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/embedded_text_sim" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/DP_8" android:lineSpacingExtra="7.0dp" style="@style/LargeTextStyle" />
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/embedded_text_phone" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="7.0dp" style="@style/LargeTextStyle" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d ခု၊ %2$s</item>
+        <item quantity="other">%1$d ခု၊ %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">ပူးတြဲဖိုင္ %d ဖိုင္ကို သိမ္း၍ မရပါ</item>
+        <item quantity="other">ပူးတြဲဖိုင္ %d ဖိုင္ကို သိမ္း၍ မရပါ</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">အဆက္အသြယ္ %1$d ဦး</item>
+        <item quantity="other">အဆက္အသြယ္ %1$d ဦး</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">အဓိကစကားလံုး %1$s လံုး</item>
+        <item quantity="other">အဓိကစကားလံုး %1$s လံုး</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">မက္ေဆ့ဂ်္ %1$d ေစာင္ ပိတ္ဆို႔ထား</item>
+        <item quantity="other">မက္ေဆ့ဂ်္ %1$d ေစာင္ ပိတ္ဆို႔ထား</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s ေစာင္ မဖတ္ရေသး]</item>
+        <item quantity="other">[%1$s ေစာင္ မဖတ္ရေသး]</item>
+    </plurals>
+</resources>

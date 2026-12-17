@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">ಅಮಾನ್ಯ ಸಂಪರ್ಕಗಳು</item>
+        <item quantity="other">ಅಮಾನ್ಯ ಸಂಪರ್ಕಗಳು</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">%d ಕಳುಹಿಸಲು ಲಗತ್ತುಗಳು ಸಿದ್ಧವಾಗಿವೆ</item>
+        <item quantity="other">%d ಕಳುಹಿಸಲು ಲಗತ್ತುಗಳು ಸಿದ್ಧವಾಗಿವೆ</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d ಲಗತ್ತುಗಳನ್ನು ಉಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</item>
+        <item quantity="other">%d ಲಗತ್ತುಗಳನ್ನು ಉಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ಹೊಸ ಅಧಿಸೂಚನೆಗಳು</item>
+        <item quantity="other">%d ಹೊಸ ಅಧಿಸೂಚನೆಗಳು</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">%d ಹೊಸ ಸಂದೇಶಗಳು</item>
+        <item quantity="other">%d ಹೊಸ ಸಂದೇಶಗಳು</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d ನಿಮಿಷಗಳು</item>
+        <item quantity="other">%d ನಿಮಿಷಗಳು</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d ಸಂಪರ್ಕಗಳು</item>
+        <item quantity="other">%d ಸಂಪರ್ಕಗಳು</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d ಪಾಲ್ಗೊಳ್ಳುವವರು</item>
+        <item quantity="other">%d ಪಾಲ್ಗೊಳ್ಳುವವರು</item>
+    </plurals>
+</resources>

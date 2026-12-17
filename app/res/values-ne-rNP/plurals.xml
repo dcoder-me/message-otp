@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d वस्तु, %2$s</item>
+        <item quantity="other">%1$d वटा वस्तु, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d संलग्नक बचत गर्न असफल</item>
+        <item quantity="other">%d संलग्नकहरू बचत गर्न असफल</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="one">%d सेकेन्डपछि फेरि प्रयास गर्नुहोस्</item>
+        <item quantity="other">%d सेकेन्डपछि फेरि प्रयास गर्नुहोस्</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">पेज %2$d मध्ये %1$d</item>
+        <item quantity="other">पेज %2$d मध्ये %1$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d सम्पर्क</item>
+        <item quantity="other">%1$d सम्पर्कहरू</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d दिनपछि मेटाइने छ</item>
+        <item quantity="other">%d दिनपछि मेटाइने छ</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">यो यन्त्रबाट %s सन्देश सदाका लागि मेटाइने छ। मेटाइएका सन्देशहरू ३० दिनसम्म \"हालसालै मेटाइएका\" नामक फोल्डरमा राखिन्छन्।</item>
+        <item quantity="other">यो यन्त्रबाट %s वटा सन्देश मेटाइने छन्। मेटाइएका सन्देशहरू ३० दिनसम्म \"हालसालै मेटाइएका\" नामक फोल्डरमा राखिन्छन्।</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s सन्देश मेटाउने हो?</item>
+        <item quantity="other">%s वटा सन्देश मेटाउने हो?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">यो यन्त्रबाट %s कुराकानी मेटाइने छ। मेटाइएका कुराकानीहरू ३० दिनसम्म \"हालसालै मेटाइएका\" नामक फोल्डरमा राखिन्छन्।</item>
+        <item quantity="other">यो यन्त्रबाट %s वटा कुराकानी मेटाइने छन्। मेटाइएका कुराकानीहरू ३० दिनसम्म \"हालसालै मेटाइएका\" नामक फोल्डरमा राखिन्छन्।</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s कुराकानी मेटाउने हो?</item>
+        <item quantity="other">%s वटा कुराकानी मेटाउने हो?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d सन्देश रिकभर गर्ने हो?</item>
+        <item quantity="other">%d वटा सन्देश रिकभर गर्ने हो?</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="one">%d जनाभन्दा बढी प्रापक थप्न मिल्दैन</item>
+        <item quantity="other">%d जनाभन्दा बढी प्रापकहरू थप्न मिल्दैन</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s कुञ्जीशब्द</item>
+        <item quantity="other">%1$s कुञ्जीशब्दहरू</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="one">%d जना सम्म प्रापक थप्नुहोस्</item>
+        <item quantity="other">%d जना सम्म प्रापकहरू थप्नुहोस्</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d सन्देश ब्लक गरियो</item>
+        <item quantity="other">%1$d सन्देशहरू ब्लक गरिए</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s नपढेको]</item>
+        <item quantity="other">[%1$s नपढेको]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d च्याट</item>
+        <item quantity="other">%d वटा च्याट</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d सन्देश</item>
+        <item quantity="other">%d वटा सन्देश</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d सर्भिस च्याटबट फेला पर्‍यो</item>
+        <item quantity="other">%1$d वटा सर्भिस च्याटबट फेला परे</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d कुराकानी रिकभर गर्ने हो?</item>
+        <item quantity="other">%d वटा कुराकानी रिकभर गर्ने हो?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d नयाँ सूचना</item>
+        <item quantity="other">%d नयाँ सूचनाहरू</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">यो यन्त्रबाट %s कुराकानी सदाका लागि मेटाइने छ।</item>
+        <item quantity="other">यो यन्त्रबाट %s वटा कुराकानी सदाका लागि मेटाइने छन्।</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">यो यन्त्रबाट %s सन्देश सदाका लागि मेटाइने छ।</item>
+        <item quantity="other">यो यन्त्रबाट %s वटा सन्देश सदाका लागि मेटाइने छन्।</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d सन्देश]</item>
+        <item quantity="other">[%1$d वटा सन्देश]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d कार्यक्रम</item>
+        <item quantity="other">%d वटा कार्यक्रम</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d सम्पर्क</item>
+        <item quantity="other">%d सम्पर्कहरू</item>
+    </plurals>
+</resources>

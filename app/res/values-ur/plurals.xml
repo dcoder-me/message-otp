@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">غلط رابطہ</item>
+        <item quantity="other">غلط رابطے</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">ایک منسلکہ بھیجنے کیلئے تیار</item>
+        <item quantity="other">%d منسلکہ جات بھیجنے کیلئے تیار</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d منسلکہ کو محفوظ نہیں کیا جا سکا</item>
+        <item quantity="other">%d منسلکہ جات کو محفوظ نہیں کیا جا سکا</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d نئی اطلاع</item>
+        <item quantity="other">%d نئی اطلاعات</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">نیا پیغام</item>
+        <item quantity="other">%d نئے پیغامات</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d منٹ</item>
+        <item quantity="other">%d منٹ</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d رابطہ</item>
+        <item quantity="other">%d رابطے</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d شرکت کنندہ</item>
+        <item quantity="other">%d شرکت کنندگان</item>
+    </plurals>
+</resources>

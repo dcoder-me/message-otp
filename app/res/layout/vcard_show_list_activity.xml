@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:id="@id/container" android:background="@drawable/coui_window_background" android:fitsSystemWindows="false" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewStub android:layout_gravity="center" android:id="@id/empty_view_stub" android:layout="@layout/list_empty_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.oplus.mms.ui.MmsPercentWidthRecyclerView android:orientation="vertical" android:id="@android:id/list" android:visibility="gone" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" app:couiRecyclerGridNumber="@integer/grid_guide_column_preference" app:layout_behavior="@string/coui_floating_scrolling_view_behavior" app:paddingType="listType" />
+    <com.coui.appcompat.toolbar.AppBarBlurOverlayView android:id="@id/blur_overlay" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_behavior="com.coui.appcompat.toolbar.AppBarBlurOverlayBehavior" />
+    <include layout="@layout/vcard_appbar_with_divider_layout_blur" />
+    <include layout="@layout/bottom_floating_edit_toolbar_view_bg" />
+    <com.oplus.mms.business.conversationlist.ui.FloatingEditNavigationView android:layout_gravity="bottom" android:id="@id/navigation_tool" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:couiNaviMenu="@menu/vcard_bottom_navigation_tool_menu" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

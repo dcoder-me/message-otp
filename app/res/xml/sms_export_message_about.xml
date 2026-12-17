@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/smart_pref_title_network_message_about" android:key="pref_key_smart_root"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory app:isFirstCategory="true">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/smart_pref_title_mms_service_protoal" android:key="pref_key_about_use_protocol_jump" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/smart_pref_title_mms_secret_policy" android:key="pref_key_about_use_secure_jump" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</PreferenceScreen>

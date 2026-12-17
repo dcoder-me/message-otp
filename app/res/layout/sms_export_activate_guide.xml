@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/root_view" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.oplus.mms.business.netmessageexport.activate.ui.ActivateGuideView android:id="@id/activateGuideView" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.oplus.mms.business.netmessageexport.activate.ui.ActivateProcessGuideView android:id="@id/activateProcessGuideView" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.oplus.mms.business.netmessageexport.activate.ui.ActivateFailGuideView android:id="@id/retryActivateGuideView" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</RelativeLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/empty_image_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@null" android:importantForAccessibility="no" android:forceDarkAllowed="false" />
+    <com.oplus.mms.foundation.libui.widget.CancelUnSeenAnimationView android:id="@id/lottie_animation_view" android:visibility="gone" android:layout_width="@dimen/empty_image_width" android:layout_height="@dimen/empty_image_height" android:importantForAccessibility="no" android:forceDarkAllowed="false" app:anim_autoPlay="true" />
+    <com.oplus.mms.foundation.libui.widget.CancelUnSeenAnimationView android:id="@id/loading_view_hint" android:visibility="gone" android:layout_width="@dimen/loading_lottie_width" android:layout_height="@dimen/loading_lottie_height" android:layout_marginBottom="16.0dp" android:text="@null" app:anim_autoPlay="true" app:anim_loop="true" app:anim_rawRes="@raw/loading" />
+    <TextView android:textAppearance="?couiTextHeadlineXS" android:textColor="?couiColorLabelPrimary" android:gravity="center" android:id="@id/empty_text_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/ListEmptyTextStyle" />
+    <TextView android:textColor="?couiCommonSecondaryColor" android:gravity="center" android:id="@id/empty_sub_text_hint" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" style="@style/ListEmptySubTextStyle" />
+    <TextView android:textSize="14.0sp" android:textColor="?couiColorContainerTheme" android:gravity="center" android:id="@id/guide" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" />
+</merge>

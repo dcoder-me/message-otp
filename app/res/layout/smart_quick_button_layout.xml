@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.opos.smart.mms.interfaces.netmsg.message.view.QuickButtonContainerView android:id="@id/message_quick_button" android:background="?attroplusNavigationBarColor" android:paddingBottom="@dimen/DP_8" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/bottom_suggestion_list_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

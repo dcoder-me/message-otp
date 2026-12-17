@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:key="pref_key_root"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_set_sms_category" app:isFirstCategory="true">
+        <com.coui.appcompat.preference.COUIActivityDialogPreference android:entries="@array/prefEntries_sms_validity" android:title="@string/show_choose_message" android:key="pref_key_sms_validity_period_one" android:summary="@string/all_messages" android:defaultValue="@string/prefDefaultValue_set_sms_validity" android:dialogTitle="@string/prefDialogTitle_set_sms_validity" android:entryValues="@array/prefValues_sms_validity" />
+        <com.coui.appcompat.preference.COUIActivityDialogPreference android:entries="@array/prefEntries_sms_validity" android:layout="@layout/coui_preference" android:title="@string/show_choose_message" android:key="pref_key_sms_validity_period_two" android:summary="@string/all_messages" android:defaultValue="@string/prefDefaultValue_set_sms_validity" android:dialogTitle="@string/prefDialogTitle_set_sms_validity" android:entryValues="@array/prefValues_sms_validity" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_set_mms_category">
+        <com.coui.appcompat.preference.COUIActivityDialogPreference android:entries="@array/prefEntries_mms_validity" android:title="@string/show_choose_message" android:key="pref_key_mms_validity_period_one" android:summary="@string/all_messages" android:defaultValue="@string/prefDefaultValue_set_mms_validity" android:dialogTitle="@string/prefDialogTitle_set_mms_validity" android:entryValues="@array/prefValues_mms_validity" />
+        <com.coui.appcompat.preference.COUIActivityDialogPreference android:entries="@array/prefEntries_mms_validity" android:layout="@layout/coui_preference" android:title="@string/show_choose_message" android:key="pref_key_mms_validity_period_two" android:summary="@string/all_messages" android:defaultValue="@string/prefDefaultValue_set_mms_validity" android:dialogTitle="@string/prefDialogTitle_set_mms_validity" android:entryValues="@array/prefValues_mms_validity" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_sms_save_category">
+        <com.coui.appcompat.preference.COUIActivityDialogPreference android:entries="@array/pref_sms_save_location_choices" android:title="@string/show_choose_message" android:key="pref_key_sms_save_location_one" android:summary="@string/all_messages" android:defaultValue="Phone" android:dialogTitle="@string/sms_save_location" android:entryValues="@array/pref_sms_save_location_values" />
+        <com.coui.appcompat.preference.COUIActivityDialogPreference android:entries="@array/pref_sms_save_location_choices" android:layout="@layout/coui_preference" android:title="@string/show_choose_message" android:key="pref_key_sms_save_location_two" android:summary="@string/all_messages" android:defaultValue="Phone" android:dialogTitle="@string/sms_save_location" android:entryValues="@array/pref_sms_save_location_values" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</androidx.preference.PreferenceScreen>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d элемент, %2$s</item>
+        <item quantity="other">%1$d элемент, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d тіркеме сақталған жоқ</item>
+        <item quantity="other">%d тіркеме сақталған жоқ</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Бет: %1$d / %2$d</item>
+        <item quantity="other">Бет: %1$d / %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d контакт</item>
+        <item quantity="other">%1$d контакт</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d күнде жойылады</item>
+        <item quantity="other">%d күнде жойылады</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s хабар осы құрылғыдан жойылады. Жойылған хабарлар «Соңғы жойылғандар» ішінде 30 күн сақталады.</item>
+        <item quantity="other">%s хабар осы құрылғыдан жойылады. Жойылған хабарлар «Соңғы жойылғандар» ішінде 30 күн сақталады.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s хабарды жою керек пе?</item>
+        <item quantity="other">%s хабарды жою керек пе?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s сұхбат осы құрылғыдан жойылады. Жойылған сұхбаттар «Соңғы жойылғандар» ішінде 30 күн сақталады.</item>
+        <item quantity="other">%s сұхбат осы құрылғыдан жойылады. Жойылған сұхбаттар «Соңғы жойылғандар» ішінде 30 күн сақталады.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s сұхбатты жою керек пе?</item>
+        <item quantity="other">%s сұхбатты жою керек пе?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d хабарды қалыпқа келтіру керек пе?</item>
+        <item quantity="other">%d хабарды қалыпқа келтіру керек пе?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s кілт сөз</item>
+        <item quantity="other">%1$s кілт сөз</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d хабар құлыпталды</item>
+        <item quantity="other">%1$d хабар құлыпталды</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s оқылмаған]</item>
+        <item quantity="other">[%1$s оқылмаған]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d чат</item>
+        <item quantity="other">%d чат</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d хабар</item>
+        <item quantity="other">%d хабар</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d қызметтік чат-бот табылды</item>
+        <item quantity="other">%1$d қызметтік чат-бот табылды</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d сұхбатты қалыпқа келтіру керек пе?</item>
+        <item quantity="other">%d сұхбатты қалыпқа келтіру керек пе?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d жаңа хабарландыру</item>
+        <item quantity="other">%d жаңа хабарландырулар</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s сұхбат осы құрылғыдан біржолата жойылады.</item>
+        <item quantity="other">%s сұхбат осы құрылғыдан біржолата жойылады.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s хабар осы құрылғыдан біржолата жойылады.</item>
+        <item quantity="other">%s хабар осы құрылғыдан біржолата жойылады.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d хабар]</item>
+        <item quantity="other">[%1$d хабар]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d оқиға</item>
+        <item quantity="other">%d оқиға</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d контакт</item>
+        <item quantity="other">%d контакт</item>
+    </plurals>
+</resources>

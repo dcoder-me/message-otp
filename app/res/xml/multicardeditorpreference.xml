@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_jump_category">
+        <com.coui.appcompat.preference.COUIJumpPreference android:icon="@drawable/mms_ic_sim_1" android:key="pref_key_jump_sim1" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:icon="@drawable/mms_ic_sim_2" android:key="pref_key_jump_sim2" android:defaultValue="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_switch_category">
+        <com.coui.appcompat.preference.COUISwitchPreference android:icon="@drawable/mms_ic_sim_1" android:key="pref_key_switch_sim1" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:icon="@drawable/mms_ic_sim_2" android:layout="@layout/coui_preference" android:key="pref_key_switch_sim2" android:defaultValue="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_common_category">
+        <com.coui.appcompat.preference.COUIJumpPreference android:icon="@drawable/mms_ic_sim_1" android:key="pref_key_sim1" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:icon="@drawable/mms_ic_sim_2" android:key="pref_key_sim2" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_menu_category">
+        <com.coui.appcompat.preference.COUIMenuPreference android:icon="@drawable/mms_ic_sim_1" android:persistent="false" android:key="pref_key_menu_sim1" app:coui_jump_mark="@drawable/coui_pop_up_next" />
+        <com.coui.appcompat.preference.COUIMenuPreference android:icon="@drawable/mms_ic_sim_2" android:persistent="false" android:key="pref_key_menu_sim2" app:coui_jump_mark="@drawable/coui_pop_up_next" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <androidx.preference.Preference android:layout="@layout/oplus_preference_bottom" android:selectable="false" />
+</androidx.preference.PreferenceScreen>

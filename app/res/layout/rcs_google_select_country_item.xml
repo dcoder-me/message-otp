@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/DP_16" android:gravity="center_vertical" android:id="@id/country_catalog" android:padding="@dimen/DP_8" android:focusable="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/DP_20" android:layout_marginEnd="@dimen/DP_20" style="@style/LargeTextStyle" />
+    <RelativeLayout android:id="@id/country_layout" android:padding="@dimen/DP_10" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatTextView android:id="@id/country_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="@dimen/DP_10" android:layout_toStartOf="@id/country_number" android:layout_alignParentStart="true" style="@style/LargeTextStyle" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/DP_10" android:id="@id/country_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginEnd="@dimen/DP_20" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</LinearLayout>

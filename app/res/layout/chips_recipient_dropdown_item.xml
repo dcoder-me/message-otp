@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/chip_dropdown_height" style="@style/ListItemSelectorStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.ex.chips.CircularImageView style="@style/ChipStartIconStyle" />
+    <LinearLayout style="@style/ChipTextViewLayoutStyle">
+        <TextView style="@style/ChipTitleStyle" />
+        <TextView style="@style/ChipSubtitleStyle" />
+        <TextView android:id="@id/chip_indicator_text" style="@style/ChipIndicatorTextStyle" />
+    </LinearLayout>
+    <ImageView style="@style/ChipDeleteIconStyle" />
+</LinearLayout>

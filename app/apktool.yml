@@ -1,0 +1,23 @@
+version: 3.0.3
+apkFileName: mms-patched.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 31
+  targetSdkVersion: 36
+versionInfo:
+  versionCode: 17080000
+  versionName: 17.80.0
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- dex
+- ogg
+- png
+- so
+- wav
+- webp
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm

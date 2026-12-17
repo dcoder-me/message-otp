@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:enterFadeDuration="180" android:exitFadeDuration="180"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false">
+        <color android:color="?attrcouiListSelectorColorDisabled" />
+    </item>
+    <item android:state_pressed="true">
+        <color android:color="?couiColorContainer8" />
+    </item>
+    <item android:state_selected="true">
+        <color android:color="?couiColorContainer8" />
+    </item>
+    <item>
+        <color android:color="@null" />
+    </item>
+</selector>

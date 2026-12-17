@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">தவறான தொடர்பு</item>
+        <item quantity="other">தவறான தொடர்புகள்</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">ஒரு இணைப்பு அனுப்புவதற்குத் தயாராக உள்ளது</item>
+        <item quantity="other">%d இணைப்புகள் அனுப்புவதற்குத் தயாராக உள்ளன</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d இணைப்பைச் சேமிக்க முடியவில்லை</item>
+        <item quantity="other">%d இணைப்புகளைச் சேமிக்க முடியவில்லை</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d புதிய அறிவிப்பு</item>
+        <item quantity="other">%d புதிய அறிவிப்புகள்</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">புதிய செய்தி</item>
+        <item quantity="other">%d புதிய செய்திகள்</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d நிமிடம்</item>
+        <item quantity="other">%d நிமிடங்கள்</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d தொடர்பு</item>
+        <item quantity="other">%d தொடர்புகள்</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d பங்கேற்பாளர்</item>
+        <item quantity="other">%d பங்கேற்பாளர்கள்</item>
+    </plurals>
+</resources>

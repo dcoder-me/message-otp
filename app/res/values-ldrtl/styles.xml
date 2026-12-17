@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ChipDeleteIconStyle">
+        <item name="android:paddingStart">8.0dp</item>
+    </style>
+    <style name="ComposeMessageViewTextCounterStyle">
+        <item name="android:textSize">@dimen/message_text_counter_size</item>
+        <item name="android:textColor">@color/mms_color_message_text_counter</item>
+        <item name="android:layout_gravity">end|center</item>
+        <item name="android:paddingBottom">@dimen/DP_2</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:paddingEnd">@dimen/compose_message_text_box_padding_side</item>
+    </style>
+    <style name="ConversationListItemViewTextStyle">
+        <item name="android:textAppearance">@style/couiTextBodyM</item>
+        <item name="android:textSize">@dimen/SP_14</item>
+        <item name="android:textColor">?couiCommonSecondaryColor</item>
+        <item name="android:background">@null</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+    <style name="ConversationMessageText">
+        <item name="android:background">@null</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+    <style name="MmsIndicatorStyle">
+        <item name="android:textSize">@dimen/mms_indicator_size</item>
+        <item name="android:textColor">@color/mms_indicator_color</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:background">@null</item>
+        <item name="android:paddingTop">@dimen/compose_message_mms_indicator_padding_top</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:paddingEnd">@dimen/compose_message_send_button_padding_right</item>
+    </style>
+    <style name="SimSelectorItemLinearLayoutStyle">
+        <item name="android:paddingEnd">12.0dp</item>
+    </style>
+    <style name="TextAppearance.COUI" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/coui_textview_text_size</item>
+        <item name="android:textAlignment">viewStart</item>
+        <item name="android:elegantTextHeight">@bool/coui_support_elegant_text_height</item>
+    </style>
+    <style name="Widget.COUI.Toolbar" parent="@android:style/Widget">
+        <item name="android:textColor">?couiColorPrimaryNeutral</item>
+        <item name="android:paddingLeft">@dimen/toolbar_normal_menu_padding_right</item>
+        <item name="android:paddingRight">@dimen/toolbar_normal_menu_padding_left</item>
+        <item name="android:minHeight">@dimen/toolbar_min_height</item>
+        <item name="minTitleTextSize">16.0dp</item>
+        <item name="supportButtonGravity">center_vertical</item>
+        <item name="supportCollapseContentDescription">@string/support_abc_toolbar_collapse_description</item>
+        <item name="supportCollapseIcon">?homeAsUpIndicator</item>
+        <item name="supportContentInsetEnd">0.0dp</item>
+        <item name="supportContentInsetStart">0.0dp</item>
+        <item name="supportMaxButtonHeight">@dimen/toolbar_min_height</item>
+        <item name="supportSubtitleTextAppearance">@style/TextAppearance.COUI.AppCompatSupport.Toolbar.SubTitle</item>
+        <item name="supportTitleMarginBottom">1.0dp</item>
+        <item name="supportTitleMarginTop">4.0dp</item>
+        <item name="supportTitleMargins">0.0dp</item>
+        <item name="supportTitleTextAppearance">@style/TextAppearance.COUI.AppCompatSupport.Toolbar.Title</item>
+    </style>
+    <style name="Widget.COUI.Toolbar.Button.Navigation" parent="@style/Widget.AppCompatSupport.Toolbar.Button.Navigation">
+        <item name="android:paddingLeft">@dimen/coui_action_bar_navigation_padding_end_material</item>
+        <item name="android:paddingRight">@dimen/coui_action_bar_navigation_padding_start_material</item>
+    </style>
+</resources>

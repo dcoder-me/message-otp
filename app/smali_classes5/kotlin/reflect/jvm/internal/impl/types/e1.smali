@@ -1,0 +1,344 @@
+.class public Lkotlin/reflect/jvm/internal/impl/types/e1;
+.super Lkotlin/reflect/jvm/internal/impl/types/d1;
+.source "TypeProjectionImpl.java"
+
+
+# instance fields
+.field private final a:Lkotlin/reflect/jvm/internal/impl/types/Variance;
+
+.field private final b:Lkotlin/reflect/jvm/internal/impl/types/d0;
+
+
+# direct methods
+.method public constructor <init>(Lkotlin/reflect/jvm/internal/impl/types/Variance;Lkotlin/reflect/jvm/internal/impl/types/d0;)V
+    .locals 1
+
+    if-nez p1, :cond_0
+
+    const/4 v0, 0x0
+
+    invoke-static {v0}, Lkotlin/reflect/jvm/internal/impl/types/e1;->c(I)V
+
+    :cond_0
+    if-nez p2, :cond_1
+
+    const/4 v0, 0x1
+
+    invoke-static {v0}, Lkotlin/reflect/jvm/internal/impl/types/e1;->c(I)V
+
+    .line 1
+    :cond_1
+    invoke-direct {p0}, Lkotlin/reflect/jvm/internal/impl/types/d1;-><init>()V
+
+    .line 2
+    iput-object p1, p0, Lkotlin/reflect/jvm/internal/impl/types/e1;->a:Lkotlin/reflect/jvm/internal/impl/types/Variance;
+
+    .line 3
+    iput-object p2, p0, Lkotlin/reflect/jvm/internal/impl/types/e1;->b:Lkotlin/reflect/jvm/internal/impl/types/d0;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lkotlin/reflect/jvm/internal/impl/types/d0;)V
+    .locals 1
+
+    if-nez p1, :cond_0
+
+    const/4 v0, 0x2
+
+    invoke-static {v0}, Lkotlin/reflect/jvm/internal/impl/types/e1;->c(I)V
+
+    .line 4
+    :cond_0
+    sget-object v0, Lkotlin/reflect/jvm/internal/impl/types/Variance;->a:Lkotlin/reflect/jvm/internal/impl/types/Variance;
+
+    invoke-direct {p0, v0, p1}, Lkotlin/reflect/jvm/internal/impl/types/e1;-><init>(Lkotlin/reflect/jvm/internal/impl/types/Variance;Lkotlin/reflect/jvm/internal/impl/types/d0;)V
+
+    return-void
+.end method
+
+.method private static synthetic c(I)V
+    .locals 9
+
+    const/4 v0, 0x5
+
+    const/4 v1, 0x4
+
+    if-eq p0, v1, :cond_0
+
+    if-eq p0, v0, :cond_0
+
+    .line 7
+    const-string v2, "Argument for @NotNull parameter \'%s\' of %s.%s must not be null"
+
+    goto :goto_0
+
+    .line 10
+    :cond_0
+    const-string v2, "@NotNull method %s.%s must not return null"
+
+    :goto_0
+    const/4 v3, 0x3
+
+    const/4 v4, 0x2
+
+    if-eq p0, v1, :cond_1
+
+    if-eq p0, v0, :cond_1
+
+    move v5, v3
+
+    goto :goto_1
+
+    :cond_1
+    move v5, v4
+
+    .line 21
+    :goto_1
+    new-array v5, v5, [Ljava/lang/Object;
+
+    .line 23
+    const-string v6, "kotlin/reflect/jvm/internal/impl/types/TypeProjectionImpl"
+
+    const/4 v7, 0x0
+
+    packed-switch p0, :pswitch_data_0
+
+    .line 29
+    const-string v8, "projection"
+
+    .line 31
+    aput-object v8, v5, v7
+
+    goto :goto_2
+
+    .line 34
+    :pswitch_0
+    const-string v8, "kotlinTypeRefiner"
+
+    .line 36
+    aput-object v8, v5, v7
+
+    goto :goto_2
+
+    .line 39
+    :pswitch_1
+    aput-object v6, v5, v7
+
+    goto :goto_2
+
+    .line 42
+    :pswitch_2
+    const-string/jumbo v8, "type"
+
+    .line 44
+    aput-object v8, v5, v7
+
+    :goto_2
+    const/4 v7, 0x1
+
+    if-eq p0, v1, :cond_3
+
+    if-eq p0, v0, :cond_2
+
+    .line 51
+    aput-object v6, v5, v7
+
+    goto :goto_3
+
+    .line 54
+    :cond_2
+    const-string v6, "getType"
+
+    .line 56
+    aput-object v6, v5, v7
+
+    goto :goto_3
+
+    .line 59
+    :cond_3
+    const-string v6, "getProjectionKind"
+
+    .line 61
+    aput-object v6, v5, v7
+
+    :goto_3
+    if-eq p0, v3, :cond_5
+
+    if-eq p0, v1, :cond_6
+
+    if-eq p0, v0, :cond_6
+
+    const/4 v3, 0x6
+
+    if-eq p0, v3, :cond_4
+
+    .line 72
+    const-string v3, "<init>"
+
+    .line 74
+    aput-object v3, v5, v4
+
+    goto :goto_4
+
+    .line 77
+    :cond_4
+    const-string v3, "refine"
+
+    .line 79
+    aput-object v3, v5, v4
+
+    goto :goto_4
+
+    .line 82
+    :cond_5
+    const-string v3, "replaceType"
+
+    .line 84
+    aput-object v3, v5, v4
+
+    .line 86
+    :cond_6
+    :goto_4
+    invoke-static {v2, v5}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    if-eq p0, v1, :cond_7
+
+    if-eq p0, v0, :cond_7
+
+    .line 94
+    new-instance p0, Ljava/lang/IllegalArgumentException;
+
+    .line 96
+    invoke-direct {p0, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    goto :goto_5
+
+    .line 100
+    :cond_7
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    .line 102
+    invoke-direct {p0, v2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 105
+    :goto_5
+    throw p0
+
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_2
+        :pswitch_2
+        :pswitch_2
+        :pswitch_1
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+
+# virtual methods
+.method public a()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    .line 2
+    return p0
+.end method
+
+.method public b()Lkotlin/reflect/jvm/internal/impl/types/Variance;
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Lkotlin/reflect/jvm/internal/impl/types/e1;->a:Lkotlin/reflect/jvm/internal/impl/types/Variance;
+
+    .line 2
+    .line 3
+    if-nez p0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v0, 0x4
+
+    .line 6
+    invoke-static {v0}, Lkotlin/reflect/jvm/internal/impl/types/e1;->c(I)V
+
+    .line 7
+    .line 8
+    .line 9
+    :cond_0
+    return-object p0
+.end method
+
+.method public f(Lkotlin/reflect/jvm/internal/impl/types/checker/f;)Lkotlin/reflect/jvm/internal/impl/types/c1;
+    .locals 2
+
+    .line 1
+    if-nez p1, :cond_0
+
+    .line 2
+    .line 3
+    const/4 v0, 0x6
+
+    .line 4
+    invoke-static {v0}, Lkotlin/reflect/jvm/internal/impl/types/e1;->c(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    :cond_0
+    new-instance v0, Lkotlin/reflect/jvm/internal/impl/types/e1;
+
+    .line 8
+    .line 9
+    iget-object v1, p0, Lkotlin/reflect/jvm/internal/impl/types/e1;->a:Lkotlin/reflect/jvm/internal/impl/types/Variance;
+
+    .line 10
+    .line 11
+    iget-object p0, p0, Lkotlin/reflect/jvm/internal/impl/types/e1;->b:Lkotlin/reflect/jvm/internal/impl/types/d0;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1, p0}, Lkotlin/reflect/jvm/internal/impl/types/checker/f;->h(Lbx/g;)Lkotlin/reflect/jvm/internal/impl/types/d0;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p0
+
+    .line 17
+    invoke-direct {v0, v1, p0}, Lkotlin/reflect/jvm/internal/impl/types/e1;-><init>(Lkotlin/reflect/jvm/internal/impl/types/Variance;Lkotlin/reflect/jvm/internal/impl/types/d0;)V
+
+    .line 18
+    .line 19
+    .line 20
+    return-object v0
+.end method
+
+.method public getType()Lkotlin/reflect/jvm/internal/impl/types/d0;
+    .locals 1
+
+    .line 1
+    iget-object p0, p0, Lkotlin/reflect/jvm/internal/impl/types/e1;->b:Lkotlin/reflect/jvm/internal/impl/types/d0;
+
+    .line 2
+    .line 3
+    if-nez p0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v0, 0x5
+
+    .line 6
+    invoke-static {v0}, Lkotlin/reflect/jvm/internal/impl/types/e1;->c(I)V
+
+    .line 7
+    .line 8
+    .line 9
+    :cond_0
+    return-object p0
+.end method

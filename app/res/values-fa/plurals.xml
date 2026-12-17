@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">مخاطب نامعتبر</item>
+        <item quantity="other">مخاطبان نامعتبر</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">یک پیوست آماده ارسال</item>
+        <item quantity="other">%d پیوست آماده ارسال است</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d مورد، %2$s</item>
+        <item quantity="other">%1$d مورد، %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d پیوست ذخیره نشد</item>
+        <item quantity="other">%d پیوست ذخیره نشد</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">صفحه %1$d از %2$d</item>
+        <item quantity="other">صفحه %1$d از %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d مخاطب</item>
+        <item quantity="other">%1$d مخاطب</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">ظرف %d روز حذف می‌شود</item>
+        <item quantity="other">ظرف %d روز حذف می‌شوند</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s پیام از این دستگاه حذف خواهد شد. پیام‌های حذف‌شده به‌ مدت ۳۰ روز در «اخیراً حذف‌شده» نگه‌داری می‌شوند.</item>
+        <item quantity="other">%s پیام از این دستگاه حذف خواهند شد. پیام‌های حذف‌شده به‌ مدت ۳۰ روز در «اخیراً حذف‌شده» نگه‌داری می‌شوند.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s پیام حذف شوند؟</item>
+        <item quantity="other">%s پیام حذف شوند؟</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s مکالمه از این دستگاه حذف خواهد شد. مکالمات حذف‌شده به‌ مدت ۳۰ روز در «اخیراً حذف‌شده» نگه‌داری می‌شوند.</item>
+        <item quantity="other">%s مکالمه از این دستگاه حذف خواهد شد. مکالمات حذف‌شده به‌ مدت ۳۰ روز در «اخیراً حذف‌شده» نگه‌داری می‌شوند.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s مکالمه حذف شود؟</item>
+        <item quantity="other">%s مکالمه حذف شوند؟</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d پیام بازیابی شود؟</item>
+        <item quantity="other">%d پیام بازیابی شوند؟</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s کلیدواژه</item>
+        <item quantity="other">%1$s کلیدواژه</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d اعلان جدید</item>
+        <item quantity="other">%d اعلان جدید</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d پیام مسدود شدند</item>
+        <item quantity="other">%1$d پیام مسدود شد</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s خوانده‌نشده]</item>
+        <item quantity="other">[%1$s خوانده‌نشده]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">پیام جدید</item>
+        <item quantity="other">%d پیام جدید</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d دقیقه</item>
+        <item quantity="other">%d دقیقه</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d گفتگو</item>
+        <item quantity="other">%d گفتگو</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d پیام</item>
+        <item quantity="other">%d پیام</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d روبات سخنگوی سرویس پیدا شد</item>
+        <item quantity="other">%1$d روبات سخنگوی سرویس پیدا شد</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d مکالمه بازیابی شود؟</item>
+        <item quantity="other">%d مکالمه بازیابی شوند؟</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d اعلان‌ جدید</item>
+        <item quantity="other">%d اعلان‌ جدید</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s مکالمه به صورت دائم از این دستگاه حذف خواهد شد.</item>
+        <item quantity="other">%s مکالمه به صورت دائم از این دستگاه حذف خواهد شد.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s پیام به صورت دائم از این دستگاه حذف خواهد شد.</item>
+        <item quantity="other">%s پیام به صورت دائم از این دستگاه حذف خواهند شد.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d پیام]</item>
+        <item quantity="other">[%1$d پیام]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d رویداد</item>
+        <item quantity="other">%d رویداد</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d مخاطب</item>
+        <item quantity="other">%d مخاطب</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d شرکت‌کننده</item>
+        <item quantity="other">%d شرکت‌کننده</item>
+    </plurals>
+</resources>

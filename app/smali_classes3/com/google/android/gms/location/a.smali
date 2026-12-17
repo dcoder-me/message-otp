@@ -1,0 +1,42 @@
+.class public interface abstract Lcom/google/android/gms/location/a;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-location@@20.0.0"
+
+
+# annotations
+.annotation runtime Ljava/lang/Deprecated;
+.end annotation
+
+
+# virtual methods
+.method public abstract a(Lcom/google/android/gms/common/api/GoogleApiClient;Lcom/google/android/gms/location/d;)Lcom/google/android/gms/common/api/e;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/google/android/gms/common/api/GoogleApiClient;",
+            "Lcom/google/android/gms/location/d;",
+            ")",
+            "Lcom/google/android/gms/common/api/e<",
+            "Lcom/google/android/gms/common/api/Status;",
+            ">;"
+        }
+    .end annotation
+.end method
+
+.method public abstract b(Lcom/google/android/gms/common/api/GoogleApiClient;)Landroid/location/Location;
+.end method
+
+.method public abstract c(Lcom/google/android/gms/common/api/GoogleApiClient;Lcom/google/android/gms/location/LocationRequest;Lcom/google/android/gms/location/d;)Lcom/google/android/gms/common/api/e;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/google/android/gms/common/api/GoogleApiClient;",
+            "Lcom/google/android/gms/location/LocationRequest;",
+            "Lcom/google/android/gms/location/d;",
+            ")",
+            "Lcom/google/android/gms/common/api/e<",
+            "Lcom/google/android/gms/common/api/Status;",
+            ">;"
+        }
+    .end annotation
+.end method

@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d polož., %2$s</item>
+        <item quantity="few">%1$d položky, %2$s</item>
+        <item quantity="many">%1$d položiek, %2$s</item>
+        <item quantity="other">%1$d polož., %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Nepodarilo sa uložiť %d prílohu</item>
+        <item quantity="few">%d prílohy sa nepodarilo uložiť</item>
+        <item quantity="many">%d príloh sa nepodarilo uložiť</item>
+        <item quantity="other">Nepodarilo sa uložiť %d príloh</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Strana %1$d z %2$d</item>
+        <item quantity="few">Strana %1$d z %2$d</item>
+        <item quantity="many">Strana %1$d z %2$d</item>
+        <item quantity="other">Strana %1$d z %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d kontakt</item>
+        <item quantity="few">%1$d kontakty</item>
+        <item quantity="many">%1$d kontaktov</item>
+        <item quantity="other">%1$d kontaktov</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Odstránenie o %d deň</item>
+        <item quantity="few">Odstránenie o %d dni</item>
+        <item quantity="many">Odstránenie o %d dní</item>
+        <item quantity="other">Odstránenie o %d dní</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s správy sa z tohto zariadenia odstránia. Odstránené správy budú 30 dní uchované v albume „Nedávno odstránené“.</item>
+        <item quantity="few">%s správy sa z tohto zariadenia odstránia. Odstránené správy budú 30 dní uchované v albume „Nedávno odstránené“.</item>
+        <item quantity="many">%s správy sa z tohto zariadenia odstránia. Odstránené správy budú 30 dní uchované v albume „Nedávno odstránené“.</item>
+        <item quantity="other">%s správy sa z tohto zariadenia odstránia. Odstránené správy budú 30 dní uchované v albume „Nedávno odstránené“.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Odstrániť správu %s?</item>
+        <item quantity="few">Odstrániť správy %s?</item>
+        <item quantity="many">Odstrániť správy %s?</item>
+        <item quantity="other">Odstrániť správy %s?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">Konverzácia %s sa natrvalo odstráni z tohto zariadenia. Odstránené konverzácie budú 30 dní uchované v zložke „Nedávno odstránené“.</item>
+        <item quantity="few">Konverzácie %s sa natrvalo odstránia z tohto zariadenia. Odstránené konverzácie budú 30 dní uchované v albume „Nedávno odstránené“.</item>
+        <item quantity="many">Konverzácie %s sa natrvalo odstránia z tohto zariadenia. Odstránené konverzácie budú 30 dní uchované v zložke „Nedávno odstránené“.</item>
+        <item quantity="other">Konverzácie %s sa natrvalo odstránia z tohto zariadenia. Odstránené konverzácie budú 30 dní uchované v zložke „Nedávno odstránené“.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Odstrániť konverzáciu %s?</item>
+        <item quantity="few">Odstrániť konverzácie %s?</item>
+        <item quantity="many">Odstrániť konverzácie %s?</item>
+        <item quantity="other">Odstrániť konverzácie %s?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Obnoviť správy: (%d)?</item>
+        <item quantity="few">Obnoviť správy: %d?</item>
+        <item quantity="many">Obnoviť správy: %d?</item>
+        <item quantity="other">Obnoviť správy: (%d)?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s kľ. slovo</item>
+        <item quantity="few">%1$s kľúčové slová</item>
+        <item quantity="many">%1$s kľúčových slov</item>
+        <item quantity="other">%1$s kľ. slov/-á</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d blok. spr.</item>
+        <item quantity="few">%1$d zablokované správy</item>
+        <item quantity="many">%1$d zablokovaných správ</item>
+        <item quantity="other">%1$d blok. spr.</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s neprečít.]</item>
+        <item quantity="few">[%1$s neprečítané]</item>
+        <item quantity="many">[%1$s neprečítaných]</item>
+        <item quantity="other">[%1$s neprečít.]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d chatu</item>
+        <item quantity="few">%d chatov</item>
+        <item quantity="many">%d chatov</item>
+        <item quantity="other">%d chatov</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d správu</item>
+        <item quantity="few">%d správy</item>
+        <item quantity="many">%d správ</item>
+        <item quantity="other">%d správ</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d nájdený servisný chatbot</item>
+        <item quantity="few">Počet nájdených servisných chatbotov: %1$d</item>
+        <item quantity="many">Počet nájdených servisných chatbotov: %1$d</item>
+        <item quantity="other">Počet nájdených servisných chatbotov: %1$d</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Obnoviť %d konverzáciu?</item>
+        <item quantity="few">Obnoviť konverzácie (%d)?</item>
+        <item quantity="many">Obnoviť konverzácie (%d)?</item>
+        <item quantity="other">Obnoviť konverzácie (%d)?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d nové oznámenie</item>
+        <item quantity="few">%d nové oznámenia</item>
+        <item quantity="many">%d nových oznámení</item>
+        <item quantity="other">%d nové oznámenia/-í</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">Konverzácia %s sa natrvalo odstráni z tohto zariadenia.</item>
+        <item quantity="few">Konverzácie %s sa natrvalo odstránia z tohto zariadenia.</item>
+        <item quantity="many">Konverzácie %s sa natrvalo odstránia z tohto zariadenia.</item>
+        <item quantity="other">Konverzácie %s sa natrvalo odstránia z tohto zariadenia.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">Správa%s sa natrvalo odstráni z tohto zariadenia.</item>
+        <item quantity="few">Správy%s sa natrvalo odstránia z tohto zariadenia.</item>
+        <item quantity="many">Správy%s sa natrvalo odstránia z tohto zariadenia.</item>
+        <item quantity="other">Správy %s sa natrvalo odstránia z tohto zariadenia.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[správa %1$d]</item>
+        <item quantity="few">[správy %1$d]</item>
+        <item quantity="many">[správy %1$d]</item>
+        <item quantity="other">[správy %1$d]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d udalosť</item>
+        <item quantity="few">%d udalosti</item>
+        <item quantity="many">%d udalostí</item>
+        <item quantity="other">%d udalostí</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kontakt</item>
+        <item quantity="few">%d kontakty</item>
+        <item quantity="many">%d kontaktov</item>
+        <item quantity="other">Kontakty: %d</item>
+    </plurals>
+</resources>

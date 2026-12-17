@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingTop="5.0dp" android:paddingBottom="@dimen/appbar_subtitle_padding_bottom" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.mms.foundation.libui.widget.CancelUnSeenAnimationView android:gravity="center" android:id="@id/loading_view" android:visibility="visible" android:layout_width="@dimen/appbar_subtitle_loading_view_size" android:layout_height="@dimen/appbar_subtitle_loading_view_size" android:forceDarkAllowed="false" app:anim_loop="true" app:anim_rawRes="@raw/pull_up_loading" />
+    <TextView android:textColor="?couiColorLabelSecondary" android:id="@id/sub_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/synchronizing_messages" android:layout_marginStart="@dimen/DP_4" style="@style/COUIAppBarSubtitleStyle" />
+</LinearLayout>

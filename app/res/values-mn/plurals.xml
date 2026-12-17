@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Харилцагчийн хаяг буруу байна</item>
+        <item quantity="other">Харилцагчийн хаяг буруу байна</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Илгээхэд бэлэн нэг хавсралт байна</item>
+        <item quantity="other">Илгээхэд бэлэн %d хавсралт байна</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d зүйл, %2$s</item>
+        <item quantity="other">%1$d зүйл, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Хадгалах боломжгүй %d хавсралт</item>
+        <item quantity="other">Хадгалах боломжгүй %d хавсралт</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Хуудас %1$d, нийт хуудас %2$d</item>
+        <item quantity="other">Хуудас %1$d, нийт хуудас %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d ширхэг</item>
+        <item quantity="other">%1$d ширхэг</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d хоногийн дараа устгах</item>
+        <item quantity="other">%d хоногийн дараа устгах</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s ширхэг мэдээлэл энэ төхөөрөмжөөс устгагдах бөгөөд устгасны дараа “Саяхан устгасан” хэсэгт 30 хоног хадгалагдана</item>
+        <item quantity="other">%s ширхэг мэдээлэл энэ төхөөрөмжөөс устгагдах бөгөөд устгасны дараа “Саяхан устгасан” хэсэгт 30 хоног хадгалагдана</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s ширхэг мэдээллийг устгах уу?</item>
+        <item quantity="other">%s ширхэг мэдээллийг устгах уу?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s бүлгийн ярианууд энэ төхөөрөмжөөс устгагдах бөгөөд устгасны дараа “Саяхан устгасан” хэсэгт 30 хоног хадгалагдана</item>
+        <item quantity="other">%s бүлгийн ярианууд энэ төхөөрөмжөөс устгагдах бөгөөд устгасны дараа “Саяхан устгасан” хэсэгт 30 хоног хадгалагдана</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s Бүлэг яриаг устгах уу?</item>
+        <item quantity="other">%s Бүлэг яриаг устгах уу?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d ширхэг мэдээллийг сэргээ үү?</item>
+        <item quantity="other">%d ширхэг мэдээллийг сэргээ үү?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s ширхэг түлхүүр үг</item>
+        <item quantity="other">%1$s ширхэг түлхүүр үг</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d шинэ мэдэгдэл</item>
+        <item quantity="other">%d шинэ мэдэгдэл</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">Та %1$d мессежийг хориглосон</item>
+        <item quantity="other">Та %1$d мессежийг хориглосон</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s ширхэг]</item>
+        <item quantity="other">[%1$s ширхэг]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Шинэ зурвас</item>
+        <item quantity="other">%d шинэ зурвас</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d минут</item>
+        <item quantity="other">%d минут</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d яриа</item>
+        <item quantity="other">%d яриа</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d мессеж</item>
+        <item quantity="other">%d мессеж</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d апп аккаунт олдлоо</item>
+        <item quantity="other">%1$d апп аккаунт олдлоо</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Энэ %d бүлгийн яриаг сэргээх үү?</item>
+        <item quantity="other">Энэ %d бүлгийн яриаг сэргээх үү?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d шинэ мэдэгдэл байна</item>
+        <item quantity="other">%d шинэ мэдэгдэл байна</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s бүлгийн яриа энэ төхөөрөмжөөс бүрмөсөн устгагдана</item>
+        <item quantity="other">%s бүлгийн яриа энэ төхөөрөмжөөс бүрмөсөн устгагдана</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s ширхэг мессеж төхөөрөмжөөс бүрмөсөн устгагдана</item>
+        <item quantity="other">%s ширхэг мессеж төхөөрөмжөөс бүрмөсөн устгагдана</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d ширхэг]</item>
+        <item quantity="other">[%1$d ширхэг]</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d харилцагч</item>
+        <item quantity="other">%d харилцагч</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d оролцогч</item>
+        <item quantity="other">%d оролцогч</item>
+    </plurals>
+</resources>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d ელემენტი, %2$s</item>
+        <item quantity="other">%1$d ელემენტი, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">ვერ მოხერხდა %d დანართის შენახვა</item>
+        <item quantity="other">ვერ მოხერხდა %d დანართის შენახვა</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">გვერდი %1$d / %2$d</item>
+        <item quantity="other">გვერდი %1$d / %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d კონტაქტი</item>
+        <item quantity="other">%1$d კონტაქტი</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">იშლება %d დღეში</item>
+        <item quantity="other">იშლება %d დღეში</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s შეტყობინება წაიშლება ამ მოწყობილობიდან. წაშლილი შეტყობინებები ინახება „ბოლოს წაშლილში“ 30 დღის განმავლობაში.</item>
+        <item quantity="other">%s შეტყობინება წაიშლება ამ მოწყობილობიდან. წაშლილი შეტყობინებები ინახება „ბოლოს წაშლილში“ 30 დღის განმავლობაში.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">გსურთ %s შეტყობინების წაშლა?</item>
+        <item quantity="other">გსურთ %s შეტყობინების წაშლა?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s საუბარი წაიშლება ამ მოწყობილობიდან. წაშლილი საუბრები ინახება „ბოლოს წაშლილში“ 30 დღის განმავლობაში.</item>
+        <item quantity="other">%s საუბარი წაიშლება ამ მოწყობილობიდან. წაშლილი საუბრები ინახება „ბოლოს წაშლილში“ 30 დღის განმავლობაში.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">გსურთ %s საუბრის წაშლა?</item>
+        <item quantity="other">გსურთ %s საუბრის წაშლა?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">გსურთ %d შეტყობინების აღდგენა?</item>
+        <item quantity="other">გსურთ %d შეტყობინების აღდგენა?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s საკვანძო სიტყვა</item>
+        <item quantity="other">%1$s საკვანძო სიტყვა</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">დაბლოკილია %1$d შეტყობინება</item>
+        <item quantity="other">დაბლოკილია %1$d შეტყობინება</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s წაუკითხავი]</item>
+        <item quantity="other">[%1$s წაუკითხავი]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d ჩატი</item>
+        <item quantity="other">%d ჩატი</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d შეტყობინება</item>
+        <item quantity="other">%d შეტყობინებები</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">ნაპოვნია სერვისის %1$d ჩატბოტი</item>
+        <item quantity="other">ნაპოვნია სერვისის %1$d ჩატბოტი</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">გსურთ %d საუბრის აღდგენა?</item>
+        <item quantity="other">გსურთ %d საუბრის აღდგენა?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d ახალი შეტყობინება</item>
+        <item quantity="other">%d ახალი შეტყობინებები</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s საუბარი სამუდამოდ წაიშლება ამ მოწყობილობიდან.</item>
+        <item quantity="other">%s საუბარი სამუდამოდ წაიშლება ამ მოწყობილობიდან.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s შეტყობინება სამუდამოდ წაიშლება ამ მოწყობილობიდან.</item>
+        <item quantity="other">%s შეტყობინება სამუდამოდ წაიშლება ამ მოწყობილობიდან.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d შეტყობინება]</item>
+        <item quantity="other">[%1$d შეტყობინება]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d მოვლენა</item>
+        <item quantity="other">%d მოვლენა</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d კონტაქტი</item>
+        <item quantity="other">%d კონტაქტი</item>
+    </plurals>
+</resources>

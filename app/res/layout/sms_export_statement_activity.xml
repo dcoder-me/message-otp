@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/scroll_view" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/statement_text" android:paddingTop="@dimen/sms_export_DP_18" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingMultiplier="1.4" android:textIsSelectable="true" android:layout_marginStart="@dimen/sms_common_common_margin" android:layout_marginEnd="@dimen/sms_common_common_margin" style="@style/sms_export_SmallTextStyle" />
+</ScrollView>

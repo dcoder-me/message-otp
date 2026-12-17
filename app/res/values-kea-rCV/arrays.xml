@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="change_to_sms_send">
+        <item>114943_@string/always_ask</item>
+        <item>114943_@string/change_to_sms_open</item>
+        <item>114943_@string/change_to_sms_close</item>
+    </string-array>
+    <string-array name="compose_add_contact">
+        <item>80805_Text</item>
+        <item>80805_vCard</item>
+    </string-array>
+    <string-array name="country_code_list">
+        <item>821736_阿尔巴尼亚+355+AL</item>
+        <item>821736_阿尔及利亚+213+DZ</item>
+        <item>821736_阿富汗+93+AF</item>
+        <item>821736_阿根廷+54+AR</item>
+        <item>821736_阿拉伯联合酋长国+971+AE</item>
+        <item>821736_阿鲁巴+297+AW</item>
+        <item>821736_阿曼+968+OM</item>
+        <item>821736_阿塞拜疆+994+AZ</item>
+        <item>821736_埃及+20+EG</item>
+        <item>821736_埃塞俄比亚+251+ET</item>
+        <item>821736_爱尔兰+353+IE</item>
+        <item>821736_爱沙尼亚+372+EE</item>
+        <item>821736_安道尔+376+AD</item>
+        <item>821736_安哥拉+244+AO</item>
+        <item>821736_安圭拉+1264+AI</item>
+        <item>821736_安提瓜和巴布达+1268+AG</item>
+        <item>821736_奥地利+43+AT</item>
+        <item>821736_奥兰群岛+35818+AX</item>
+        <item>821736_澳大利亚+61+AU</item>
+        <item>821736_澳门（中国）+853+MO</item>
+        <item>821736_巴巴多斯+1246+BB</item>
+        <item>821736_巴布亚新几内亚+675+PG</item>
+        <item>821736_巴哈马+1242+BS</item>
+        <item>821736_巴基斯坦+92+PK</item>
+        <item>821736_巴拉圭+595+PY</item>
+        <item>821736_巴勒斯坦领土+970+PS</item>
+        <item>821736_巴林+973+BH</item>
+        <item>821736_巴拿马+507+PA</item>
+        <item>821736_巴西+55+BR</item>
+        <item>821736_白俄罗斯+375+BY</item>
+        <item>821736_百慕大+1441+BM</item>
+        <item>821736_保加利亚+359+BG</item>
+        <item>821736_北马里亚纳群岛+1670+MP</item>
+        <item>821736_北马其顿+389+MK</item>
+        <item>821736_贝宁+229+BJ</item>
+        <item>821736_比利时+32+BE</item>
+        <item>821736_冰岛+354+IS</item>
+        <item>821736_波多黎各+1787+PR</item>
+        <item>821736_波兰+48+PL</item>
+        <item>821736_波斯尼亚和黑塞哥维纳+387+BA</item>
+        <item>821736_玻利维亚+591+BO</item>
+        <item>821736_伯利兹+501+BZ</item>
+        <item>821736_博茨瓦纳+267+BW</item>
+        <item>821736_不丹+975+BT</item>
+        <item>821736_布基纳法索+226+BF</item>
+        <item>821736_布隆迪+257+BI</item>
+        <item>821736_朝鲜+850+KP</item>
+        <item>821736_赤道几内亚+240+GQ</item>
+        <item>821736_丹麦+45+DK</item>
+        <item>821736_德国+49+DE</item>
+        <item>821736_东帝汶+670+TL</item>
+        <item>821736_多哥+228+TG</item>
+        <item>821736_多米尼加共和国+1890+DO</item>
+        <item>821736_多米尼克+1767+DM</item>
+        <item>821736_俄罗斯+7+RU</item>
+        <item>821736_厄瓜多尔+593+EC</item>
+        <item>821736_厄立特里亚+291+ER</item>
+        <item>821736_法国+33+FR</item>
+        <item>821736_法罗群岛+298+FO</item>
+        <item>821736_法属波利尼西亚+689+PF</item>
+        <item>821736_法属圭亚那+594+GF</item>
+        <item>821736_法属圣马丁+590+MF</item>
+        <item>821736_菲律宾+63+PH</item>
+        <item>821736_斐济+679+FJ</item>
+        <item>821736_芬兰+358+FI</item>
+        <item>821736_佛得角+238+CV</item>
+        <item>821736_冈比亚+220+GM</item>
+        <item>821736_刚果（布）+242+CG</item>
+        <item>821736_刚果（金）+243+CD</item>
+        <item>821736_哥伦比亚+57+CO</item>
+        <item>821736_哥斯达黎加+506+CR</item>
+        <item>821736_格林纳达+1473+GD</item>
+        <item>821736_格鲁吉亚+995+GE</item>
+        <item>821736_根西岛+441481+GG</item>
+        <item>821736_古巴+53+CU</item>
+        <item>821736_瓜德罗普+590+GP</item>
+        <item>821736_关岛+1671+GU</item>
+        <item>821736_圭亚那+592+GY</item>
+        <item>821736_哈萨克斯坦+7+KZ</item>
+        <item>821736_海地+509+HT</item>
+        <item>821736_韩国+82+KR</item>
+        <item>821736_荷兰+31+NL</item>
+        <item>821736_荷属加勒比区+599+BQ</item>
+        <item>821736_荷属圣马丁+721+SX</item>
+        <item>821736_黑山+382+ME</item>
+        <item>821736_洪都拉斯+504+HN</item>
+        <item>821736_基里巴斯+686+KI</item>
+        <item>821736_吉布提+253+DJ</item>
+        <item>821736_吉尔吉斯斯坦+996+KG</item>
+        <item>821736_几内亚+224+GN</item>
+        <item>821736_几内亚比绍+245+GW</item>
+        <item>821736_加拿大+1+CA</item>
+        <item>821736_加纳+233+GH</item>
+        <item>821736_加纳利群岛+34+IC</item>
+        <item>821736_加蓬+241+GA</item>
+        <item>821736_柬埔寨+855+KH</item>
+        <item>821736_捷克+420+CZ</item>
+        <item>821736_津巴布韦+263+ZW</item>
+        <item>821736_喀麦隆+237+CM</item>
+        <item>821736_卡塔尔+974+QA</item>
+        <item>821736_开曼群岛+1345+KY</item>
+        <item>821736_科科斯（基林）群岛+61891+CC</item>
+        <item>821736_科摩罗+269+KM</item>
+        <item>821736_科特迪瓦+225+CI</item>
+        <item>821736_科威特+965+KW</item>
+        <item>821736_克罗地亚+385+HR</item>
+        <item>821736_肯尼亚+254+KE</item>
+        <item>821736_库克群岛+682+CK</item>
+        <item>821736_库拉索+5999+AN</item>
+        <item>821736_拉脱维亚+371+LV</item>
+        <item>821736_莱索托+266+LS</item>
+        <item>821736_老挝+856+LA</item>
+        <item>821736_黎巴嫩+961+LB</item>
+        <item>821736_立陶宛+370+LT</item>
+        <item>821736_利比里亚+231+LR</item>
+        <item>821736_利比亚+218+LY</item>
+        <item>821736_列支敦士登+423+LI</item>
+        <item>821736_留尼汪+262+RE</item>
+        <item>821736_卢森堡+352+LU</item>
+        <item>821736_卢旺达+250+RW</item>
+        <item>821736_罗马尼亚+40+RO</item>
+        <item>821736_马达加斯加+261+MG</item>
+        <item>821736_马恩岛+441624+IM</item>
+        <item>821736_马尔代夫+960+MV</item>
+        <item>821736_马耳他+356+MT</item>
+        <item>821736_马拉维+265+MW</item>
+        <item>821736_马来西亚+60+MY</item>
+        <item>821736_马里+223+ML</item>
+        <item>821736_马绍尔群岛+692+MH</item>
+        <item>821736_马提尼克+596+MQ</item>
+        <item>821736_毛里求斯+230+MU</item>
+        <item>821736_毛里塔尼亚+222+MR</item>
+        <item>821736_美国+1+US</item>
+        <item>821736_美属萨摩亚+1684+AS</item>
+        <item>821736_美属维尔京群岛+1340+VI</item>
+        <item>821736_蒙古+976+MN</item>
+        <item>821736_蒙特塞拉特+1664+MS</item>
+        <item>821736_孟加拉国+880+BD</item>
+        <item>821736_秘鲁+51+PE</item>
+        <item>821736_密克罗尼西亚+691+FM</item>
+        <item>821736_缅甸+95+MM</item>
+        <item>821736_摩尔多瓦+373+MD</item>
+        <item>821736_摩洛哥+212+MA</item>
+        <item>821736_摩纳哥+377+MC</item>
+        <item>821736_莫桑比克+258+MZ</item>
+        <item>821736_墨西哥+52+MX</item>
+        <item>821736_纳米比亚+264+NA</item>
+        <item>821736_南非+27+ZA</item>
+        <item>821736_南苏丹+211+SS</item>
+        <item>821736_瑙鲁+674+NR</item>
+        <item>821736_尼泊尔+977+NP</item>
+        <item>821736_尼加拉瓜+505+NI</item>
+        <item>821736_尼日利亚+234+NG</item>
+        <item>821736_纽埃+683+NU</item>
+        <item>821736_挪威+47+NO</item>
+        <item>821736_诺福克岛+6723+NF</item>
+        <item>821736_帕劳+680+PW</item>
+        <item>821736_皮特凯恩群岛+649+PN</item>
+        <item>821736_葡萄牙+351+PT</item>
+        <item>821736_日本+81+JP</item>
+        <item>821736_瑞典+46+SE</item>
+        <item>821736_瑞士+41+CH</item>
+        <item>821736_萨尔瓦多+503+SV</item>
+        <item>821736_萨摩亚+685+WS</item>
+        <item>821736_塞尔维亚+381+RS</item>
+        <item>821736_塞拉利昂+232+SL</item>
+        <item>821736_塞内加尔+221+SN</item>
+        <item>821736_塞浦路斯+357+CY</item>
+        <item>821736_塞舌尔+248+SC</item>
+        <item>821736_沙特阿拉伯+966+SA</item>
+        <item>821736_圣巴泰勒米+590+BL</item>
+        <item>821736_圣诞岛+672+CX</item>
+        <item>821736_圣多美和普林西比+239+ST</item>
+        <item>821736_圣赫勒拿+290+SH</item>
+        <item>821736_圣基茨和尼维斯+1869+KN</item>
+        <item>821736_圣卢西亚+1758+LC</item>
+        <item>821736_圣马力诺+378+SM</item>
+        <item>821736_圣皮埃尔和密克隆群岛+508+PM</item>
+        <item>821736_圣文森特和格林纳丁斯+1784+VC</item>
+        <item>821736_斯里兰卡+94+LK</item>
+        <item>821736_斯洛伐克+421+SK</item>
+        <item>821736_斯洛文尼亚+386+SI</item>
+        <item>821736_斯瓦尔巴和扬马延+47+SJ</item>
+        <item>821736_斯威士兰+268+SZ</item>
+        <item>821736_苏丹+249+SD</item>
+        <item>821736_苏里南+597+SR</item>
+        <item>821736_所罗门群岛+677+SB</item>
+        <item>821736_索马里+252+SO</item>
+        <item>821736_塔吉克斯坦+992+TJ</item>
+        <item>821736_台北+886+TW</item>
+        <item>821736_泰国+66+TH</item>
+        <item>821736_坦桑尼亚+255+TZ</item>
+        <item>821736_汤加+676+TO</item>
+        <item>821736_特克斯与凯科斯群岛+1649+TC</item>
+        <item>821736_特立尼达和多巴哥+1868+TT</item>
+        <item>821736_突尼斯+216+TN</item>
+        <item>821736_图瓦卢+688+TV</item>
+        <item>821736_土耳其+90+TR</item>
+        <item>821736_土库曼斯坦+993+TM</item>
+        <item>821736_托克劳+690+TK</item>
+        <item>821736_瓦利斯和富图纳+681+WF</item>
+        <item>821736_瓦努阿图+678+VU</item>
+        <item>821736_危地马拉+502+GT</item>
+        <item>821736_委内瑞拉+58+VE</item>
+        <item>821736_文莱+673+BN</item>
+        <item>821736_乌干达+256+UG</item>
+        <item>821736_乌克兰+380+UA</item>
+        <item>821736_乌拉圭+598+UY</item>
+        <item>821736_乌兹别克斯坦+998+UZ</item>
+        <item>821736_西班牙+34+ES</item>
+        <item>821736_希腊+30+GR</item>
+        <item>821736_香港（中国）+852+HK</item>
+        <item>821736_新加坡+65+SG</item>
+        <item>821736_新喀里多尼亚+687+NC</item>
+        <item>821736_新西兰+64+NZ</item>
+        <item>821736_匈牙利+36+HU</item>
+        <item>821736_叙利亚+963+SY</item>
+        <item>821736_牙买加+1876+JM</item>
+        <item>821736_亚美尼亚+374+AM</item>
+        <item>821736_也门+967+YE</item>
+        <item>821736_伊拉克+964+IQ</item>
+        <item>821736_伊朗+98+IR</item>
+        <item>821736_以色列+972+IL</item>
+        <item>821736_意大利+39+IT</item>
+        <item>821736_印度+91+IN</item>
+        <item>821736_印度尼西亚+62+ID</item>
+        <item>821736_英国+44+UK</item>
+        <item>821736_英属维尔京群岛+1284+VG</item>
+        <item>821736_约旦+962+JO</item>
+        <item>821736_越南+84+VN</item>
+        <item>821736_赞比亚+260+ZM</item>
+        <item>821736_泽西岛+441534+JE</item>
+        <item>821736_乍得+235+TD</item>
+        <item>821736_智利+56+CL</item>
+        <item>821736_中非共和国+236+CF</item>
+        <item>821736_中国+86+CN</item>
+    </string-array>
+    <string-array name="default_message_send_way">
+        <item>114940_@string/automatic</item>
+        <item>114940_@string/always_send_by_sms</item>
+        <item>114940_@string/always_send_by_rcs</item>
+    </string-array>
+    <string-array name="dial_reply_messages_exp">
+        <item>"77449_Sorry, I can't answer the phone now."</item>
+        <item>77449_Can I call you back later?</item>
+        <item>"77449_Can't talk now. Can you call me later?"</item>
+        <item>"77449_I'll be there in a moment."</item>
+    </string-array>
+    <string-array name="empty_subject_strings">
+        <item>128661_nosubject</item>
+        <item>128661_nosubject</item>
+    </string-array>
+    <string-array name="image_compression">
+        <item>114942_@string/always_ask</item>
+        <item>114942_@string/original_image</item>
+        <item>114942_@string/high</item>
+        <item>114942_@string/medium</item>
+        <item>114942_@string/low</item>
+    </string-array>
+    <string-array name="prefEntries_mms_size">
+        <item>68711_50 KB</item>
+        <item>68711_100 KB</item>
+        <item>68711_150 KB</item>
+        <item>68711_200 KB</item>
+        <item>68711_300 KB</item>
+    </string-array>
+    <string-array name="prefEntries_mms_validity">
+        <item>13133_2 Days</item>
+        <item>13133_3 Days</item>
+        <item>13133_Maximum</item>
+    </string-array>
+    <string-array name="prefEntries_set_sms_input_mode">
+        <item>90831_GSM Alphabet System</item>
+        <item>90831_Unicode</item>
+        <item>90831_Auto</item>
+    </string-array>
+    <string-array name="prefEntries_sms_validity">
+        <item>13129_Not Set</item>
+        <item>13129_1 Hour</item>
+        <item>13129_6 Hours</item>
+        <item>13129_12 Hours</item>
+        <item>13129_1 Day</item>
+        <item>13129_Maximum</item>
+    </string-array>
+    <string-array name="prefValues_mms_size">
+        <item>46432_50</item>
+        <item>46432_100</item>
+        <item>46432_150</item>
+        <item>46432_200</item>
+        <item>46432_300</item>
+    </string-array>
+    <string-array name="prefValues_mms_validity">
+        <item>13134_2</item>
+        <item>13134_3</item>
+        <item>13134_7</item>
+    </string-array>
+    <string-array name="prefValues_sms_validity">
+        <item>13130_-1</item>
+        <item>13130_11</item>
+        <item>13130_71</item>
+        <item>13130_143</item>
+        <item>13130_167</item>
+        <item>13130_255</item>
+    </string-array>
+    <string-array name="send_message_type">
+        <item>114944_@string/seamless</item>
+        <item>114944_@string/integrated</item>
+    </string-array>
+    <string-array name="video_compression">
+        <item>114941_@string/always_ask</item>
+        <item>114941_@string/original</item>
+        <item>114941_@string/compression_video</item>
+    </string-array>
+</resources>

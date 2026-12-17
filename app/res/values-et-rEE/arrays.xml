@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="compose_add_contact">
+        <item>Tekst</item>
+        <item>VCard</item>
+    </string-array>
+    <string-array name="dial_reply_messages_exp">
+        <item>Vabandust, ma ei saa praegu telefonile vastata.</item>
+        <item>Kas ma võin hiljem tagasi hel.?</item>
+        <item>Olen hõivatud. Kas saad mulle hilj. hel.?</item>
+        <item>Ma olen kohe varsti seal</item>
+    </string-array>
+    <string-array name="prefEntries_mms_size">
+        <item>50 kB</item>
+        <item>100 kB</item>
+        <item>150 kB</item>
+        <item>200 kB</item>
+        <item>300 kB</item>
+    </string-array>
+    <string-array name="prefEntries_mms_validity">
+        <item>2 päeva</item>
+        <item>3 päeva</item>
+        <item>Maksimaalne</item>
+    </string-array>
+    <string-array name="prefEntries_set_sms_input_mode">
+        <item>GSM-i tähestiku süsteem</item>
+        <item>Unicode</item>
+        <item>Automaatne</item>
+    </string-array>
+    <string-array name="prefEntries_sms_validity">
+        <item>Pole määratud</item>
+        <item>1 tund</item>
+        <item>6 tundi</item>
+        <item>12 tundi</item>
+        <item>1 päev</item>
+        <item>Maksimaalne</item>
+    </string-array>
+    <string-array name="prefValues_mms_size">
+        <item>50</item>
+        <item>100</item>
+        <item>150</item>
+        <item>200</item>
+        <item>300</item>
+    </string-array>
+    <string-array name="prefValues_mms_validity">
+        <item>2</item>
+        <item>3</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="prefValues_sms_validity">
+        <item>–1</item>
+        <item>11</item>
+        <item>71</item>
+        <item>143</item>
+        <item>167</item>
+        <item>255</item>
+    </string-array>
+</resources>

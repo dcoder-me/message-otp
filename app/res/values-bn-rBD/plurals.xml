@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d টি আইটেম, %2$s</item>
+        <item quantity="other">%1$d টি আইটেম, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d সংযুক্তি সংরক্ষণ করতে ব্যর্থ হয়েছে</item>
+        <item quantity="other">%d সংযুক্তি সংরক্ষণ করতে ব্যর্থ হয়েছে</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="one">%d সেকেন্ড পর আবার চেষ্টা করুন</item>
+        <item quantity="other">%d সেকেন্ড পর আবার চেষ্টা করুন</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">%2$d-এর %1$d পেজ</item>
+        <item quantity="other">%2$d-এর %1$d পেজ</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d টি কন্ট্যাক্ট</item>
+        <item quantity="other">%1$d টি কন্ট্যাক্টস</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d দিনের মধ্যে মুছে যাবে</item>
+        <item quantity="other">%d দিনের মধ্যে মুছে যাবে</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">এই ডিভাইস থেকে %s টি বার্তা মুছে ফেলা হবে। মুছে ফেলা বার্তাগুলো ৩০ দিনের জন্য \"সম্প্রতি মুছে ফেলা\"-তে রাখা হয়।</item>
+        <item quantity="other">এই ডিভাইস থেকে %s টি বার্তা মুছে ফেলা হবে। মুছে ফেলা বার্তাগুলো ৩০ দিনের জন্য \"সম্প্রতি মুছে ফেলা\"-তে রাখা হয়।</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s টি বার্তা মুছে ফেলবেন?</item>
+        <item quantity="other">%s টি বার্তা মুছে ফেলবেন?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">এই ডিভাইস থেকে %s টি আলাপ মুছে ফেলা হবে। মুছে ফেলা আলাপগুলো ৩০ দিনের জন্য \"সম্প্রতি মুছে ফেলা\"-তে রাখা হয়।</item>
+        <item quantity="other">এই ডিভাইস থেকে %s টি আলাপ মুছে ফেলা হবে। মুছে ফেলা আলাপগুলো ৩০ দিনের জন্য \"সম্প্রতি মুছে ফেলা\"-তে রাখা হয়।</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s টি আলাপ মুছে ফেলবেন?</item>
+        <item quantity="other">%s টি আলাপ মুছে ফেলবেন?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d টি বার্তা পুনরুদ্ধার করবেন?</item>
+        <item quantity="other">%d টি বার্তা পুনরুদ্ধার করবেন?</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="one">%d জনের বেশি প্রাপক যোগ করা যায় না</item>
+        <item quantity="other">%d জনের বেশি প্রাপক যোগ করা যায় না</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s কিওয়ার্ড</item>
+        <item quantity="other">%1$s কিওয়ার্ড</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="one">সর্বোচ্চ %d জন প্রাপক যোগ করুন</item>
+        <item quantity="other">সর্বোচ্চ %d জন প্রাপক যোগ করুন</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d বার্তা ব্লক করা হয়েছে</item>
+        <item quantity="other">%1$d বার্তা ব্লক করা হয়েছে</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s অপঠিত]</item>
+        <item quantity="other">[%1$s অপঠিত]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d টি চ্যাট</item>
+        <item quantity="other">%d টি চ্যাট</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d টি বার্তা</item>
+        <item quantity="other">%d টি বার্তা</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$dটি সেবার চ্যাটবট পাওয়া গেছে</item>
+        <item quantity="other">%1$dটি সেবার চ্যাটবট পাওয়া গেছে</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d টি আলাপ পুনরুদ্ধার করবেন?</item>
+        <item quantity="other">%d টি আলাপ পুনরুদ্ধার করবেন?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d নতুন নোটিফিকেশন</item>
+        <item quantity="other">%d নতুন নোটিফিকেশন</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">এই ডিভাইস থেকে %s টি আলাপ স্থায়ীভাবে মুছে ফেলা হবে।</item>
+        <item quantity="other">এই ডিভাইস থেকে %s টি আলাপ স্থায়ীভাবে মুছে ফেলা হবে।</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">এই ডিভাইস থেকে %sটি বার্তা স্থায়ীভাবে মুছে ফেলা হবে।</item>
+        <item quantity="other">এই ডিভাইস থেকে %s টি ভয়েস বার্তা স্থায়ীভাবে মুছে ফেলা হবে।</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d টি মেসেজ]</item>
+        <item quantity="other">[%1$d টি মেসেজ]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d টি ইভেন্ট</item>
+        <item quantity="other">%d টি ইভেন্ট</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%dটি কন্ট্যাক্টস</item>
+        <item quantity="other">%dটি কন্ট্যাক্টস</item>
+    </plurals>
+</resources>

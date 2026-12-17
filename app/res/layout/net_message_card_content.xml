@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.mms.smartcommon.quickcard.QuickCardViewContainer android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/quick_card_foreground" android:tag="layout/net_message_card_content_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/common_margin_16" android:layout_marginEnd="@dimen/common_margin_16" android:forceDarkAllowed="false" app:lightBackground="@drawable/mms_bg_common_card"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/card_content_container" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <androidx.appcompat.widget.AppCompatTextView android:gravity="center_vertical" android:linksClickable="false" android:id="@id/message_text" android:tag="binding_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/DP_18" android:layout_marginBottom="@dimen/DP_18" android:textIsSelectable="true" android:layout_marginStart="@dimen/DP_14" android:layout_marginEnd="@dimen/DP_14" style="@style/ConversationMessage" />
+</com.oplus.mms.smartcommon.quickcard.QuickCardViewContainer>

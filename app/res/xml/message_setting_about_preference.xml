@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/about_message" android:key="pref_key_about"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_user_protocol_category" app:isFirstCategory="true" app:top_margin_type="small">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/statement_title_bar_user_protocol" android:key="pref_key_user_protocol" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/privacy_policy" android:key="pref_key_secret_policy" android:defaultValue="true" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_revoke_policy_category">
+        <com.coui.appcompat.preference.COUIJumpPreference android:key="pref_key_revoke_policy_jump" app:coui_jump_mark="@null" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <androidx.preference.Preference android:layout="@layout/oplus_preference_bottom" android:selectable="false" />
+</PreferenceScreen>

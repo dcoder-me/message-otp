@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d ਆਈਟਮ, %2$s</item>
+        <item quantity="other">%1$d ਆਈਟਮਾਂ, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d ਅਨੁਲੱਗ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰਨ ਵਿੱਚ ਅਸਫਲ</item>
+        <item quantity="other">%d ਅਨੁਲੱਗ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰਨ ਵਿੱਚ ਅਸਫਲ</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">%2$d ਦਾ %1$d ਪੰਨਾ</item>
+        <item quantity="other">%2$d ਦਾ %1$d ਪੰਨਾ</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d ਸੰਪਰਕ</item>
+        <item quantity="other">%1$d ਸੰਪਰਕ</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d ਦਿਨ ਵਿਚਲੇ ਮਿਟਾਏ ਜਾ ਰਹੇ ਹਨ</item>
+        <item quantity="other">%d ਦਿਨਾਂ ਵਿਚਲੇ ਮਿਟਾਏ ਜਾ ਰਹੇ ਹਨ</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">ਇਸ ਡਿਵਾਈਸ ਤੋਂ %s ਸੁਨੇਹਾ ਮਿਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ। ਮਿਟਾਈਆਂ ਗਈਆਂ ਸੁਨੇਹੇ ਨੂੰ 30 ਦਿਨਾਂ ਲਈ \"ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਏ ਗਏ\" ਵਿੱਚ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ।</item>
+        <item quantity="other">ਇਸ ਡਿਵਾਈਸ ਤੋਂ %s ਸੁਨੇਹੇ ਮਿਟਾ ਦਿੱਤੀਆਂ ਜਾਣਗੀਆਂ। ਮਿਟਾਈਆਂ ਗਈਆਂ ਸੁਨੇਹੇ ਨੂੰ 30 ਦਿਨਾਂ ਲਈ \"ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਏ ਗਏ\" ਵਿੱਚ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ।</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">ਸੁਨੇਹਾ %s ਮਿਟਾਓ?</item>
+        <item quantity="other">%s ਸੁਨੇਹੇ ਮਿਟਾਓ?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s ਗੱਲਬਾਤ ਨੂੰ ਇਸ ਡਿਵਾਈਸ ਤੋਂ ਮਿਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ। ਮਿਟਾਈਆਂ ਗਈਆਂ ਗੱਲਾਂਬਾਤਾਂ ਨੂੰ 30 ਦਿਨਾਂ ਲਈ \"ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਏ ਗਏ\" ਵਿੱਚ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ।</item>
+        <item quantity="other">%s ਗੱਲਾਂਬਾਤਾਂ ਨੂੰ ਇਸ ਡਿਵਾਈਸ ਤੋਂ ਮਿਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ। ਮਿਟਾਈਆਂ ਗਈਆਂ ਗੱਲਾਂਬਾਤਾਂ ਨੂੰ 30 ਦਿਨਾਂ ਲਈ \"ਹਾਲ ਹੀ ਵਿੱਚ ਮਿਟਾਏ ਗਏ\" ਵਿੱਚ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ।</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">ਕੀ %s ਚਰਚਾ ਨੂੰ ਮਿਟਾਉਣਾ ਹੈ?</item>
+        <item quantity="other">ਕੀ %s ਚਰਚਾਵਾਂ ਨੂੰ ਮਿਟਾਉਣਾ ਹੈ?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">ਕੀ %d ਸੁਨੇਹਾ ਮੁੜ ਹਾਸਿਲ ਕਰਨਾ ਹੈ?</item>
+        <item quantity="other">ਕੀ %d ਸੁਨੇਹੇ ਮੁੜ ਹਾਸਿਲ ਕਰਨੇ ਹਨ?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s ਕੀਵਰਡ</item>
+        <item quantity="other">%1$s ਕੀਵਰਡ</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d ਸੁਨੇਹਾ ਬਲੌਕ ਕੀਤਾ</item>
+        <item quantity="other">%1$d ਸੁਨੇਹੇ ਬਲੌਕ ਕੀਤੇ</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s ਨਾ ਪੜ੍ਹੇ]</item>
+        <item quantity="other">[%1$s ਨਾ ਪੜ੍ਹੇ]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d ਚੈਟ</item>
+        <item quantity="other">%d ਚੈਟ</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d ਸੁਨੇਹਾ</item>
+        <item quantity="other">%d ਸੁਨੇਹੇ</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d ਸੇਵਾ ਚੈਟਬੋਟ ਲੱਭਿਆ</item>
+        <item quantity="other">%1$d ਸੇਵਾ ਚੈਟਬੋਟਾਂ ਲੱਭਿਆਂ</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">ਕੀ %d ਵਾਰਤਾਲਾਪ ਬਹਾਲ ਕਰਨਾ ਹੈ?</item>
+        <item quantity="other">ਕੀ %d ਚਰਚਾਵਾਂ ਮੁੜ ਹਾਸਿਲ ਕਰਨੀਆਂ ਹਨ?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d ਨਵੀਂ ਸੂਚਨਾ</item>
+        <item quantity="other">%d ਨਵੀਂਆਂ ਸੂਚਨਾਵਾਂ</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">"ਇਸ ਡਿਵਾਈਸ ਤੋਂ %s ਗੱਲਬਾਤ ਸਥਾਈ ਤੌਰ 'ਤੇ ਮਿਟਾ ਦਿੱਤੀ ਜਾਵੇਗੀ।"</item>
+        <item quantity="other">"ਇਸ ਡਿਵਾਈਸ ਤੋਂ %s ਗੱਲਾਂਬਾਤਾਂ ਸਥਾਈ ਤੌਰ 'ਤੇ ਮਿਟਾ ਦਿੱਤੀਆਂ ਜਾਣਗੀਆਂ।"</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">"ਇਸ ਡਿਵਾਈਸ ਤੋਂ %s ਸੰਦੇਸ਼ ਸਥਾਈ ਤੌਰ 'ਤੇ ਮਿਟਾ ਦਿੱਤੇ ਜਾਣਗੇ।"</item>
+        <item quantity="other">"ਇਸ ਡਿਵਾਈਸ ਤੋਂ %s ਸੁਨੇਹਾ ਸਥਾਈ ਤੌਰ 'ਤੇ ਮਿਟਾ ਦਿੱਤੇ ਜਾਣਗੇ।"</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d ਸੁਨੇਹਾ]</item>
+        <item quantity="other">[%1$d ਸੁਨੇਹੇ]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d ਇਵੈਂਟ</item>
+        <item quantity="other">%d ਇਵੈਂਟਾਂ</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d ਸੰਪਰਕ</item>
+        <item quantity="other">%d ਸੰਪਰਕ</item>
+    </plurals>
+</resources>

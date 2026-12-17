@@ -1,0 +1,66 @@
+.class public Lcom/ted/oj;
+.super Lcom/ted/of;
+.source "TedSdk"
+
+
+# static fields
+.field protected static final a:Ljava/util/regex/Pattern;
+
+.field private static b:Ljava/lang/String;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    const-string v0, "cadaf32b03804ef1cc2ba4545b268f9288db05407b82469f2c9954d5fd931ddb27321830625cb5bbd1b5547a8a777f429314b41718318c972cef621a087e2bb41ec2baab4c91a8056454b97463087621db00863957737778241716bfdb240a843e6870a8bbb111bd88db05407b82469f2c9954d5fd931ddb27321830625cb5bbd1b5547a8a777f42d4ddf164640ad6b17478da912fbe50c67a67b1f832a1e84584792d970c752ddfc51309755bd64b8f2377cc94282f4d7d2252a3ffcbfdf6631e47ec862f0f39e66cbe8cde2efdd9111a93e6e290b7c8a0c5a43c1d60002664fa8c5c6a5b911d5f449e800f849c40e4e0fe6d31046bc5995e50d97b0326451423fc7cef94f1226057790935a188d18c7e9a77b0f38394f1bc8bdbdf26a172f95e50d97b03264514b7a1cd71eab96e7be24c45db843bcd86e335cd4068163ad5d4f3b7abf4439bc038c122cea62463049d3f32fc7859b525b0e9bfdd45a06c53fad5945485d1d9333421dd2befd1096fb31f95f8c8f5ce1d2c9954d5fd931ddb27321830625cb5bb55f311b42a209363c8fe35cf3efda55a9ec257b6e36ba82c4a3896d2ce7de737df946b0209a22961ce0e1d0f9a4f6cb3bc4f6db9276df7563138f63e0f504dea80e4fdcb91cb3e63ec9d8a35dd51ff083d53009328896e61628ad1e1b84699dff61918633da709a22a9119bc7115f973bc8bdbdf26a172f96af162dfffa81051e87e3b8af9db976d23958b5432f4cfdfd18db7df606de7de4336b7ed483e737fd57cecc03b950ed5ed70455742fb934b81a55c29c38c472b3fa75960da9f3acdd90d2433cdd2f5cbfc0836e1547bd798e87e3b8af9db976d23958b5432f4cfdfd18db7df606de7de8a76b28b7ab1f3750cf5d40eb6c88096a5f1ff223ca017f89302acb68dc1ad5aa9bceb8a47520a1dbb10c1c1e6d13a390de00e6495f1b39f00a14622c6383e40cb5362ebfa719e1caf6b3ff56aef435e140d26e925f19668620b5a85619b2813d9a664d9b6b41fab9bdd528cb4845790a2c71990a54049bf5752b75b5cd2fe4471aeb2db180fb87ddd75f13ed5acf9da97adef790aeb77ec097c756fbd1d41c5f6e0aecfe3536bc38d6818ce6dc8aebbf15b761c2f33c65e010dfc9899238a513e91fd82cd3e9c86b5dfcd2a5577a88ff6921ce74991866f22bf33317a439ff8d6d6551c170e365ae48ae4f62d3746e6335339998e0c3f6719d6530856d6cd24fc90a11cd8add9d1c12c40c038a92f0f010dfc9899238a513e91fd82cd3e9c86b5dfcd2a5577a88f5ff6d6721549753797d58af3d26b593544de0bb84677d740aef13f948e9df76a5703c3fbafa44dfdd7c7655fe8ed52bf2b2fb20106eea4ba700d3556819b9aba6cbe8cde2efdd9111a93e6e290b7c8a0c5a43c1d60002664fa8c5c6a5b911d5f449e800f849c40e4e0fe6d31046bc5995e50d97b0326451423fc7cef94f1226057790935a188d18c7e9a77b0f38394f1bc8bdbdf26a172f95e50d97b03264514b7a1cd71eab96e7be24c45db843bcd86e335cd4068163ad5d4f3b7abf4439bc038c122cea62463049d3f32fc7859b525b0e9bfdd45a06c53fad5945485d1d9333421dd2befd1096fb31f95f8c8f5ce1d2c9954d5fd931ddb27321830625cb5bb55f311b42a209363c8fe35cf3efda55a9ec257b6e36ba82c4a3896d2ce7de737df946b0209a22961ce0e1d0f9a4f6cb3bc4f6db9276df7563138f63e0f504dea80e4fdcb91cb3e63ec9d8a35dd51ff083d53009328896e61628ad1e1b84699dff61918633da709a22a9119bc7115f973bc8bdbdf26a172f96af162dfffa81051e87e3b8af9db976d23958b5432f4cfdfd18db7df606de7de4336b7ed483e737fd57cecc03b950ed5ed70455742fb934b81a55c29c38c472b3fa75960da9f3acdd90d2433cdd2f5cbfc0836e1547bd798e87e3b8af9db976d23958b5432f4cfdfd18db7df606de7de8a76b28b7ab1f3750cf5d40eb6c88096a5f1ff223ca017f89302acb68dc1ad5aa9bceb8a47520a1dbb10c1c1e6d13a390de00e6495f1b39f00a14622c6383e40cb5362ebfa719e1caf6b3ff56aef435e140d26e925f19668620b5a85619b2813d9a664d9b6b41fab9bdd528cb4845790a2c71990a54049bf5752b75b5cd2fe4471aeb2db180fb87d65bcd43abdd72dc9"
+
+    .line 2
+    .line 3
+    sget-object v1, Lcom/ted/android/contacts/common/DataBus;->FILE_MASK:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    invoke-static {v0, v1}, Lcom/ted/im;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    sput-object v0, Lcom/ted/oj;->a:Ljava/util/regex/Pattern;
+
+    .line 14
+    .line 15
+    const-string v0, ""
+
+    .line 16
+    .line 17
+    sput-object v0, Lcom/ted/oj;->b:Ljava/lang/String;
+
+    .line 18
+    .line 19
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/ted/of;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method

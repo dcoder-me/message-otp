@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/smart_pref_title_network_message_service_new" android:key="pref_key_smart_root"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory app:isFirstCategory="true">
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/smart_pref_title_network_message_service_new" android:key="pref_key_network_message_service" android:summary="@string/smart_pref_summary_network_message_service_summary_new" android:defaultValue="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_receive_service_number_category" app:isPreferenceVisible="false">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/smart_pref_title_select_activation_number_new" android:key="pref_key_network_message_active_number" android:summary="@string/smart_not_insert_sim" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/shop_blacklist_activity_title" android:key="pref_shop_blacklist_jump" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_about_network_message_category">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/smart_pref_title_network_message_about" android:key="pref_key_about_network_message_jump" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</PreferenceScreen>

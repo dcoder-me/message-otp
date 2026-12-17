@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Жарамсыз контакті</item>
+        <item quantity="other">Жарамсыз контактілер</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Бір тіркеме жіберуге дайын</item>
+        <item quantity="other">%d тіркеме жіберуге дайын</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d тіркемені сақтау мүмкін болмады</item>
+        <item quantity="other">%d тіркемені сақтау мүмкін болмады</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d жаңа хабарландыру</item>
+        <item quantity="other">%d жаңа хабарландыру</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Жаңа хабар</item>
+        <item quantity="other">%d жаңа хабар</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d мин.</item>
+        <item quantity="other">%d мин.</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d контакт</item>
+        <item quantity="other">%d контакт</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d қатысушы</item>
+        <item quantity="other">%d қатысушы</item>
+    </plurals>
+</resources>

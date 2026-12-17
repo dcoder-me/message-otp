@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Vigane kontakt</item>
+        <item quantity="other">Vigased kontaktid</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Üks manus on saatmiseks valmis</item>
+        <item quantity="other">%d manust on saatmiseks valmis</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d üksus, %2$s</item>
+        <item quantity="other">%1$d üksust, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d manuse salvestamise nurjus</item>
+        <item quantity="other">%d manuse salvestamise nurjus</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Leht %1$d/%2$d</item>
+        <item quantity="other">Leht %1$d/%2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">Teenuse %1$d kontakt</item>
+        <item quantity="other">Teenuse %1$d kontaktid</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Kustutatakse %d päeva pärast</item>
+        <item quantity="other">Kustutatakse %d päeva pärast</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">Sellest seadmest kustutatakse %s sõnum. Kustutatud sõnumeid hoitakse 30 päeva kaustas Hiljuti kustutatud.</item>
+        <item quantity="other">Sellest seadmest kustutatakse %s sõnumit. Kustutatud sõnumeid hoitakse 30 päeva kaustas Hiljuti kustutatud.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">kas kustutada %s sõnum?</item>
+        <item quantity="other">Kas kustutada %s sõnumit?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">Sellest seadmest kustutatakse %s vestlus. Kustutatud vestlusi hoitakse 30 päeva kaustas Hiljuti kustutatud.</item>
+        <item quantity="other">Sellest seadmest kustutatakse %s vestlust. Kustutatud vestlusi hoitakse 30 päeva kaustas Hiljuti kustutatud.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Kustutan %s vestluse?</item>
+        <item quantity="other">Kustutan %s vestlust?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Kas taastada %d sõnum?</item>
+        <item quantity="other">Kas taastada %d sõnumit?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s märksõna</item>
+        <item quantity="other">%1$s märksõna</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d sõnum blokeeritud</item>
+        <item quantity="other">%1$d sõnumit blokeeritud</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s lugemata]</item>
+        <item quantity="other">[%1$s lugemata]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Uus sõnum</item>
+        <item quantity="other">%d uut sõnumit</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d minut</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d vestlus</item>
+        <item quantity="other">%d vestlust</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d sõnum</item>
+        <item quantity="other">%d sõnumit</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">Leiti %1$d teenuse juturobot</item>
+        <item quantity="other">Leiti %1$d teenuse juturobotit</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Kas taastada %d vestlus?</item>
+        <item quantity="other">Kas taastada %d vestlust?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d uus teavitus</item>
+        <item quantity="other">%d uut teavitust</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">Sellest seadmest kustutatakse jäädavalt %s vestlus.</item>
+        <item quantity="other">Sellest seadmest kustutatakse jäädavalt %s vestlust.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s sõnum kustutatakse sellest seadmest jäädavalt.</item>
+        <item quantity="other">%s sõnumit kustutatakse sellest seadmest jäädavalt.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d sõnum]</item>
+        <item quantity="other">[%1$d sõnumit]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d sündmus</item>
+        <item quantity="other">%d sündmust</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kontakt</item>
+        <item quantity="other">%d kontakti</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d osaleja</item>
+        <item quantity="other">%d osalejat</item>
+    </plurals>
+</resources>

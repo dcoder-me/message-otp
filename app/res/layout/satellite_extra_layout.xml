@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.chip.COUIChip android:id="@id/chip_strong_reminder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/strong_reminder" app:chipIcon="@drawable/mms_dr_strong_reminder" style="@style/ChipWithChipIconStyle" />
+    <com.oplus.mms.satellite.COUILoadingButtonChip android:id="@id/chip_location_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/location_info" app:chipIcon="@drawable/mms_dr_location_info" style="@style/ChipWithChipIconStyle" />
+    <com.coui.appcompat.chip.COUIChip android:id="@id/chip_preset_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/short_sentence" app:chipIcon="@drawable/mms_dr_strong_reminder" style="@style/ChipWithChipIconStyleDisableCheck" />
+</merge>

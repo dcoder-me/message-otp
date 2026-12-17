@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="other">連絡先が無効です</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="other">%d個の添付ファイルを送信する準備ができました</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="other">%1$d 個の項目、%2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="other">%d 個の添付ファイルを保存できませんでした</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="other">%d 秒後にもう一度お試しください</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="other">%1$d / %2$d ページ</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="other">%1$d 件の連絡先</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="other">%d 日後に削除</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="other">%s 件のメッセージがこの端末から削除されます。削除されたメッセージは「最近削除した項目」に 30 日間保存されます。</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="other">%s 件のメッセージを削除しますか？</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="other">%s 件の会話がこの端末から削除されます。削除された会話は「最近削除した項目」に 30 日間保存されます。</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="other">%s 件の会話を削除しますか？</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="other">%d 件のメッセージを復元しますか？</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="other">追加できる受信者は最大 %d 人です</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="other">%1$s個のキーワード</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="other">最大 %d 人の受信者を追加できます</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d 件の新しい通知</item>
+        <item quantity="other">%d 件の新しい通知</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="other">%1$d通のメッセージがブロックされました</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="other">[%1$s通未読]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="other">%d件の新しいメッセージ</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="other">%d 分</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="other">%d 件のチャット</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="other">%d 件のメッセージ</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="other">%1$d 個のサービスチャットボットが見つかりました</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="other">%d 件の会話を復元しますか？</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="other">%d 件の新しい通知</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="other">%s 件の会話がこの端末から完全に削除されます。</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="other">%s 件のメッセージがこの端末から完全に削除されます。</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="other">[%1$d メッセージ]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="other">%d 件のイベント</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="other">%d 件の連絡先</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="other">参加者%d人</item>
+    </plurals>
+</resources>

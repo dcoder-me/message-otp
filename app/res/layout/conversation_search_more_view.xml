@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.mms.search.ConversationSearchMoreView android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/content_left_right_distance_16" style="@style/ListItemBgSelectorStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:ellipsize="end" android:id="@id/title" android:paddingTop="@dimen/DP_15" android:paddingBottom="@dimen/DP_15" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:layout_centerVertical="true" android:layout_alignWithParentIfMissing="true" android:layout_marginEnd="20.0dp" style="@style/LargeTextStyle" />
+    <ImageView android:id="@id/search_result_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/coui_btn_next" android:layout_centerVertical="true" android:paddingEnd="@dimen/content_left_right_distance_16" android:layout_alignParentEnd="true" />
+</com.oplus.mms.search.ConversationSearchMoreView>

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Контакты не найдены</item>
+        <item quantity="few">Недопустимые контакты</item>
+        <item quantity="many">Недопустимые контакты</item>
+        <item quantity="other">Контакты не найдены</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">%d прикрепленный файл готов к отправке</item>
+        <item quantity="few">%d вложения готовы к отправке</item>
+        <item quantity="many">%d вложения готовы к отправке</item>
+        <item quantity="other">%d прикрепленного файла готовы к отправке</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d элемент, %2$s</item>
+        <item quantity="few">%1$d элемента, %2$s</item>
+        <item quantity="many">%1$d элементов, %2$s</item>
+        <item quantity="other">%1$d элемента(-ов), %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d вложение не сохранено</item>
+        <item quantity="few">%d вложения не сохранено</item>
+        <item quantity="many">%d вложения не сохранено</item>
+        <item quantity="other">%d вложения(-ий) не сохранены</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="one">Повторите попытку через %d с</item>
+        <item quantity="few">Повторите попытку через %d с</item>
+        <item quantity="many">Повторите попытку через %d с</item>
+        <item quantity="other">Повторите попытку через %d с</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Стр. %1$d из %2$d</item>
+        <item quantity="few">Стр. %1$d из %2$d</item>
+        <item quantity="many">Стр. %1$d из %2$d</item>
+        <item quantity="other">Стр. %1$d из %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d контакт</item>
+        <item quantity="few">%1$d контакта</item>
+        <item quantity="many">%1$d контактов</item>
+        <item quantity="other">%1$d контактов</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Удаление через %d день</item>
+        <item quantity="few">Удаление через %d дн.</item>
+        <item quantity="many">Удаление через %d дн.</item>
+        <item quantity="other">Удаление через %d дн.</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s сообщение будет удалено с этого устройства. Удаленные сообщения хранятся в разделе \"Недавно удаленные\" в течение 30 дней.</item>
+        <item quantity="few">%s сообщения будут удалены с этого устройства. Удаленные сообщения хранятся в разделе \"Недавно удаленные\" в течение 30 дней.</item>
+        <item quantity="many">%s сообщений будут удалены с этого устройства. Удаленные сообщения хранятся в разделе \"Недавно удаленные\" в течение 30 дней.</item>
+        <item quantity="other">%s сообщений будут удалены с этого устройства. Удаленные сообщения хранятся в разделе \"Недавно удаленные\" в течение 30 дней.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Удалить %s сообщение?</item>
+        <item quantity="few">Удалить %s сообщения?</item>
+        <item quantity="many">Удалить %s сообщений?</item>
+        <item quantity="other">Удалить %s сообщений?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s беседа будет удалена с этого устройства. Удаленные беседы хранятся в разделе \"Недавно удаленные\" в течение 30 дней.</item>
+        <item quantity="few">%s беседы будут удалены с этого устройства. Удаленные беседы хранятся в разделе \"Недавно удаленные\" в течение 30 дней.</item>
+        <item quantity="many">%s бесед будут удалены с этого устройства. Удаленные беседы хранятся в разделе \"Недавно удаленные\" в течение 30 дней.</item>
+        <item quantity="other">%s бесед будут удалены с этого устройства. Удаленные беседы хранятся в разделе \"Недавно удаленные\" в течение 30 дней.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Удалить %s беседу?</item>
+        <item quantity="few">Удалить %s беседы?</item>
+        <item quantity="many">Удалить %s бесед?</item>
+        <item quantity="other">Удалить %s бесед?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Восстановить %d сообщение?</item>
+        <item quantity="few">Восстановить %d сообщения?</item>
+        <item quantity="many">Восстановить %d сообщений?</item>
+        <item quantity="other">Восстановить %d сообщений?</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="one">Невозможно добавить более %d получателя</item>
+        <item quantity="few">Невозможно добавить более %d получателей</item>
+        <item quantity="many">Невозможно добавить более %d получателей</item>
+        <item quantity="other">Невозможно добавить более %d получателей</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s ключевое слово</item>
+        <item quantity="few">%1$s ключевых слова</item>
+        <item quantity="many">%1$s ключевых слов</item>
+        <item quantity="other">%1$s ключевых слов(а)</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="one">Добавьте только %d получателя</item>
+        <item quantity="few">Добавьте до %d получателей</item>
+        <item quantity="many">Добавьте до %d получателей</item>
+        <item quantity="other">Добавьте до %d получателей</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">%d новых уведомления</item>
+        <item quantity="many">%d новых уведомлений</item>
+        <item quantity="other">%d нового уведомления</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d сообщ. заблок.</item>
+        <item quantity="few">Заблокированы %1$d сообщения</item>
+        <item quantity="many">Заблокированы %1$d сообщений</item>
+        <item quantity="other">%1$d сообщ. заблок.</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s не прочитано]</item>
+        <item quantity="few">[%1$s не прочитаны]</item>
+        <item quantity="many">[%1$s не прочитаны]</item>
+        <item quantity="other">[%1$s не прочитано]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">%d новое сообщение</item>
+        <item quantity="few">%d новых сообщения</item>
+        <item quantity="many">%d новых сообщений</item>
+        <item quantity="other">%d нового сообщения</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d минута</item>
+        <item quantity="few">%d мин</item>
+        <item quantity="many">%d мин</item>
+        <item quantity="other">%d мин</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d чат</item>
+        <item quantity="few">%d чата</item>
+        <item quantity="many">%d чатов</item>
+        <item quantity="other">%d чатов</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d сообщение</item>
+        <item quantity="few">%d сообщения</item>
+        <item quantity="many">%d сообщений</item>
+        <item quantity="other">%d сообщений</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">Найден %1$d чат-бот сервиса</item>
+        <item quantity="few">Найдено %1$d чат-бота сервисов</item>
+        <item quantity="many">Найдено %1$d чат-ботов сервисов</item>
+        <item quantity="other">Найдено %1$d чат-бота сервисов</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Восстановить %d беседу?</item>
+        <item quantity="few">Восстановить %d беседы?</item>
+        <item quantity="many">Восстановить %d бесед?</item>
+        <item quantity="other">Восстановить %d бесед?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">Новых уведомлений: %d</item>
+        <item quantity="many">Новых уведомлений: %d</item>
+        <item quantity="other">Новых уведомлений: %d</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s беседа будет удалена с этого устройства без возможности восстановления.</item>
+        <item quantity="few">%s беседы будут удалены с этого устройства без возможности восстановления.</item>
+        <item quantity="many">%s бесед будут удалены с этого устройства без возможности восстановления.</item>
+        <item quantity="other">%s бесед будут удалены с этого устройства без возможности восстановления.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s сообщение будет удалено с этого устройства без возможности восстановления.</item>
+        <item quantity="few">%s сообщения будут удалены с этого устройства без возможности восстановления.</item>
+        <item quantity="many">%s сообщений будут удалены с этого устройства без возможности восстановления.</item>
+        <item quantity="other">%s сообщений будут удалены с этого устройства без возможности восстановления.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d сообщение]</item>
+        <item quantity="few">[%1$d сообщения]</item>
+        <item quantity="many">[%1$d сообщений]</item>
+        <item quantity="other">[%1$d сообщений]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d событие</item>
+        <item quantity="few">%d события</item>
+        <item quantity="many">%d событий</item>
+        <item quantity="other">%d событий</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d контакт</item>
+        <item quantity="few">%d контакта</item>
+        <item quantity="many">%d контактов</item>
+        <item quantity="other">%d контакта</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d участник</item>
+        <item quantity="few">%d участника</item>
+        <item quantity="many">%d участников</item>
+        <item quantity="other">%d участника</item>
+    </plurals>
+</resources>

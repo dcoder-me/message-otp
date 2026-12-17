@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.mms.business.message.ui.ConversationMessageView android:id="@id/message_item_view" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/message_metadata" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="noHideDescendants">
+        <TextView android:id="@id/message_timestamp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="4.0dp" style="@style/MessageTimeShowStyle" />
+        <TextView android:id="@id/sim_name" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/MessageTimeShowStyle" />
+        <ImageView android:id="@id/small_sim_icon_view" android:background="@android:color/transparent" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="2.0dp" style="@style/MessageTimeShowStyle" />
+    </LinearLayout>
+    <ViewStub android:id="@id/oplus_listview_scrollchoice_checkbox_stub" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout="@layout/oplus_listview_checkbox_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    <com.android.mms.ui.conversation.ConversationMessageBubbleView android:orientation="horizontal" android:id="@id/message_content_container" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:textSize="@dimen/SP_10" android:textColor="@color/mms_color_blocked_message_tag" android:id="@id/block_type_tag" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/DP_2" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/message_status_layout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/message_state_info_icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/message_state_info_icon" android:layout_marginEnd="@dimen/DP_4" />
+        <TextView android:textColor="?couiCommonSecondaryColor" android:id="@id/message_status" android:paddingTop="@dimen/DP_4" android:paddingBottom="@dimen/DP_4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/couiTextBodyXS" />
+        <ImageView android:id="@id/locked_indicator" android:visibility="gone" style="@style/LockedStyle" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="?couiCommonSecondaryColor" android:id="@id/content_truncated_prompt" android:paddingTop="@dimen/DP_8" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/mms_from_iphone_truncated_tips" android:textDirection="locale" android:textAlignment="viewStart" android:paddingStart="@dimen/DP_16" style="@style/couiTextBodyXS" />
+    <androidx.appcompat.widget.AppCompatTextView android:id="@id/warning_message_content" android:paddingBottom="@dimen/DP_12" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/warning_message" style="@style/WarningShowStyle" />
+</com.oplus.mms.business.message.ui.ConversationMessageView>

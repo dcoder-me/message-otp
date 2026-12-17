@@ -1,0 +1,48 @@
+.class public interface abstract Lcom/oplus/nearx/cloudconfig/observable/Subscriber;
+.super Ljava/lang/Object;
+.source "Disposable.kt"
+
+# interfaces
+.implements Luv/l;
+.implements Lcom/oplus/nearx/cloudconfig/observable/OnErrorSubscriber;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Luv/l<",
+        "TT;",
+        "Ljv/q;",
+        ">;",
+        "Lcom/oplus/nearx/cloudconfig/observable/OnErrorSubscriber;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0014\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\u0008f\u0018\u0000*\u0004\u0008\u0000\u0010\u00012\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00020\u00030\u00022\u00020\u0004\u00a8\u0006\u0005"
+    }
+    d2 = {
+        "Lcom/oplus/nearx/cloudconfig/observable/Subscriber;",
+        "T",
+        "Lkotlin/Function1;",
+        "Ljv/q;",
+        "Lcom/oplus/nearx/cloudconfig/observable/OnErrorSubscriber;",
+        "com.oplus.nearx.cloudconfig"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x4,
+        0x0
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+.end method

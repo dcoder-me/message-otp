@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="other">ធាតុ %1$d %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="other">បានបរាជ័យ​ក្នុងការរក្សាទុកឯកសារភ្ជាប់ %d</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="other">សូមព្យាយាមម្ដងទៀតក្នុងរយៈពេល %d វិនាទី</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="other">ទំព័រទី %1$d នៃ %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="other">ទំនាក់ទំនង %1$d</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="other">នឹងលុបក្នុងរយៈពេល %d ថ្ងៃ</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="other">សារ %s នឹងត្រូវបានលុបចេញពីឧបករណ៍នេះ។ សារដែលបានលុបត្រូវបានរក្សាទុកនៅក្នុង \"បានលុបនាពេលថ្មីៗនេះ\" រយៈពេល 30 ថ្ងៃ។</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="other">លុបសារ %s ឬ?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="other">ការសន្ទនា %s នឹងត្រូវបានលុបចេញពីឧបករណ៍នេះ។ ការសន្ទនាដែលបានលុបត្រូវបានរក្សាទុកនៅក្នុង \"បានលុបនាពេលថ្មីៗនេះ\" រយៈពេល 30 ថ្ងៃ។</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="other">លុបការសន្ទនា %s ឬ?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="other">ស្ដារសារ %d ឬ?</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="other">មិនអាចបញ្ចូលអ្នកទទួលលើសពី %d នាក់បានទេ</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="other">%1$s ពាក្យគន្លឹះ</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="other">បញ្ចូលអ្នកទទួលបានរហូតដល់ %d នាក់</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="other">បានប្លុកសារ%1$d</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="other">[%1$s មិនទាន់បានអាន]</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="other">%d នាទី</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="other">ការជជែក %d</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="other">សារ %d</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="other">បានរកឃើញបូតជជែកអំពីសេវាកម្ម %1$d</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="other">ស្ដារការសន្ទនា %d ឬ?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="other">ការជូនដំណឹងថ្មីៗ %d</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="other">ការសន្ទនា %s នឹងត្រូវបានលុបជាអចិន្ត្រៃយ៍ចេញពីឧបករណ៍នេះ។</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="other">សារ %s នឹងត្រូវបានលុបជាអចិន្ត្រៃយ៍ចេញពីឧបករណ៍នេះ។</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="other">[សារ %1$d]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="other">ព្រឹត្តិការណ៍ %d</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="other">ទំនាក់ទំនង %d</item>
+    </plurals>
+</resources>

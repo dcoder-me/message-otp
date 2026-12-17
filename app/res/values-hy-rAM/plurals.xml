@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d տարր, %2$s</item>
+        <item quantity="other">%1$d տարր, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Չհաջողվեց պահպանել %d կցորդ</item>
+        <item quantity="other">Չհաջողվեց պահպանել %d կցորդ</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Էջ %1$d՝ %2$d-ից</item>
+        <item quantity="other">Էջ %1$d՝ %2$d-ից</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d կոնտակտ</item>
+        <item quantity="other">%1$d կոնտակտ</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Ջնջվում է %d օրից</item>
+        <item quantity="other">Ջնջվում է %d օրից</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s հաղորդագրությունը կջնջվի այս սարքից: Ջնջված հաղորդագրությունները 30 օր պահվում են «Վերջերս ջնջված» պանակում։</item>
+        <item quantity="other">%s հաղորդագրություն կջնջվի այս սարքից: Ջնջված հաղորդագրությունները 30 օր պահվում են «Վերջերս ջնջված» պանակում։</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Ջնջե՞լ %s հաղորդագրություն:</item>
+        <item quantity="other">Ջնջե՞լ %s հաղորդագրություն:</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s խոսակցություն կջնջվի այս սարքից: Ջնջված խոսակցությունները 30 օր պահվում են «Վերջերս ջնջված» պանակում։</item>
+        <item quantity="other">%s խոսակցություն կջնջվի այս սարքից: Ջնջված խոսակցությունները 30 օր պահվում են «Վերջերս ջնջված» պանակում։</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Ջնջե՞լ %s խոսակցություն։</item>
+        <item quantity="other">Ջնջե՞լ %s խոսակցություն։</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Վերականգնե՞լ %d հաղորդագրություն:</item>
+        <item quantity="other">Վերականգնե՞լ %d հաղորդագրություն:</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s հիմնաբառ</item>
+        <item quantity="other">%1$s հիմնաբառ</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d հաղորդագրություն արգելափակված է</item>
+        <item quantity="other">%1$d հաղորդագրություն արգելափակված է</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s չընթերցված]</item>
+        <item quantity="other">[%1$s չընթերցված]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d զրույց</item>
+        <item quantity="other">%d զրույց</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d հաղորդագրություն</item>
+        <item quantity="other">%d հաղորդագրություն</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d սպասարկման չատբոտ է գտնվել</item>
+        <item quantity="other">%1$d սպասարկման չատբոտ է գտնվել</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Վերականգնե՞լ %d խոսակցություն։</item>
+        <item quantity="other">Վերականգնե՞լ %d խոսակցություն։</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d նոր ծանուցում</item>
+        <item quantity="other">%d նոր ծանուցում</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s խոսակցություն ընդմիշտ կջնջվի այս սարքից:</item>
+        <item quantity="other">%s խոսակցություն ընդմիշտ կջնջվի այս սարքից:</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s հաղորդագրություն ընդմիշտ կջնջվի այս սարքից:</item>
+        <item quantity="other">%s հաղորդագրություն ընդմիշտ կջնջվի այս սարքից:</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d հաղորդագրություն]</item>
+        <item quantity="other">[%1$d հաղորդագրություն]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d իրադարձություն</item>
+        <item quantity="other">%d իրադարձություն</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d կոնտակտ</item>
+        <item quantity="other">%d կոնտակտ</item>
+    </plurals>
+</resources>

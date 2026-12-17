@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/mms_dr_menu_action_read" android:id="@id/action_mark_readed" android:title="@string/mark_readed" />
+    <item android:icon="@drawable/mms_dr_menu_restore" android:id="@id/action_recover" android:title="@string/recover_message" />
+    <item android:icon="@drawable/mms_dr_menu_action_add_to_whitelist" android:id="@id/action_add_whitelist" android:title="@string/add_to_whitelist" />
+    <item android:icon="@drawable/mms_dr_menu_action_delete" android:id="@id/action_remove_message" android:title="@string/oplus_del" />
+</menu>

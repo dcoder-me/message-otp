@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="compose_add_contact">
+        <item>SMS</item>
+        <item>vCard</item>
+    </string-array>
+    <string-array name="dial_reply_messages_exp">
+        <item>Jeg kan desværre ikke tage telefonen nu.</item>
+        <item>Kan jeg ringe tilbage til dig senere?</item>
+        <item>Jeg kan ikke tale nu. Kan du ringe senere?</item>
+        <item>Jeg vil være der om et øjeblik.</item>
+    </string-array>
+    <string-array name="empty_subject_strings">
+        <item>intet emne</item>
+        <item>nosubject</item>
+    </string-array>
+    <string-array name="prefEntries_mms_size">
+        <item>50 KB</item>
+        <item>100 KB</item>
+        <item>150 KB</item>
+        <item>200 KB</item>
+        <item>300 KB</item>
+    </string-array>
+    <string-array name="prefEntries_mms_validity">
+        <item>2 dage</item>
+        <item>3 dage</item>
+        <item>Maksimum</item>
+    </string-array>
+    <string-array name="prefEntries_set_sms_input_mode">
+        <item>GSM-alfabetsystem</item>
+        <item>Unicode</item>
+        <item>Automatisk</item>
+    </string-array>
+    <string-array name="prefEntries_sms_validity">
+        <item>Ikke angivet</item>
+        <item>1 time</item>
+        <item>6 timer</item>
+        <item>12 timer</item>
+        <item>1 dag</item>
+        <item>Maksimum</item>
+    </string-array>
+    <string-array name="prefValues_mms_size">
+        <item>50</item>
+        <item>100</item>
+        <item>150</item>
+        <item>200</item>
+        <item>300</item>
+    </string-array>
+    <string-array name="prefValues_mms_validity">
+        <item>2</item>
+        <item>3</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="prefValues_sms_validity">
+        <item>-1</item>
+        <item>11</item>
+        <item>71</item>
+        <item>143</item>
+        <item>167</item>
+        <item>255</item>
+    </string-array>
+</resources>

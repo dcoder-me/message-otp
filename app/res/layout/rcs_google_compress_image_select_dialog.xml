@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RadioGroup android:orientation="vertical" android:id="@id/image_size" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.appcompat.widget.AppCompatRadioButton android:textSize="@dimen/SP_16" android:gravity="center_vertical" android:id="@id/image_size_normal" android:layout_width="match_parent" android:layout_height="40.0dp" android:text="@string/original_image" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" style="@style/RadioSingleModeStyle" />
+        <androidx.appcompat.widget.AppCompatRadioButton android:textSize="@dimen/SP_16" android:gravity="center_vertical" android:id="@id/image_size_high" android:layout_width="match_parent" android:layout_height="40.0dp" android:text="@string/high" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" style="@style/RadioSingleModeStyle" />
+        <androidx.appcompat.widget.AppCompatRadioButton android:textSize="@dimen/SP_16" android:gravity="center_vertical" android:id="@id/image_size_medium" android:layout_width="match_parent" android:layout_height="40.0dp" android:text="@string/medium" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" style="@style/RadioSingleModeStyle" />
+        <androidx.appcompat.widget.AppCompatRadioButton android:textSize="@dimen/SP_16" android:gravity="center_vertical" android:id="@id/image_size_low" android:layout_width="match_parent" android:layout_height="40.0dp" android:text="@string/low" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" style="@style/RadioSingleModeStyle" />
+    </RadioGroup>
+    <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/image_not_remind_again" android:background="@null" android:layout_width="match_parent" android:layout_height="20.0dp" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp" android:text="@string/compression_remind" android:layout_marginStart="16.0dp" />
+</LinearLayout>

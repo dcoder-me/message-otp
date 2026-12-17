@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="@dimen/DP_65" android:paddingStart="@dimen/common_margin" android:paddingEnd="@dimen/common_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.coui.appcompat.imageview.COUIRoundImageView android:id="@id/chatbot_icon" android:layout_width="@dimen/DP_36" android:layout_height="@dimen/DP_36" android:src="@drawable/rcs_ic_default_chatbot_logo" android:scaleType="centerCrop" android:layout_centerVertical="true" style="@style/ContactIconTypeStyle" />
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@dimen/DP_16" android:layout_toEndOf="@id/chatbot_icon">
+        <TextView android:textSize="@dimen/SP_12" android:ellipsize="end" android:id="@id/chatbot_description" android:paddingTop="@dimen/DP_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:layout_below="@id/chatbot_name" android:alpha="0.45" style="@style/LargeTextStyle" />
+        <com.oplus.mms.librcs.ui.widget.TextViewSnippet android:id="@id/chatbot_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" style="@style/LargeTextStyle" />
+    </RelativeLayout>
+    <View android:id="@id/bl_search_chatbot_divider_line" android:layout_width="match_parent" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/DP_16" android:layout_toEndOf="@id/chatbot_icon" style="@style/ListDividerLineStyle" />
+</RelativeLayout>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Kontak tidak valid</item>
+        <item quantity="other">Kontak tidak valid</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Satu lampiran siap dikirim</item>
+        <item quantity="other">%d lampiran siap dikirim</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d item, %2$s</item>
+        <item quantity="other">%1$d item, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Gagal menyimpan %d lampiran</item>
+        <item quantity="other">Gagal menyimpan %d lampiran</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="one">Coba lagi dalam %d detik</item>
+        <item quantity="other">Coba lagi dalam %d detik</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Halaman %1$d dari %2$d</item>
+        <item quantity="other">Halaman %1$d dari %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d kontak</item>
+        <item quantity="other">%1$d kontak</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Menghapus dalam %d hari</item>
+        <item quantity="other">Menghapus dalam %d hari</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s pesan akan dihapus dari perangkat ini. Pesan yang dihapus disimpan di \"Baru dihapus\" selama 30 hari.</item>
+        <item quantity="other">%s pesan akan dihapus dari perangkat ini. Pesan yang dihapus disimpan di \"Baru dihapus\" selama 30 hari.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Hapus %s pesan?</item>
+        <item quantity="other">Hapus %s pesan?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s percakapan akan dihapus secara permanen dari perangkat ini. Percakapan yang dihapus disimpan di \"Baru dihapus\" selama 30 hari.</item>
+        <item quantity="other">%s percakapan akan dihapus secara permanen dari perangkat ini. Percakapan yang dihapus disimpan di \"Baru dihapus\" selama 30 hari.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Hapus %s percakapan?</item>
+        <item quantity="other">Hapus %s percakapan?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Pulihkan %d pesan?</item>
+        <item quantity="other">Pulihkan %d pesan?</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="one">Maksimum %d penerima dapat ditambahkan</item>
+        <item quantity="other">Maksimum %d penerima dapat ditambahkan</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s kata kunci</item>
+        <item quantity="other">%1$s kata kunci</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="one">Tambahkan hingga %d penerima</item>
+        <item quantity="other">Tambahkan hingga %d penerima</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d notifikasi baru</item>
+        <item quantity="other">%d notifikasi baru</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d pesan diblokir</item>
+        <item quantity="other">%1$d pesan diblokir</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s belum dibaca]</item>
+        <item quantity="other">[%1$s belum dibaca]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Pesan baru</item>
+        <item quantity="other">%d pesan baru</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d mnt</item>
+        <item quantity="other">%d mnt</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d obrolan</item>
+        <item quantity="other">%d obrolan</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d pesan</item>
+        <item quantity="other">%d pesan</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d chatbot layanan ditemukan</item>
+        <item quantity="other">%1$d chatbot layanan ditemukan</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Pulihkan %d percakapan?</item>
+        <item quantity="other">Pulihkan %d percakapan?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d notifikasi baru</item>
+        <item quantity="other">%d notifikasi baru</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s percakapan akan dihapus secara permanen dari perangkat ini.</item>
+        <item quantity="other">%s percakapan akan dihapus secara permanen dari perangkat ini.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s pesan akan dihapus secara permanen dari perangkat ini.</item>
+        <item quantity="other">%s pesan akan dihapus secara permanen dari perangkat ini.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d pesan]</item>
+        <item quantity="other">[%1$d pesan]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d acara</item>
+        <item quantity="other">%d acara</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kontak</item>
+        <item quantity="other">%d kontak</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d peserta</item>
+        <item quantity="other">%d peserta</item>
+    </plurals>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.ust.rcs.mapper.ui.UstBannerView android:orientation="vertical" android:id="@id/banner_layout" android:background="@color/ust_color_window_background" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="24.0dp" android:paddingEnd="24.0dp">
+        <TextView android:textSize="12.0sp" android:textColor="@color/ust_rcs_group_category_title_color" android:id="@id/content" android:paddingTop="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <RelativeLayout android:layout_gravity="end" android:id="@id/button_panel" android:paddingTop="6.0dp" android:paddingBottom="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentEnd="true">
+            <Button android:textSize="12.0dp" android:textColor="@color/ust_rcs_group_member_edit_color" android:id="@id/negative_button" android:background="@android:color/transparent" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" android:layout_toEndOf="@id/positive_button" />
+            <Button android:textSize="12.0sp" android:textColor="@color/ust_rcs_group_member_edit_color" android:id="@id/positive_button" android:background="@android:color/transparent" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" />
+        </RelativeLayout>
+    </LinearLayout>
+    <View android:id="@id/divider" android:background="@color/ust_color_divider_line_bg_color" android:layout_width="match_parent" android:layout_height="0.33000004dp" />
+</com.oplus.ust.rcs.mapper.ui.UstBannerView>

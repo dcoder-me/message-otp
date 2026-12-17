@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Sobimatu kontakt</item>
+        <item quantity="other">Sobimatud kontaktid</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Üks manus on saatmiseks valmis</item>
+        <item quantity="other">%d manust on saatmiseks valmis</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d manust ei saanud salvestada</item>
+        <item quantity="other">%d manust ei saanud salvestada</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d uus märguanne</item>
+        <item quantity="other">%d uut märguannet</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Uus sõnum</item>
+        <item quantity="other">%d uut sõnumit</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kontakt</item>
+        <item quantity="other">%d kontakti</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d osaleja</item>
+        <item quantity="other">%d osalejat</item>
+    </plurals>
+</resources>

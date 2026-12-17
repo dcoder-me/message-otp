@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <androidx.preference.Preference android:layout="@layout/coui_pager_header_preference" android:selectable="false" android:key="key_rcs_message_function_setting_head" android:summary="@string/rcs_message_function_setting_head" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory app:isFirstCategory="true">
+        <com.coui.appcompat.preference.COUISwitchPreference android:layout="@layout/coui_preference" android:title="@string/rcs_message_5G" android:key="switch_key_rcs_message" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/receive_rcs_message_number" android:key="rcs_register_number" app:couiAssignment="@string/rcs_unselcted" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_rcs_sub_settings" app:isFirstCategory="true">
+        <com.coui.appcompat.preference.COUISwitchPreference android:layout="@layout/coui_preference" android:title="@string/fallback_sms" android:key="pref_key_rcs_message_failure_change_to_sms" android:dependency="switch_key_rcs_message" android:defaultValue="true" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/pref_key_send_read_report" android:key="share_read_status_enabled" android:dependency="switch_key_rcs_message" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/rcs_discover_chatbot_title" android:key="pref_key_rcs_find_chatbot" android:summary="@string/rcs_discover_chatbot_summary" android:dependency="switch_key_rcs_message" android:defaultValue="true" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <androidx.preference.Preference android:layout="@layout/oplus_preference_bottom" android:selectable="false" />
+</androidx.preference.PreferenceScreen>

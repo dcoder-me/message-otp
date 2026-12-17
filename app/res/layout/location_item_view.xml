@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/ListItemSelectorStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:id="@id/location_icon" android:layout_width="@dimen/contact_ic_size" android:layout_height="@dimen/contact_ic_size" android:src="@drawable/rcs_ic_location_icon" android:layout_marginStart="@dimen/DP_16" />
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/details_container" android:paddingTop="@dimen/DP_2" android:paddingBottom="@dimen/DP_2" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:paddingStart="@dimen/DP_12" android:paddingEnd="@dimen/DP_12">
+        <com.coui.appcompat.imageview.COUIRoundImageView android:id="@id/map_thumbnail_top" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/DP_90" android:layout_marginBottom="@dimen/DP_12" android:scaleType="centerCrop" android:importantForAccessibility="no" app:couiBorderRadius="8.0dp" app:couiType="round" />
+        <TextView android:textColor="?couiCommonPrimaryColor" android:ellipsize="end" android:layout_gravity="left" android:id="@id/name" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" style="@style/couiTextHeadlineXS" />
+        <TextView android:textColor="?couiCommonSecondaryColor" android:ellipsize="end" android:layout_gravity="left|center" android:id="@id/details" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/DP_2" android:singleLine="true" style="@style/couiTextBodyXS" />
+    </LinearLayout>
+</merge>

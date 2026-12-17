@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" android:key="key_toolbar_bg" />
+    <com.oplus.mms.foundation.libui.widget.LayoutPreference android:layout="@layout/list_empty_view" android:selectable="false" android:key="key_empty_view" app:isPreferenceVisible="false" />
+    <com.oplus.mms.foundation.libui.widget.LayoutPreference android:layout="@layout/rcs_chatbot_detail_header" android:selectable="false" android:key="key_header" app:isPreferenceVisible="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="key_body" app:isPreferenceVisible="false">
+        <com.coui.appcompat.preference.COUIJumpPreference android:icon="@drawable/rcs_ic_chatbot_sms" android:layout="@layout/coui_preference_small_icon" android:key="key_sms" android:summary="@string/rcs_chatbot_sms_number" app:couiIsCustomIcon="true" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:icon="@drawable/rcs_ic_chatbot_phone" android:layout="@layout/coui_preference_small_icon" android:key="key_callback_number" android:summary="@string/rcs_chatbot_callback_number" app:couiIsCustomIcon="true" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:icon="@drawable/rcs_ic_chatbot_cert_info" android:layout="@layout/coui_preference_small_icon" android:key="key_provider" android:summary="@string/rcs_chatbot_service_provider" app:couiIsCustomIcon="true" app:coui_jump_mark="@null" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:icon="@drawable/rcs_ic_chatbot_cert_info" android:layout="@layout/coui_preference_small_icon" android:key="key_cert_info" android:summary="@string/rcs_chatbot_centification_info" app:couiIsCustomIcon="true" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:icon="@drawable/rcs_ic_chatbot_cert_info" android:layout="@layout/coui_preference_small_icon" android:selectable="false" android:key="key_type_name" app:couiIsCustomIcon="true" app:coui_jump_mark="@null" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:icon="@drawable/rcs_ic_chatbot_cert_info" android:layout="@layout/coui_preference_small_icon" android:title="@string/rcs_chatbot_certification" android:key="key_certification" app:couiIsCustomIcon="true" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:icon="@drawable/rcs_ic_chatbot_email" android:layout="@layout/coui_preference_small_icon" android:selectable="false" android:key="key_email" app:couiIsCustomIcon="true" app:coui_jump_mark="@null" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:icon="@drawable/rcs_ic_chatbot_website" android:layout="@layout/coui_preference_small_icon" android:key="key_website" app:couiIsCustomIcon="true" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:icon="@drawable/rcs_ic_chatbot_location" android:layout="@layout/coui_preference_small_icon" android:selectable="false" android:key="key_location" app:couiIsCustomIcon="true" app:coui_jump_mark="@null" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <androidx.preference.Preference android:layout="@layout/oplus_preference_bottom" android:selectable="false" />
+</PreferenceScreen>

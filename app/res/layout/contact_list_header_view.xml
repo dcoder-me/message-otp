@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingTop="@dimen/DP_8" android:paddingBottom="@dimen/DP_8" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/BackgroundNullStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/header_view_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:paddingStart="@dimen/common_margin" android:paddingEnd="@dimen/common_margin" style="@style/SmallTitleStyle" />
+</RelativeLayout>

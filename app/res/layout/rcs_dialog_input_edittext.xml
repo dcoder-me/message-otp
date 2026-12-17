@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="@dimen/coui_alert_dialog_content_panel_padding_top" android:paddingBottom="@dimen/common_margin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="18.0dp" android:paddingEnd="18.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.edittext.COUIEditText android:id="@id/input_group_remark" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:maxLength="25" app:couiDefaultStrokeColor="?couiColorPrimary" app:couiStrokeColor="?couiColorPrimary" app:quickDelete="true" style="@style/EditTextStyle" />
+</LinearLayout>

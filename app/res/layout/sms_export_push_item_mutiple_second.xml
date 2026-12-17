@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/mutiple_item_layout" android:tag="layout/sms_export_push_item_mutiple_second_0" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sms_export_DP_16" android:paddingEnd="@dimen/sms_export_DP_18" style="@style/sms_export_ListItemSelectorStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/thumbnail" android:tag="binding_1" android:background="@null" android:layout_width="36.0dp" android:layout_height="36.0dp" android:scaleType="fitXY" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:couiBorderRadius="8.0dp" app:couiHasDefaultPic="false" app:couiType="round" />
+        <androidx.appcompat.widget.AppCompatTextView android:ellipsize="end" android:gravity="center_vertical" android:id="@id/title" android:tag="binding_2" android:paddingTop="@dimen/sms_export_DP_15" android:paddingBottom="@dimen/sms_export_DP_15" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:layout_toLeftOf="@id/thumbnail" android:layout_marginEnd="@dimen/sms_export_DP_16" style="@style/sms_export_LargeTextStyle" />
+    </RelativeLayout>
+    <View android:tag="binding_3" android:layout_width="match_parent" android:layout_height="@dimen/sms_export_DP_10" />
+</LinearLayout>

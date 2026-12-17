@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/coui_category_root" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginStart="32.0dp" android:layout_marginEnd="32.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="?couiColorLabelSecondary" android:id="@android:id/title" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/coui_common_category_text_padding_top" android:layout_marginBottom="@dimen/coui_common_category_text_padding_bottom" android:layout_centerVertical="true" android:layout_alignParentStart="true" style="@style/couiTextDescription" />
+    <TextView android:textColor="?couiColorLabelPrimary" android:id="@id/tv_text_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="4.0dp" android:layout_centerVertical="true" android:drawableEnd="@drawable/ic_down_arrow" android:layout_alignParentEnd="true" style="@style/couiTextButtonS" />
+</RelativeLayout>

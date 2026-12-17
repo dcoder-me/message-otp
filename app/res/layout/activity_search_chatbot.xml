@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/container" android:fitsSystemWindows="false" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.mms.foundation.libui.widget.bounce.PullRefreshLayout android:id="@id/lay_pull_refresh" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/coui_floating_scrolling_view_behavior" app:listViewLayout="@layout/lay_percent_width_recycler_view" />
+    <include android:id="@id/empty_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/list_empty_view" />
+    <com.coui.appcompat.toolbar.AppBarBlurOverlayView android:id="@id/blur_overlay" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_behavior="com.coui.appcompat.toolbar.AppBarBlurOverlayBehavior" />
+    <com.google.android.material.appbar.COUIDividerAppBarLayout android:id="@id/appBarLayout" android:background="@drawable/coui_toolbar_bg" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp" app:layout_behavior="@string/second_activity_behavior">
+        <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" android:background="@null" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" app:supportContentInsetEnd="0.0dp" app:supportContentInsetStart="0.0dp" style="@style/COUIToolBarInAppBarLayoutStyle" />
+        <RelativeLayout android:id="@id/search_info_container" android:background="@android:color/transparent" android:paddingBottom="@dimen/DP_8" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/common_margin" android:paddingEnd="@dimen/common_margin">
+            <TextView android:id="@id/search_chatbot_total_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" style="@style/SmallTextStyle" />
+            <TextView android:textSize="@dimen/SP_12" android:textColor="?couiColorContainerTheme" android:id="@id/search_chatbot_city" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+    </com.google.android.material.appbar.COUIDividerAppBarLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

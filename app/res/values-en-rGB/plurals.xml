@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Invalid contact</item>
+        <item quantity="other">Invalid contacts</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">One attachment ready to send</item>
+        <item quantity="other">%d attachments ready to send</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d item, %2$s</item>
+        <item quantity="other">%1$d items, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Failed to save %d attachment</item>
+        <item quantity="other">Failed to save %d attachments</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Page %1$d of %2$d</item>
+        <item quantity="other">Page %1$d of %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d contact</item>
+        <item quantity="other">%1$d contacts</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Deleting in %d day</item>
+        <item quantity="other">Deleting in %d days</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s message will be deleted from this device. Deleted messages are kept in \"Recently deleted\" for 30 days.</item>
+        <item quantity="other">%s messages will be deleted from this device. Deleted messages are kept in \"Recently deleted\" for 30 days.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Delete %s message?</item>
+        <item quantity="other">Delete %s messages?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s conversation will be deleted from this device. Deleted conversations are kept in \"Recently deleted\" for 30 days.</item>
+        <item quantity="other">%s conversations will be deleted from this device. Deleted conversations are kept in \"Recently deleted\" for 30 days.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Delete %s conversation?</item>
+        <item quantity="other">Delete %s conversations?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Recover %d message?</item>
+        <item quantity="other">Recover %d messages?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s keyword</item>
+        <item quantity="other">%1$s keywords</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d new notification</item>
+        <item quantity="other">%d new notifications</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d message blocked</item>
+        <item quantity="other">%1$d messages blocked</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s unread]</item>
+        <item quantity="other">[%1$s unread]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">New message</item>
+        <item quantity="other">%d new messages</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d chat</item>
+        <item quantity="other">%d chats</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d message</item>
+        <item quantity="other">%d messages</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d service chatbot found</item>
+        <item quantity="other">%1$d service chatbots found</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Recover %d conversation?</item>
+        <item quantity="other">Recover %d conversations?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d new notification</item>
+        <item quantity="other">%d new notifications</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s conversation will be permanently deleted from this device.</item>
+        <item quantity="other">%s conversations will be permanently deleted from this device.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s message will be permanently deleted from this device.</item>
+        <item quantity="other">%s messages will be permanently deleted from this device.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d message]</item>
+        <item quantity="other">[%1$d messages]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d event</item>
+        <item quantity="other">%d events</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d contact</item>
+        <item quantity="other">%d contacts</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d participant</item>
+        <item quantity="other">%d participants</item>
+    </plurals>
+</resources>

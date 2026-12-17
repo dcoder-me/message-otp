@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">పరిచయం చెల్లదు</item>
+        <item quantity="other">పరిచయాలు చెల్లవు</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">ఒక జోడింపు పంపడానికి సిద్ధంగా ఉంది</item>
+        <item quantity="other">%d జోడింపులు పంపడానికి సిద్ధంగా ఉన్నాయి</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d జోడింపును సేవ్ చేయలేకపోయింది</item>
+        <item quantity="other">%d జోడింపులను సేవ్ చేయలేకపోయింది</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d కొత్త నోటిఫికేషన్</item>
+        <item quantity="other">%d కొత్త నోటిఫికేషన్‌లు</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">కొత్త సందేశం</item>
+        <item quantity="other">%d కొత్త సందేశాలు</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d నిమి</item>
+        <item quantity="other">%d నిమి</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d పరిచయం</item>
+        <item quantity="other">%d పరిచయాలు</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d పాల్గొన్నారు</item>
+        <item quantity="other">%d మంది పాల్గొన్నారు</item>
+    </plurals>
+</resources>

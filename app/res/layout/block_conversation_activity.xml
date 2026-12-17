@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:id="@id/container" android:fitsSystemWindows="false" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.grid.COUIPercentWidthFrameLayout android:id="@id/block_conversation_fragment" android:layout_width="match_parent" android:layout_height="match_parent" app:gridNumber="@integer/grid_guide_column_preference" app:layout_behavior="@string/coui_floating_scrolling_view_behavior" app:paddingType="listType" />
+    <ViewStub android:id="@id/oplus_empty_bottle_stub" android:visibility="gone" android:layout="@layout/list_empty_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.coui.appcompat.toolbar.AppBarBlurOverlayView android:id="@id/blur_overlay" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_behavior="com.coui.appcompat.toolbar.AppBarBlurOverlayBehavior" />
+    <include layout="@layout/appbar_with_divider_layout_blur" />
+    <include layout="@layout/bottom_floating_edit_toolbar_view_bg" />
+    <com.oplus.mms.business.conversationlist.ui.FloatingEditNavigationView android:layout_gravity="bottom" android:id="@id/navigation_tool" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:couiNaviMenu="@menu/block_conversation_edit_tool_menu" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

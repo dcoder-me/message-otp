@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.oplus.mms.statement.TextIconLeftCategory android:title="@string/info_collection_tips" android:key="key_time_select">
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/info_collection_purpose" android:key="key_purpose" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/info_collection_scene" android:key="key_scene" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/info_collection_count" android:key="key_count" android:summary="@string/content_empty" />
+        <com.oplus.mms.statement.SingleLineEllipsizePreference android:title="@string/info_collection_content" android:key="key_content" />
+    </com.oplus.mms.statement.TextIconLeftCategory>
+    <androidx.preference.Preference android:layout="@layout/preference_bottom_text" android:title="@string/info_collection_bottom_tips" android:selectable="false" />
+    <androidx.preference.Preference android:layout="@layout/oplus_preference_bottom" android:selectable="false" />
+</androidx.preference.PreferenceScreen>

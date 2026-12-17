@@ -1,0 +1,36 @@
+.class public abstract Lio/grpc/e1$d;
+.super Ljava/lang/Object;
+.source "NameResolver.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lio/grpc/e1;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x409
+    name = "d"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract a()Ljava/lang/String;
+.end method
+
+.method public abstract b(Ljava/net/URI;Lio/grpc/e1$b;)Lio/grpc/e1;
+.end method

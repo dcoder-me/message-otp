@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">अमान्य सम्पर्क</item>
+        <item quantity="other">अमान्य सम्पर्कहरू</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">एउटा संलग्नक पठाउनको लागि तयार</item>
+        <item quantity="other">%d संलग्नकहरू पठाउनको लागि तयार</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d संलग्नक सुरक्षित गर्न सकेन</item>
+        <item quantity="other">%d संलग्नकहरू सुरक्षित गर्न सकेन</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d नयाँ सूचना</item>
+        <item quantity="other">%d नयाँ सूचनाहरू</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">नयाँ सन्देश</item>
+        <item quantity="other">%d नयाँ सन्देशहरू</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d मिनेट</item>
+        <item quantity="other">%d मिनेट</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d सम्पर्क</item>
+        <item quantity="other">%d सम्पर्कहरू</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d सहभागी</item>
+        <item quantity="other">%d सहभागीहरू</item>
+    </plurals>
+</resources>

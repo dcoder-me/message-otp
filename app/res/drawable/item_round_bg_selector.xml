@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="@dimen/slide_item_bg_padding" android:right="@dimen/slide_item_bg_padding">
+        <shape android:layout_width="match_parent">
+            <corners android:radius="@dimen/coui_slide_view_menuitem_round_rect_radius" />
+            <solid android:color="@color/list_item_bg_color" />
+        </shape>
+    </item>
+</layer-list>

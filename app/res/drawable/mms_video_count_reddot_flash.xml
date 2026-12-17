@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="@dimen/DP_14" android:width="@dimen/DP_14" android:duration="500" android:drawable="@drawable/mms_ic_attachment_video_record_reddot" />
+    <item android:duration="500">
+        <shape android:shape="oval">
+            <size android:height="0.0dp" android:width="0.0dp" />
+            <solid android:color="@color/coui_transparence" />
+        </shape>
+    </item>
+</animation-list>

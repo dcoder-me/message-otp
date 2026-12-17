@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/mms_dr_menu_search" android:id="@id/action_search" android:visible="true" android:title="@string/rcs_search_chatbot_online_hint" app:showAsAction="always" />
+    <item android:icon="@drawable/rcs_ic_scan_code_entrance" android:id="@id/action_more" android:visible="true" android:title="@string/rcs_scan_code_title" app:showAsAction="always" />
+</menu>

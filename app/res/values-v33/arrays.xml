@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="letter_tile_avatar_background_colors_06">
+        <item>#ffb035ac</item>
+        <item>#ff743ed7</item>
+        <item>#ff3068e1</item>
+        <item>#ff14b4c6</item>
+        <item>#ff11c169</item>
+        <item>#ff57bb25</item>
+        <item>#fff89422</item>
+        <item>#fff2653a</item>
+        <item>#ffd74059</item>
+    </array>
+</resources>

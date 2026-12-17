@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">รายชื่อติดต่อไม่ถูกต้อง</item>
+        <item quantity="other">รายชื่อติดต่อไม่ถูกต้อง</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">1 ไฟล์แนบพร้อมส่ง</item>
+        <item quantity="other">%d ไฟล์แนบพร้อมส่ง</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d รายการ รวมเป็น %2$s</item>
+        <item quantity="other">%1$d รายการ รวมเป็น %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">บันทึกไฟล์แนบ %d ไฟล์ไม่สำเร็จ</item>
+        <item quantity="other">บันทึกไฟล์แนบ %d ไฟล์ไม่สำเร็จ</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="one">ลองอีกครั้งในอีก %d วินาที</item>
+        <item quantity="other">ลองอีกครั้งในอีก %d วินาที</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">หน้า %1$d จาก %2$d</item>
+        <item quantity="other">หน้า %1$d จาก %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">ผู้ติดต่อ %1$d ราย</item>
+        <item quantity="other">ผู้ติดต่อ %1$d ราย</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">ลบภายใน %d วัน</item>
+        <item quantity="other">ลบภายใน %d วัน</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s ระบบจะลบข้อความออกจากอุปกรณ์นี้ ข้อความที่ลบไปแล้วจะเก็บไว้ใน \"ลบเมื่อเร็ว ๆ นี้\" เป็นเวลา 30 วัน</item>
+        <item quantity="other">ระบบจะลบ %s ข้อความออกจากอุปกรณ์นี้ ข้อความที่ลบไปแล้วจะเก็บไว้ใน \"ลบเมื่อเร็ว ๆ นี้\" เป็นเวลา 30 วัน</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">ลบ %s ข้อความหรือไม่</item>
+        <item quantity="other">ลบ %s ข้อความหรือไม่</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s ระบบจะลบการสนทนาออกจากอุปกรณ์นี้ การสนทนาที่ลบไปแล้วจะเก็บไว้ใน \"ลบเมื่อเร็ว ๆ นี้\" เป็นเวลา 30 วัน</item>
+        <item quantity="other">ระบบจะลบการสนทนา %s รายการ ออกจากอุปกรณ์นี้ การสนทนาที่ลบไปแล้วจะเก็บไว้ใน \"ลบเมื่อเร็ว ๆ นี้\" เป็นเวลา 30 วัน</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">ลบการสนทนา %s รายการหรือไม่</item>
+        <item quantity="other">ลบการสนทนา %s รายการหรือไม่</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">กู้คืน %d ข้อความหรือไม่</item>
+        <item quantity="other">กู้คืน %d ข้อความหรือไม่</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="one">สามารถเพิ่มผู้รับได้ไม่เกิน %d คน</item>
+        <item quantity="other">สามารถเพิ่มผู้รับได้ไม่เกิน %d คน</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s คำหลัก</item>
+        <item quantity="other">%1$s คำหลัก</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="one">เพิ่มผู้รับได้สูงสุด %d ราย</item>
+        <item quantity="other">เพิ่มผู้รับได้สูงสุด %d ราย</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">การแจ้งเตือนใหม่ %d รายการ</item>
+        <item quantity="other">การแจ้งเตือนใหม่ %d รายการ</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">ปิดกั้น %1$d ข้อความ</item>
+        <item quantity="other">ปิดกั้นไว้ %1$d ข้อความ</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[ยังไม่ได้อ่าน %1$s รายการ]</item>
+        <item quantity="other">[ยังไม่ได้อ่าน %1$s รายการ]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">ข้อความใหม่</item>
+        <item quantity="other">%d ข้อความใหม่</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d นาที</item>
+        <item quantity="other">%d นาที</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">การสนทนา %d ห้อง</item>
+        <item quantity="other">การสนทนา %d ห้อง</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">ข้อความ %d รายการ</item>
+        <item quantity="other">ข้อความ %d รายการ</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">พบบริการแชทบ็อต %1$d รายการ</item>
+        <item quantity="other">พบบริการแชทบ็อต %1$d รายการ</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">กู้คืนการสนทนา %d รายการหรือไม่</item>
+        <item quantity="other">กู้คืนการสนทนา %d รายการหรือไม่</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d การแจ้งเตือนรายการใหม่</item>
+        <item quantity="other">%d การแจ้งเตือนรายการใหม่</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s ระบบจะลบการสนทนาออกจากอุปกรณ์เครื่องนี้อย่างถาวร</item>
+        <item quantity="other">ระบบจะลบการสนทนา %s รายการออกจากอุปกรณ์เครื่องนี้อย่างถาวร</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">ระบบจะลบ %s ข้อความออกจากอุปกรณ์นี้โดยถาวร</item>
+        <item quantity="other">ระบบจะลบ %s ข้อความจากอุปกรณ์นี้โดยถาวร</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d ข้อความ]</item>
+        <item quantity="other">[%1$d ข้อความ]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">กิจกรรม %d รายการ</item>
+        <item quantity="other">กิจกรรม %d รายการ</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d รายชื่อผู้ติดต่อ</item>
+        <item quantity="other">%d รายชื่อผู้ติดต่อ</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">ผู้เข้าร่วม %d คน</item>
+        <item quantity="other">ผู้เข้าร่วม %d คน</item>
+    </plurals>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Salvataggio non riuscito. %d allegato</item>
+        <item quantity="other">Salvataggio non riuscito. %d allegati</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s parola chiave</item>
+        <item quantity="other">%1$s parole chiave</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d messaggio bloccato</item>
+        <item quantity="other">%1$d messaggi bloccati</item>
+    </plurals>
+</resources>

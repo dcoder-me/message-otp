@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d елемент, %2$s</item>
+        <item quantity="few">%1$d елементи, %2$s</item>
+        <item quantity="many">%1$d елементів, %2$s</item>
+        <item quantity="other">Елементів: %1$d, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Не вдалося зберегти вкладень: %d</item>
+        <item quantity="few">Не вдалося зберегти %d вкладення</item>
+        <item quantity="many">Не вдалося зберегти %d вкладень</item>
+        <item quantity="other">Не вдалося зберегти вкладень: %d</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Сторінка %1$d із %2$d</item>
+        <item quantity="few">Сторінка %1$d із %2$d</item>
+        <item quantity="many">Сторінка %1$d із %2$d</item>
+        <item quantity="other">Сторінка %1$d із %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d контакт</item>
+        <item quantity="few">Контактів: %1$d</item>
+        <item quantity="many">Контактів: %1$d</item>
+        <item quantity="other">Контактів: %1$d</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Видалення через %d день</item>
+        <item quantity="few">Видалення через %d дн.</item>
+        <item quantity="many">Видалення через %d дн.</item>
+        <item quantity="other">Видалення через %d дн.</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s повідомлення буде видалено з цього пристрою. Видалені повідомлення зберігаються в папці \"Нещодавно видалені\" протягом 30 днів.</item>
+        <item quantity="few">Повідомлення (%s шт.) буде видалено з цього пристрою. Видалені повідомлення зберігаються в папці \"Нещодавно видалені\" протягом 30 днів.</item>
+        <item quantity="many">Повідомлення (%s шт.) буде видалено з цього пристрою. Видалені повідомлення зберігаються в папці \"Нещодавно видалені\" протягом 30 днів.</item>
+        <item quantity="other">Повідомлення (%s шт.) буде видалено з цього пристрою. Видалені повідомлення зберігаються в папці \"Нещодавно видалені\" протягом 30 днів.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Видалити %s повідомлення?</item>
+        <item quantity="few">Видалити повідомлення (%s шт.)?</item>
+        <item quantity="many">Видалити повідомлення (%s шт.)?</item>
+        <item quantity="other">Видалити повідомлення (%s шт.)?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s бесіду буде видалено з цього пристрою. Видалені бесіди зберігаються в папці \"Нещодавно видалені\" протягом 30 днів.</item>
+        <item quantity="few">Бесіди (%s шт.) буде видалено з цього пристрою. Видалені бесіди зберігаються в папці \"Нещодавно видалені\" протягом 30 днів.</item>
+        <item quantity="many">Бесіди (%s шт.) буде видалено з цього пристрою. Видалені бесіди зберігаються в папці \"Нещодавно видалені\" протягом 30 днів.</item>
+        <item quantity="other">Бесіди (%s шт.) буде видалено з цього пристрою. Видалені бесіди зберігаються в папці \"Нещодавно видалені\" протягом 30 днів.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Видалити %s бесіду?</item>
+        <item quantity="few">Видалити бесіди (%s)?</item>
+        <item quantity="many">Видалити бесіди (%s)?</item>
+        <item quantity="other">Видалити бесіди (%s)?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Відновити %d повідомлення?</item>
+        <item quantity="few">Відновити повідомлення (%d шт.)?</item>
+        <item quantity="many">Відновити повідомлення (%d шт.)?</item>
+        <item quantity="other">Відновити повідомлення (%d шт.)?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s ключове слово</item>
+        <item quantity="few">%1$s ключові слова</item>
+        <item quantity="many">%1$s ключових слів</item>
+        <item quantity="other">Ключових слів: %1$s</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d повідомлення заблоковано</item>
+        <item quantity="few">Заблоковано %1$d повідомлення</item>
+        <item quantity="many">Заблоковано %1$d повідомлень</item>
+        <item quantity="other">Заблоковано повідомлень: %1$d</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s не прочитано]</item>
+        <item quantity="few">[%1$s не прочитано]</item>
+        <item quantity="many">[%1$s не прочитано]</item>
+        <item quantity="other">[%1$s не прочитано]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d чату</item>
+        <item quantity="few">%d чати</item>
+        <item quantity="many">%d чатів</item>
+        <item quantity="other">%d чата</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d повідомлення</item>
+        <item quantity="few">%d повідомлення</item>
+        <item quantity="many">%d повідомлень</item>
+        <item quantity="other">%d повідомлення</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">Знайдено сервісних чат-ботів: %1$d</item>
+        <item quantity="few">Знайдено сервісних чат-ботів: %1$d</item>
+        <item quantity="many">Знайдено сервісних чат-ботів: %1$d</item>
+        <item quantity="other">Знайдено сервісних чат-ботів: %1$d</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Відновити %d бесіду?</item>
+        <item quantity="few">Відновити бесіди (%d шт.)?</item>
+        <item quantity="many">Відновити бесіди (%d шт.)?</item>
+        <item quantity="other">Відновити бесіди (%d шт.)?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d нове сповіщення</item>
+        <item quantity="few">%d нові сповіщення</item>
+        <item quantity="many">%d нових сповіщень</item>
+        <item quantity="other">Нових сповіщень: %d</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s бесіду буде остаточно видалено з цього пристрою.</item>
+        <item quantity="few">Бесіди (%s шт.) буде остаточно видалено з цього пристрою.</item>
+        <item quantity="many">Бесіди (%s шт.) буде остаточно видалено з цього пристрою.</item>
+        <item quantity="other">Бесіди (%s шт.) буде остаточно видалено з цього пристрою.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s повідомлення буде остаточно видалено з цього пристрою.</item>
+        <item quantity="few">Повідомлення (%s шт.) буде остаточно видалено з цього пристрою.</item>
+        <item quantity="many">Повідомлення (%s шт.) буде остаточно видалено з цього пристрою.</item>
+        <item quantity="other">Повідомлення (%s шт.) буде остаточно видалено з цього пристрою.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d повідомлення]</item>
+        <item quantity="few">[Повідомлень: %1$d]</item>
+        <item quantity="many">[Повідомлень: %1$d]</item>
+        <item quantity="other">[Повідомлень: %1$d]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">Подій: %d</item>
+        <item quantity="few">Подій: %d</item>
+        <item quantity="many">Подій: %d</item>
+        <item quantity="other">Подій: %d</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d контакт</item>
+        <item quantity="few">%d контакти</item>
+        <item quantity="many">%d контактів</item>
+        <item quantity="other">Контактів: %d</item>
+    </plurals>
+</resources>

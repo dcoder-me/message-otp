@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d ఐటెమ్, %2$s</item>
+        <item quantity="other">%1$d ఐటెమ్‌లు, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d జోడింపును సేవ్ చేయడంలో విఫలమైంది</item>
+        <item quantity="other">%d జోడింపులను సేవ్ చేయడంలో విఫలమైంది</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">పేజీ %1$d లో %2$d</item>
+        <item quantity="other">పేజీ %1$d లో %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d పరిచయం</item>
+        <item quantity="other">%1$d పరిచయాలు</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d రోజులో తొలగిస్తుంది</item>
+        <item quantity="other">%d రోజులలో తొలగిస్తుంది</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s సందేశం ఈ పరికరం నుండి తొలగించబడుతుంది. తొలగించిన సందేశాలు, \"ఇటీవల తొలగించినవి\" విభాగంలో 30 రోజులు వరకు ఉంచబడతాయి.</item>
+        <item quantity="other">%s సందేశాలు ఈ పరికరం నుండి తొలగించబడతాయి. తొలగించిన సందేశాలు, \"ఇటీవల తొలగించినవి\" విభాగంలో 30 రోజులు వరకు ఉంచబడతాయి.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s సందేశాన్ని తొలగించాలా?</item>
+        <item quantity="other">%s సందేశాలను తొలగించాలా?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">ఈ పరికరం నుండి %s సంభాషణ తొలగించబడుతుంది. తొలగించిన సంభాషణలు, \"ఇటీవల తొలగించినవి\" విభాగంలో 30 రోజులు వరకు ఉంచబడతాయి.</item>
+        <item quantity="other">ఈ పరికరం నుండి %s సంభాషణలు తొలగించబడతాయి. తొలగించిన సంభాషణలు, \"ఇటీవల తొలగించినవి\" విభాగంలో 30 రోజులు వరకు ఉంచబడతాయి.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s సంభాషణను తొలగించాలా?</item>
+        <item quantity="other">%s సంభాషణలను తొలగించాలా?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d సందేశాన్ని పునరుద్ధరించాలా?</item>
+        <item quantity="other">%d సందేశాలను పునరుద్ధరించాలా?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s కీవర్డ్</item>
+        <item quantity="other">%1$s కీవర్డ్‌లు</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d సందేశం నిరోధించబడింది</item>
+        <item quantity="other">%1$d సందేశాలు నిరోధించబడ్డాయి</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s చదవనివి]</item>
+        <item quantity="other">[%1$s చదవనివి]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d చాట్</item>
+        <item quantity="other">%d చాట్‌లు</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d సందేశం</item>
+        <item quantity="other">%d సందేశాల</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d సేవ చాట్‌బాట్‌ కనుగొనబడింది</item>
+        <item quantity="other">%1$d సేవ చాట్‌బాట్‌లు కనుగొనబడ్డాయి</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d సంభాషణను పునరుద్ధరించాలా?</item>
+        <item quantity="other">%d సంభాషణలను పునరుద్ధరించాలా?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d కొత్త నోటిఫికేషన్</item>
+        <item quantity="other">%d కొత్త నోటిఫికేషన్‌లు</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">ఈ పరికరం నుండి %s సంభాషణ శాశ్వతంగా తొలగించబడుతుంది.</item>
+        <item quantity="other">ఈ పరికరం నుండి %s సంభాషణలు శాశ్వతంగా తొలగించబడతాయి.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">ఈ పరికరం నుండి %s సందేశం శాశ్వతంగా తొలగించబడుతుంది.</item>
+        <item quantity="other">ఈ పరికరం నుండి %s సందేశాలు శాశ్వతంగా తొలగించబడతాయి.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d సందేశం]</item>
+        <item quantity="other">[%1$d సందేశాలు]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d ఈవెంట్</item>
+        <item quantity="other">%d ఈవెంట్‌లు</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d పరిచయం</item>
+        <item quantity="other">%d పరిచయాలు</item>
+    </plurals>
+</resources>

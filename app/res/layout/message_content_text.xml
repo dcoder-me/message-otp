@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.mms.framework.libmessage.ui.MessageBubbleBackground android:orientation="vertical" android:id="@id/message_text_and_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewStub android:id="@id/banner_layout" android:visibility="gone" android:layout="@layout/message_banner_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/message_text_content" android:paddingTop="@dimen/message_text_bottom_padding" android:paddingBottom="@dimen/message_text_bottom_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/message_text_left_right_padding" android:paddingEnd="@dimen/message_text_left_right_padding">
+        <TextView android:layout_gravity="start|center" android:id="@id/subject_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="noHideDescendants" style="@style/ConversationMessage" />
+        <com.oplus.mms.foundation.libui.widget.HeightLimitTextView android:ellipsize="end" android:gravity="center_vertical" android:linksClickable="false" android:layout_gravity="start|center" android:id="@id/message_text" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" app:textViewMaxHeight="@dimen/message_text_view_max_height" style="@style/ConversationMessage" />
+    </LinearLayout>
+    <ViewStub android:id="@id/vs_detail_message" android:layout="@layout/see_message_detail_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</com.oplus.mms.framework.libmessage.ui.MessageBubbleBackground>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="change_to_sms_send">
+        <item>@string/always_ask</item>
+        <item>@string/change_to_sms_open</item>
+        <item>@string/change_to_sms_close</item>
+    </string-array>
+    <string-array name="compose_add_contact">
+        <item>إرسال رسالة نصية</item>
+        <item>بطاقة أسماء</item>
+    </string-array>
+    <string-array name="default_message_send_way">
+        <item>@string/automatic</item>
+        <item>@string/always_send_by_sms</item>
+        <item>@string/always_send_by_rcs</item>
+    </string-array>
+    <string-array name="dial_reply_messages_exp">
+        <item>عذرًا، لا أستطيع الرد على الهاتف الآن.</item>
+        <item>هل يمكنني معاودة الاتصال بك لاحقًا؟</item>
+        <item>لا يمكنني التحدث الآن. هل يمكنك الاتصال بي لاحقًا؟</item>
+        <item>سأكون هناك بعد قليل.</item>
+    </string-array>
+    <string-array name="empty_subject_strings">
+        <item>بدون موضوع</item>
+        <item>بدون موضوع</item>
+    </string-array>
+    <string-array name="image_compression">
+        <item>@string/always_ask</item>
+        <item>@string/original_image</item>
+        <item>@string/high</item>
+        <item>@string/medium</item>
+        <item>@string/low</item>
+    </string-array>
+    <string-array name="prefEntries_mms_size">
+        <item>٥۰ كيلوبايت</item>
+        <item>۱۰۰ كيلوبايت</item>
+        <item>۱٥۰ كيلوبايت</item>
+        <item>۲۰۰ كيلوبايت</item>
+        <item>۳۰۰ كيلوبايت</item>
+    </string-array>
+    <string-array name="prefEntries_mms_validity">
+        <item>يومان (۲)</item>
+        <item>٣ أيام</item>
+        <item>الحد الأقصى</item>
+    </string-array>
+    <string-array name="prefEntries_set_sms_input_mode">
+        <item>النظام الأبجدي GSM</item>
+        <item>يونيكود</item>
+        <item>تلقائي</item>
+    </string-array>
+    <string-array name="prefEntries_sms_validity">
+        <item>غير معين</item>
+        <item>١ ساعة</item>
+        <item>٦ ساعات</item>
+        <item>١۲ ساعة</item>
+        <item>١ يوم</item>
+        <item>الحد الأقصى</item>
+    </string-array>
+    <string-array name="prefValues_mms_size">
+        <item>50</item>
+        <item>100</item>
+        <item>150</item>
+        <item>200</item>
+        <item>300</item>
+    </string-array>
+    <string-array name="prefValues_mms_validity">
+        <item>2</item>
+        <item>3</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="prefValues_sms_validity">
+        <item>-1</item>
+        <item>11</item>
+        <item>71</item>
+        <item>143</item>
+        <item>167</item>
+        <item>255</item>
+    </string-array>
+    <string-array name="send_message_type">
+        <item>@string/seamless</item>
+        <item>@string/integrated</item>
+    </string-array>
+    <string-array name="video_compression">
+        <item>@string/always_ask</item>
+        <item>@string/original</item>
+        <item>@string/compression_video</item>
+    </string-array>
+</resources>

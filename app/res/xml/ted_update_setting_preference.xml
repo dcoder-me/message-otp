@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:layout_width="match_parent" android:layout_height="match_parent" android:title="@string/pref_title_service_number_recognition" android:key="pref_key_ted_update_root"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUISpannablePreference android:layout="@layout/coui_detail_preference" android:selectable="false" android:key="pref_key_enable_ted_net_detail" android:summary="@string/ted_setting_net_switch_summary" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory>
+        <com.coui.appcompat.preference.COUISwitchPreference android:layout="@layout/coui_preference" android:title="@string/ted_setting_net_switch_title" android:key="pref_key_enable_ted_net" android:defaultValue="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_category_use_data_network_update">
+        <com.coui.appcompat.preference.COUISwitchPreference android:layout="@layout/coui_preference" android:title="@string/title_use_data_network_update" android:key="pref_key_use_data_network_update" android:summary="@string/detail_use_data_network_update" android:defaultValue="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_category_suspicious_number_confirmed">
+        <com.coui.appcompat.preference.COUISwitchPreference android:layout="@layout/coui_preference" android:title="@string/title_suspicious_number_confirmed" android:key="pref_key_suspicious_number_confirmed" android:summary="@string/detail_suspicious_number_confirmed" android:defaultValue="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory>
+        <com.coui.appcompat.preference.COUIJumpPreference android:layout="@layout/coui_preference" android:title="@string/ted_number_recognition_about_title" android:key="pref_key_ted_about_info_recognition">
+            <intent android:targetPackage="com.android.mms" android:action="com.ted.sdk.intent.ABOUT_INFO">
+                <extra android:name="source" android:value="update_setting" />
+                <extra android:name="navigate_title_text" android:value="@string/pref_title_service_number_recognition" />
+            </intent>
+        </com.coui.appcompat.preference.COUIJumpPreference>
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory />
+</androidx.preference.PreferenceScreen>

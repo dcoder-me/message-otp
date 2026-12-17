@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="change_to_sms_send">
+        <item>@string/always_ask</item>
+        <item>@string/change_to_sms_open</item>
+        <item>@string/change_to_sms_close</item>
+    </string-array>
+    <string-array name="compose_add_contact">
+        <item>문자</item>
+        <item>vCard</item>
+    </string-array>
+    <string-array name="default_message_send_way">
+        <item>@string/automatic</item>
+        <item>@string/always_send_by_sms</item>
+        <item>@string/always_send_by_rcs</item>
+    </string-array>
+    <string-array name="dial_reply_messages_exp">
+        <item>죄송합니다. 지금은 전화를 받을 수 없습니다.</item>
+        <item>나중에 다시 전화 드려도 되겠습니까?</item>
+        <item>지금은 통화할 수 없습니다. 나중에 전화주세요.</item>
+        <item>곧 연락 드리겠습니다.</item>
+    </string-array>
+    <string-array name="empty_subject_strings">
+        <item>nosubject</item>
+        <item>nosubject</item>
+    </string-array>
+    <string-array name="image_compression">
+        <item>@string/always_ask</item>
+        <item>@string/original_image</item>
+        <item>@string/high</item>
+        <item>@string/medium</item>
+        <item>@string/low</item>
+    </string-array>
+    <string-array name="prefEntries_mms_size">
+        <item>50 KB</item>
+        <item>100 KB</item>
+        <item>150 KB</item>
+        <item>200 KB</item>
+        <item>300 KB</item>
+    </string-array>
+    <string-array name="prefEntries_mms_validity">
+        <item>2일</item>
+        <item>3일</item>
+        <item>최대</item>
+    </string-array>
+    <string-array name="prefEntries_set_sms_input_mode">
+        <item>GSM 알파벳 시스템</item>
+        <item>유니코드</item>
+        <item>자동</item>
+    </string-array>
+    <string-array name="prefEntries_sms_validity">
+        <item>설정되지 않음</item>
+        <item>1시간</item>
+        <item>6시간</item>
+        <item>12시간</item>
+        <item>1일</item>
+        <item>최대</item>
+    </string-array>
+    <string-array name="prefValues_mms_size">
+        <item>50</item>
+        <item>100</item>
+        <item>150</item>
+        <item>200</item>
+        <item>300</item>
+    </string-array>
+    <string-array name="prefValues_mms_validity">
+        <item>2</item>
+        <item>3</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="prefValues_sms_validity">
+        <item>-1</item>
+        <item>11</item>
+        <item>71</item>
+        <item>143</item>
+        <item>167</item>
+        <item>255</item>
+    </string-array>
+    <string-array name="send_message_type">
+        <item>@string/seamless</item>
+        <item>@string/integrated</item>
+    </string-array>
+    <string-array name="video_compression">
+        <item>@string/always_ask</item>
+        <item>@string/original</item>
+        <item>@string/compression_video</item>
+    </string-array>
+</resources>

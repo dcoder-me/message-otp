@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d உருப்படி, %2$s</item>
+        <item quantity="other">%1$d உருப்படிகள், %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d இணைப்பை சேமிப்பதில் தோல்வி</item>
+        <item quantity="other">%d இணைப்புகளை சேமிப்பதில் தோல்வி</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">பக்கம் %1$d / %2$d</item>
+        <item quantity="other">பக்கம் %1$d / %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d தொடர்பு</item>
+        <item quantity="other">%1$d தொடர்புகள்</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d நாளில் நீக்கப்படுகிறது</item>
+        <item quantity="other">%d நாட்களில் நீக்கப்படுகிறது</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s செய்தி இந்தச் சாதனத்திலிருந்து நீக்கப்படும். நீக்கப்பட்ட செய்திகள் \"சமீபத்தில் நீக்கியவையில்\" 30 நாட்களுக்கு வைக்கப்படும்.</item>
+        <item quantity="other">%s செய்திகள் இந்தச் சாதனத்திலிருந்து நீக்கப்படும். நீக்கப்பட்ட செய்திகள் \"சமீபத்தில் நீக்கியவையில்\" 30 நாட்களுக்கு வைக்கப்படும்.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s செய்தியை நீக்கவா?</item>
+        <item quantity="other">%s செய்திகளை நீக்கவா?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s உரையாடல் இந்தச் சாதனத்திலிருந்து நீக்கப்படும். நீக்கப்பட்ட உரையாடல்கள் \"சமீபத்தில் நீக்கியவையில்\" 30 நாட்களுக்கு வைக்கப்படும்.</item>
+        <item quantity="other">%s உரையாடல்கள் இந்தச் சாதனத்திலிருந்து நீக்கப்படும். நீக்கப்பட்ட உரையாடல்கள் \"சமீபத்தில் நீக்கியவையில்\" 30 நாட்களுக்கு வைக்கப்படும்.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s உரையாடலை நீக்கவா?</item>
+        <item quantity="other">%s உரையாடல்களை நீக்கவா?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d செய்தியை மீட்டெடுக்கவா?</item>
+        <item quantity="other">%d செய்திகளை மீட்டெடுக்கவா?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s குறிச்சொல்</item>
+        <item quantity="other">%1$s குறிச்சொற்கள்</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d செய்தி தடுக்கப்பட்டது</item>
+        <item quantity="other">%1$d செய்திகள் தடுக்கப்பட்டன</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s படிக்காதது]</item>
+        <item quantity="other">[%1$s படிக்காதது]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d அரட்டை</item>
+        <item quantity="other">%d அரட்டைகள்</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d செய்தி</item>
+        <item quantity="other">%d செய்திகள்</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d சேவை சாட்போட் உள்ளது</item>
+        <item quantity="other">%1$d சேவை சாட்போட்கள் உள்ளன</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d உரையாடலை மீட்டெடுக்கவா?</item>
+        <item quantity="other">%d உரையாடல்களை மீட்டெடுக்கவா?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">புதிய அறிவிப்பு: %d</item>
+        <item quantity="other">புதிய அறிவிப்புகள்: %d</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s உரையாடல் இந்தச் சாதனத்திலிருந்து நிரந்தரமாக நீக்கப்படும்.</item>
+        <item quantity="other">%s உரையாடல்கள் இந்தச் சாதனத்திலிருந்து நிரந்தரமாக நீக்கப்படும்.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s செய்தி இந்தச் சாதனத்திலிருந்து நிரந்தரமாக நீக்கப்படும்.</item>
+        <item quantity="other">%s செய்திகள் இந்தச் சாதனத்திலிருந்து நிரந்தரமாக நீக்கப்படும்.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d செய்தி]</item>
+        <item quantity="other">[%1$d செய்திகள்]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d நிகழ்வு</item>
+        <item quantity="other">%d நிகழ்வுகள்</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d தொடர்பு</item>
+        <item quantity="other">%d தொடர்புகள்</item>
+    </plurals>
+</resources>

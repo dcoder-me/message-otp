@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.mms.ui.conversation.AnimateInputPanel android:id="@id/media_picker_panel" android:background="?attroplusNavigationBarColor" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.android.mms.ui.mediapicker.PageIndicator android:id="@id/mediapicker_cpi" android:paddingBottom="@dimen/DP_16" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" app:dotSize="@dimen/DP_6" app:dotSpacing="@dimen/DP_3" app:dotStrokeWidth="0.70000005dp" />
+        <com.android.mms.ui.PagingAwareViewPager android:id="@id/mediapicker_view_pager" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@id/mediapicker_cpi" />
+    </RelativeLayout>
+</com.android.mms.ui.conversation.AnimateInputPanel>

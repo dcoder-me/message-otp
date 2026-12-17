@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory>
+        <com.coui.appcompat.preference.COUIInputPreference android:ellipsize="end" android:maxLength="20" android:title="@string/num_of_tip_off" android:selectable="false" android:key="key_number" android:summary="@string/num_of_tip_off" />
+        <com.coui.appcompat.preference.COUIInputPreference android:maxLength="25" android:title="@string/ted_bug_contact" android:selectable="false" android:key="key_contact" android:inputType="phone" app:couiHint="@string/ted_hint_contact_info" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory>
+        <com.oplus.mms.foundation.libui.widget.LayoutPreference android:layout="@layout/tip_off_multi_input" android:selectable="false" android:key="key_content" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.oplus.mms.foundation.libui.widget.LayoutPreference android:layout="@layout/layout_teddy_brand" android:selectable="false" android:key="key_brand" />
+</PreferenceScreen>

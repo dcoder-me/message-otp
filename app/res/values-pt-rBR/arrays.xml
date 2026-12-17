@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="compose_add_contact">
+        <item>Enviar mensagem</item>
+        <item>vCard</item>
+    </string-array>
+    <string-array name="dial_reply_messages_exp">
+        <item>Desculpe, não posso atender agora.</item>
+        <item>Posso retornar a ligação mais tarde?</item>
+        <item>Não posso atender, pode ligar depois?</item>
+        <item>Já estou chegando.</item>
+    </string-array>
+    <string-array name="empty_subject_strings">
+        <item>sem assunto</item>
+        <item>sem assunto</item>
+    </string-array>
+    <string-array name="prefEntries_mms_size">
+        <item>50 KB</item>
+        <item>100 KB</item>
+        <item>150 KB</item>
+        <item>200 KB</item>
+        <item>300 KB</item>
+    </string-array>
+    <string-array name="prefEntries_mms_validity">
+        <item>2 dias</item>
+        <item>3 dias</item>
+        <item>Máximo</item>
+    </string-array>
+    <string-array name="prefEntries_set_sms_input_mode">
+        <item>Sistema alfabético GSM</item>
+        <item>Unicode</item>
+        <item>Automático</item>
+    </string-array>
+    <string-array name="prefEntries_sms_validity">
+        <item>Não definido</item>
+        <item>1 hora</item>
+        <item>6 horas</item>
+        <item>12 horas</item>
+        <item>1 dia</item>
+        <item>Máximo</item>
+    </string-array>
+    <string-array name="prefValues_mms_size">
+        <item>50</item>
+        <item>100</item>
+        <item>150</item>
+        <item>200</item>
+        <item>300</item>
+    </string-array>
+    <string-array name="prefValues_mms_validity">
+        <item>2</item>
+        <item>3</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="prefValues_sms_validity">
+        <item>-1</item>
+        <item>11</item>
+        <item>71</item>
+        <item>143</item>
+        <item>167</item>
+        <item>255</item>
+    </string-array>
+</resources>

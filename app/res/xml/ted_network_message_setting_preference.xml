@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/pref_title_network_message_service" android:key="pref_key_smart_root"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_smart_category" app:isFirstCategory="true" app:top_margin_type="small">
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/smart_message_recognition" android:key="pref_key_smart_message_service" android:summary="@string/pref_key_subtitle_smart_message_recognition" android:defaultValue="true" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/pref_key_cardview" android:key="pref_key_smart_message_cardview" android:summary="@string/pref_key_subtitle_cardview" android:dependency="pref_key_smart_message_service" android:defaultValue="true" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:enabled="true" android:layout="@layout/coui_preference" android:title="@string/ted_warning_verification_setting_pref_title" android:key="pref_key_forbid_read_verification_code" android:summary="@string/ted_warning_verification_setting_pref_subtitle" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_network_key_auto_sms_category" app:isPreferenceVisible="false">
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/pref_key_auto_sms_title" android:key="pref_network_key_auto_sms" android:defaultValue="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_network_key_information_receiving_range_category" app:isFirstCategory="true" app:isPreferenceVisible="false">
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/pref_key_information_receiving_range_title" android:key="pref_network_key_information_receiving_range" android:defaultValue="true" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_receive_servicenumber_category" app:isFirstCategory="true" app:isPreferenceVisible="false">
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/ted_setting_push_switch_title" android:key="pref_key_receive_servicenumber" android:summary="@string/pref_key_subtitle_service_message" android:defaultValue="true" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_network_message_category">
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/smart_pref_title_network_message_service_new" android:key="pref_key_network_message_service" android:summary="@string/service_message_menu_summary" android:defaultValue="true" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/smart_pref_title_select_activation_number_v2" android:key="pref_select_activation_number_jump" app:couiAssignmentColor="?couiColorLabelSecondary" app:coui_jump_mark="@null" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/shop_blacklist_activity_title" android:key="pref_shop_blacklist_jump" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_user_protocol_category">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/collect_personal_info_checklist" android:key="pref_key_collect_personal_info_checklist" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/third_part_info_share_checklist" android:key="pref_key_third_part_info_share_checklist" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_about_network_message_category">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/ted_sms_parse_about_title" android:key="pref_key_about_network_message_jump" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <androidx.preference.Preference android:layout="@layout/oplus_preference_bottom" android:selectable="false" />
+</PreferenceScreen>

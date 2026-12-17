@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">වලංගු නොවන සම්බන්ධතා</item>
+        <item quantity="other">වලංගු නොවන සම්බන්ධතා</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">ඇමුණුම් %d ක් යැවීමට සුදානම්</item>
+        <item quantity="other">ඇමුණුම් %d ක් යැවීමට සුදානම්</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d අයිතමයක්, %2$s</item>
+        <item quantity="other">අයිතම %1$d ක්, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d ඇමුණුමක් සුරැකීමට අසමත් විය</item>
+        <item quantity="other">ඇමුණුම් %d ක් සුරැකීමට අසමත් විය</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">පිටුව %2$d න් %1$d</item>
+        <item quantity="other">පිටුව %2$d න් %1$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d සබඳතාවක්</item>
+        <item quantity="other">සබඳතා %1$d ක්</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">%d දිනක් තුළ මකනු ලැබේ</item>
+        <item quantity="other">osk %d ක් තුළ මකනු ලැබේ</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">මෙම උපාංගයෙන් %s පණිවුඩයක් මැකෙනු ඇත. මකන ලද පණිවුඩ \"මෑතදී මකන ලද\" තුළ දින 30 ක් තිස්සේ තබාගනු ලැබේ.</item>
+        <item quantity="other">මෙම උපාංගයෙන් පණිවුඩ %s ක් මැකෙනු ඇත. මකන ලද පණිවුඩ \"මෑතදී මකන ලද\" තුළ දින 30 ක් තිස්සේ තබාගනු ලැබේ.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s පණිවුඩයක් මකන්න ද?</item>
+        <item quantity="other">පණිවුඩ %s ක් මකන්න ද?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s සංවාදයක් මෙම උපාංගයෙන් මැකෙනු ඇත. මකන ලද සංවාද \"මෑතදී මකන ලද\" තුළ දින 30 ක් තිස්සේ තබාගනු ලැබේ.</item>
+        <item quantity="other">සංවාද %s ක් මෙම උපාංගයෙන් මැකෙනු ඇත. මකන ලද සංවාද \"මෑතදී මකන ලද\" තුළ දින 30 ක් තිස්සේ තබාගනු ලැබේ.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s සංවාදයක් මකන්න ද?</item>
+        <item quantity="other">සංවාද %s ක් මකන්න ද?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d පණිවුඩයක් ප්‍රතිසාධනය කරන්න ද?</item>
+        <item quantity="other">පණිවුඩ %d ක් ප්‍රතිසාධනය කරන්න ද?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">මූල පද %1$s</item>
+        <item quantity="other">මූල පද %1$s</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">නව දැනුම්දීම් %dක්</item>
+        <item quantity="other">නව දැනුම්දීම් %dක්</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d පණිවුඩයක් අවහිර කළා</item>
+        <item quantity="other">%1$d ක් අවහිර කළා</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s නොකියවූ]</item>
+        <item quantity="other">[%1$s නොකියවූ]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">නව පණිවිඩ %d</item>
+        <item quantity="other">නව පණිවිඩ %d</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">මිනිත්තු %d</item>
+        <item quantity="other">මිනි. %d</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d සංවාදයක්</item>
+        <item quantity="other">සංවාද %d ක්</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d පණිවුඩයක්</item>
+        <item quantity="other">පණිවුඩ %d ක්</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d සේවා සංවාද රොබෝ වැඩසටහනක් හමු විය</item>
+        <item quantity="other">සේවා සංවාද රොබෝ වැඩසටහන් %1$d ක් හමු විය</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d සංවාදයක් ප්‍රතිසාධනය කරන්න ද?</item>
+        <item quantity="other">සංවාද %d ක් ප්‍රතිසාධනය කරන්න ද?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d නව දැනුම්දීමක්</item>
+        <item quantity="other">නව දැනුම්දීම් %d ක්</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s සංවාදයක් මෙම උපාංගයෙන් ස්ථිරවම මැකෙනු ඇත.</item>
+        <item quantity="other">සංවාද %s ක් මෙම උපාංගයෙන් ස්ථිරවම මැකෙනු ඇත.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s පණිවුඩයක් මෙම උපාංගයෙන් ස්ථිරවම මැකෙනු ඇත.</item>
+        <item quantity="other">පණිවුඩ %s ක් මෙම උපාංගයෙන් ස්ථිරවම මැකෙනු ඇත.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d පණිවුඩයක්]</item>
+        <item quantity="other">[පණිවුඩ %1$d ක්]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d අවස්ථාවක්</item>
+        <item quantity="other">අවස්ථා %d ක්</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d සබඳතාවක්</item>
+        <item quantity="other">සබඳතා %d ක්</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">සහභාගිවන්නන් %d</item>
+        <item quantity="other">සහභාගිවන්නන් %d</item>
+    </plurals>
+</resources>

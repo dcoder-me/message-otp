@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/mms_dr_menu_copy_text" android:id="@id/action_copy_text" android:visible="true" android:title="@string/copy_text" />
+    <item android:icon="@drawable/mms_dr_menu_restore" android:id="@id/action_recover" android:visible="true" android:title="@string/recover_message" />
+    <item android:icon="@drawable/mms_dr_menu_action_delete" android:id="@id/action_remove_message" android:visible="true" android:title="@string/oplus_del" />
+</menu>

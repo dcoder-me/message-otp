@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/msg_download_controls" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/mms_download_distance"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/btn_download_msg" android:background="@drawable/msg_dr_download" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/click_download" />
+    <ImageView android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/btn_download_msg_failed" android:background="@drawable/mms_ic_message_send_failed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/click_download" />
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/label_downloading" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:id="@id/label_progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/msg_ic_down_loading" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory app:isFirstCategory="true">
+        <com.coui.appcompat.preference.COUICheckBoxPreference android:title="@string/auto_delete_message_setting_net_message_title" android:key="pref_key_auto_delete_net_message" android:summary="@string/auto_delete_message_setting_net_message_desc" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUICheckBoxPreference android:title="@string/auto_delete_message_setting_vcode_title" android:key="pref_vcode_auto_delete" android:summary="@string/auto_delete_message_setting_vcode_desc" android:defaultValue="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreference android:layout="@layout/coui_pager_footer_preference" android:selectable="false" android:key="key_auto_delete_setting_foot" android:summary="@string/auto_delete_message_description_v2" />
+</androidx.preference.PreferenceScreen>

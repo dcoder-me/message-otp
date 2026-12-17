@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.mms.ui.CustomAudioAttachmentView android:id="@id/message_audio_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:layoutWidthMax="@dimen/attachment_message_view_width" />
+    <ImageView android:gravity="end" android:layout_gravity="center" android:id="@id/img_unplayed" android:visibility="gone" android:clickable="false" android:layout_width="@dimen/red_dot_min_width_height" android:layout_height="@dimen/red_dot_min_width_height" android:src="@drawable/mms_dr_audio_msg_unread_red_dot" android:scaleType="centerCrop" android:layout_marginStart="@dimen/send_fail_indicator_marginEnd" />
+</LinearLayout>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_top_category" app:top_margin_type="small">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/rcs_message_5G" android:key="pref_key_rcs_settings">
+            <intent android:targetPackage="com.android.mms" android:targetClass="com.oplus.rcs.ui.setting.RcsSettingActivity">
+                <extra android:name="package" android:value="com.android.mms" />
+                <extra android:name="navigate_title_text" android:value="@string/app_label" />
+            </intent>
+        </com.coui.appcompat.preference.COUIJumpPreference>
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/chat" android:key="pref_key_config_ust_rcs_settings" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/config_rcs_server_info" android:key="pref_key_config_server_info">
+            <intent android:targetPackage="com.android.mms" android:targetClass="com.oplus.rcs.ui.setting.ConfigServerInfoSettingActivity">
+                <extra android:name="package" android:value="com.android.mms" />
+                <extra android:name="navigate_title_text" android:value="@string/app_label" />
+            </intent>
+        </com.coui.appcompat.preference.COUIJumpPreference>
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/advanced_message" android:key="pref_key_rcs_google_settings" android:summary="@string/advanced_message_summary">
+            <intent android:targetPackage="com.android.mms" android:targetClass="com.oplus.rcs.ui.setting.RcsGoogleSettingActivity">
+                <extra android:name="package" android:value="com.android.mms" />
+                <extra android:name="navigate_title_text" android:value="@string/app_label" />
+            </intent>
+        </com.coui.appcompat.preference.COUIJumpPreference>
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/smart_message_recognition_new" android:key="pref_key_network_message_setting">
+            <intent android:targetPackage="com.android.mms" android:action="com.ted.sdk.intent.NETWORK_MESSAGE_SERVICE_SETTING">
+                <extra android:name="package" android:value="com.android.mms" />
+                <extra android:name="navigate_title_text" android:value="@string/pref_title_network_message_service" />
+            </intent>
+        </com.coui.appcompat.preference.COUIJumpPreference>
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/smart_message_recognition" android:key="pref_key_ted_sms_parse_setting" app:isPreferenceVisible="false">
+            <intent android:targetPackage="com.android.mms" android:action="com.ted.sdk.intent.NETWORK_MESSAGE_SERVICE_SETTING">
+                <extra android:name="package" android:value="com.android.mms" />
+                <extra android:name="navigate_title_text" android:value="@string/pref_title_smart_message_service" />
+            </intent>
+        </com.coui.appcompat.preference.COUIJumpPreference>
+        <com.coui.appcompat.preference.COUISwitchPreference android:layout="@layout/coui_preference" android:title="@string/pref_title_check_url" android:key="pref_key_check_url_switch" android:summary="@string/pref_subtitle_online_check_url_tips" android:defaultValue="true" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/pref_key_get_send_report" android:key="pref_key_get_send_report" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/pref_key_get_send_report" android:key="pref_key_get_send_report_multi" />
+        <com.coui.appcompat.preference.COUIMenuPreference android:persistent="false" android:title="@string/pref_title_mms_auto_retrieval" android:key="pref_key_mms_auto_download" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/pref_title_mms_auto_retrieval" android:key="pref_key_mms_auto_download_multi" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:layout="@layout/coui_preference" android:title="@string/receive_class_zero_sms" android:key="pref_key_class_zero" android:summary="@string/pref_key_subtitle_message_from_operator_when_in_call_v1" android:defaultValue="true" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/pref_title_wappush_enable" android:key="pref_key_wappush_enable" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_middle_category">
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/pref_conversation_list_display_tab" android:key="pref_conversation_list_tab" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/pref_title_slide_delete" android:key="pref_conversation_tab_mode_slide_delete" android:summary="@string/pref_summery_slide_delete" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:persistent="false" android:title="@string/recently_deleted" android:key="pref_recycle_bin_switch" android:summary="@string/message_recycle_bin_description_v2" app:keywords="@string/message_recycle_bin" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/auto_delete_message" android:key="pref_key_auto_delete_message">
+            <intent android:targetPackage="com.android.mms" android:targetClass="com.oplus.mms.activity.AutoDeleteMessageSettingActivity">
+                <extra android:name="package" android:value="com.android.mms" />
+            </intent>
+        </com.coui.appcompat.preference.COUIJumpPreference>
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/block_rule_settings" android:key="pref_key_block_rule_settings" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/pref_manage_notifications" android:key="pref_key_manage_notifications" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:layout="@layout/coui_preference" android:title="@string/advanced_settings_activity_title" android:key="pref_key_setting_advanced">
+            <intent android:targetPackage="com.android.mms" android:action="com.android.mms.ui.MessagingPreferenceActivity">
+                <extra android:name="package" android:value="com.android.mms" />
+                <extra android:name="navigate_title_text" android:value="@string/app_label" />
+            </intent>
+        </com.coui.appcompat.preference.COUIJumpPreference>
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_bottom_category">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/about_message_new" android:key="pref_key_about" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/collect_personal_info_checklist" android:key="pref_key_collect_personal_info_checklist" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/third_part_info_share_checklist" android:key="pref_key_third_part_info_share_checklist" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/privacy" android:key="pref_key_privacy" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/help_feedback" android:key="pref_key_feedback" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <androidx.preference.Preference android:layout="@layout/oplus_preference_bottom" android:selectable="false" />
+</androidx.preference.PreferenceScreen>

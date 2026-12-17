@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.mms.ui.attachment.MessageAsyncVideoView android:layout_width="wrap_content" android:layout_height="wrap_content" android:forceDarkAllowed="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.mms.ui.AsyncImageView android:id="@id/message_video_thumbnail_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" app:cornerRadius="@dimen/DP_9" style="@style/AttachmentViewStyle" />
+    <LinearLayout android:layout_gravity="start|bottom" android:orientation="horizontal" android:background="@drawable/mms_bg_attachment_video" android:padding="@dimen/DP_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/DP_6" android:layout_marginStart="@dimen/DP_5">
+        <ImageView android:layout_gravity="center_vertical" android:layout_width="@dimen/DP_10" android:layout_height="@dimen/DP_10" android:src="@drawable/mms_ic_video_play" />
+        <TextView android:textSize="@dimen/DP_9" android:textColor="@color/mms_color_white" android:layout_gravity="center_vertical" android:id="@id/message_video_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:lines="1" android:fontFamily="sans-serif-medium" />
+    </LinearLayout>
+    <ImageView android:id="@id/message_id_close" android:contentDescription="@string/delete" style="@style/AttachmentCloseStyle" />
+</com.oplus.mms.ui.attachment.MessageAsyncVideoView>

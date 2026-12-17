@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/message_block_rule" android:key="pref_key_block_message_root"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_use_sim1_rule" app:isFirstCategory="true">
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/use_sim1_rule" android:key="pref_key_use_sim1_rule_switch" android:defaultValue="true" android:disableDependentsState="true" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_block_messages" app:isFirstCategory="true">
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/settings_interception_spam_title" android:key="pref_key_smart_interception" android:defaultValue="true" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/settings_interception_advertising_information" android:key="pref_key_ad_interception" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/settings_interception_unknown_number_information" android:key="pref_key_strange_number_interception" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUISwitchWithDividerPreference android:title="@string/settings_interception_mms_information" android:key="pref_key_mms_interception" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/settings_block_overseas_unknown_number_information" android:key="pref_key_overseas_unknown_number_interception" app:couiAssignment="@string/not_open" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_keywords_category">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/settings_custom_keywords_interception_title" android:key="pref_key_keywords_interception" app:couiAssignment="@string/no_key_words" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/settings_custom_keywords_wt_interception_title" android:key="pref_key_keywords_wt_interception" app:couiAssignment="@string/no_key_words" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_interception_notification_category">
+        <com.coui.appcompat.preference.COUIMenuPreference android:persistent="true" android:entries="@array/notification_options_when_interception_arr" android:title="@string/remind_when_interception" android:key="pref_key_interception_notification" android:entryValues="@array/intercept_notification_values" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_message_block_improvement_category">
+        <com.coui.appcompat.preference.COUISwitchPreference android:persistent="false" android:title="@string/message_block_improvement_setting_title" android:key="pref_key_message_block_improvement" android:summary="@string/message_block_improvement_setting_summary" android:defaultValue="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <androidx.preference.Preference android:layout="@layout/oplus_preference_bottom" android:selectable="false" />
+</androidx.preference.PreferenceScreen>

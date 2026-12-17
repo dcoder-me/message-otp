@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Ongeldig contact</item>
+        <item quantity="other">Ongeldige contacten</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Eén bijlage klaar voor verzenden</item>
+        <item quantity="other">%d bijlagen klaar voor verzenden</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d item, %2$s</item>
+        <item quantity="other">%1$d items, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Opslaan van %d bijlage is mislukt</item>
+        <item quantity="other">Opslaan van %d bijlagen is mislukt</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="one">Probeer het over %d seconde opnieuw</item>
+        <item quantity="other">Probeer het over %d seconden opnieuw</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Pagina %1$d van %2$d</item>
+        <item quantity="other">Pagina %1$d van %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d contact</item>
+        <item quantity="other">%1$d contacten</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Verwijderen over %d dag</item>
+        <item quantity="other">Verwijderen over %d dagen</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s bericht wordt van dit apparaat verwijderd. Verwijderde berichten worden 30 dagen in \"Recent verwijderd\" bewaard.</item>
+        <item quantity="other">%s berichten worden van dit apparaat verwijderd. Verwijderde berichten worden 30 dagen in \"Recent verwijderd\" bewaard.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">%s bericht verwijderen?</item>
+        <item quantity="other">%s berichten verwijderen?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s-gesprek wordt van dit apparaat verwijderd. Verwijderde gesprekken worden 30 dagen in \"Recent verwijderd\" bewaard.</item>
+        <item quantity="other">%s-gesprekken worden van dit apparaat verwijderd. Verwijderde gesprekken worden 30 dagen in \"Recent verwijderd\" bewaard.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">%s gesprek verwijderen?</item>
+        <item quantity="other">%s gesprekken verwijderen?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">%d bericht herstellen?</item>
+        <item quantity="other">%d berichten herstellen?</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="one">U kunt niet meer dan %d ontvanger toevoegen</item>
+        <item quantity="other">U kunt niet meer dan %d ontvangers toevoegen</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s trefwoord</item>
+        <item quantity="other">%1$s trefwoorden</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="one">Voeg maximaal %d ontvanger toe</item>
+        <item quantity="other">Voeg maximaal %d ontvangers toe</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nieuwe melding</item>
+        <item quantity="other">%d nieuwe meldingen</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d bericht geblokkeerd</item>
+        <item quantity="other">%1$d berichten geblokkeerd</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s ongelezen]</item>
+        <item quantity="other">[%1$s ongelezen]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Nieuw bericht</item>
+        <item quantity="other">%d nieuwe berichten</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d min.</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d chat</item>
+        <item quantity="other">%d chats</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d bericht</item>
+        <item quantity="other">%d berichten</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d servicechatbot gevonden</item>
+        <item quantity="other">%1$d servicechatbots gevonden</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">%d gesprek herstellen?</item>
+        <item quantity="other">%d gesprek herstellen?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d nieuwe melding</item>
+        <item quantity="other">%d nieuwe meldingen</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s gesprek wordt permanent van dit apparaat verwijderd.</item>
+        <item quantity="other">%s gesprekken worden permanent van dit apparaat verwijderd.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s bericht wordt permanent van dit apparaat verwijderd.</item>
+        <item quantity="other">%s berichten worden permanent van dit apparaat verwijderd.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d bericht]</item>
+        <item quantity="other">[%1$d berichten]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d afspraak</item>
+        <item quantity="other">%d afspraken</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d contact</item>
+        <item quantity="other">%d contacten</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d deelnemer</item>
+        <item quantity="other">%d deelnemers</item>
+    </plurals>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<appInfos>
+    <!-- version number -->
+    <version version_code="1"/>
+
+    <country country_code="91"/>
+    <country region="IN"/>
+
+    <!-- notification phone number rule -->
+    <rule_notice_number start_number="140,1800,1801"/>
+    <rule_notice_number special_number=""/>
+
+    <!-- common phone number rule-->
+    <rule_common_number number_count="10"/>
+    <rule_common_number special_number=""/>
+
+</appInfos>

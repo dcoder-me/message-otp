@@ -1,0 +1,14 @@
+.class synthetic Lorg/oconscrypt/metrics/ReflexiveStatsEvent$1;
+.super Ljava/lang/Object;
+.source "ReflexiveStatsEvent.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lorg/oconscrypt/metrics/ReflexiveStatsEvent;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1008
+    name = null
+.end annotation

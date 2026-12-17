@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="zero">872540_Invalid contacts</item>
+        <item quantity="one">128756_Invalid contact</item>
+        <item quantity="two">872543_Invalid contacts</item>
+        <item quantity="few">872541_Invalid contacts</item>
+        <item quantity="many">872542_Invalid contacts</item>
+        <item quantity="other">836499_Invalid contacts</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="zero">872548_%d attachments ready to send</item>
+        <item quantity="one">128785_One attachment ready to send</item>
+        <item quantity="two">872551_%d attachments ready to send</item>
+        <item quantity="few">872549_%d attachments ready to send</item>
+        <item quantity="many">872550_%d attachments ready to send</item>
+        <item quantity="other">836501_%d attachments ready to send</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="zero">877017_%1$d items, %2$s</item>
+        <item quantity="one">862934_%1$d item, %2$s</item>
+        <item quantity="two">877020_%1$d items, %2$s</item>
+        <item quantity="few">877018_%1$d items, %2$s</item>
+        <item quantity="many">877019_%1$d items, %2$s</item>
+        <item quantity="other">862933_%1$d items, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="zero">872516_Failed to save %d attachments</item>
+        <item quantity="one">128654_Failed to save %d attachment</item>
+        <item quantity="two">872519_Failed to save %d attachments</item>
+        <item quantity="few">872517_Failed to save %d attachments</item>
+        <item quantity="many">872518_Failed to save %d attachments</item>
+        <item quantity="other">836493_Failed to save %d attachments</item>
+    </plurals>
+    <plurals name="beidou_message_need_time">
+        <item quantity="zero">1091234_Try again in %d seconds</item>
+        <item quantity="one">1091233_Try again in %d second</item>
+        <item quantity="two">1091236_Try again in %d seconds</item>
+        <item quantity="few">1091235_Try again in %d seconds</item>
+        <item quantity="many">1091237_Try again in %d seconds</item>
+        <item quantity="other">1091232_Try again in %d seconds</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="zero">1057060_Page %1$d of %2$d</item>
+        <item quantity="one">1057058_Page %1$d of %2$d</item>
+        <item quantity="two">1057062_Page %1$d of %2$d</item>
+        <item quantity="few">1057061_Page %1$d of %2$d</item>
+        <item quantity="many">1057063_Page %1$d of %2$d</item>
+        <item quantity="other">1057059_Page %1$d of %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="zero">881966_%1$d contacts</item>
+        <item quantity="one">881965_%1$d contact</item>
+        <item quantity="two">881968_%1$d contacts</item>
+        <item quantity="few">881967_%1$d contacts</item>
+        <item quantity="many">881969_%1$d contacts</item>
+        <item quantity="other">881964_%1$d contacts</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="zero">1007114_Deleting in %d days</item>
+        <item quantity="one">1007112_Deleting in %d day</item>
+        <item quantity="two">1007116_Deleting in %d days</item>
+        <item quantity="few">1007115_Deleting in %d days</item>
+        <item quantity="many">1007117_Deleting in %d days</item>
+        <item quantity="other">1007113_Deleting in %d days</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="zero">1006964_%s messages will be deleted from this device. Deleted messages are kept in \"Recently deleted\" for 30 days.</item>
+        <item quantity="one">1006962_%s message will be deleted from this device. Deleted messages are kept in \"Recently deleted\" for 30 days.</item>
+        <item quantity="two">1006966_%s messages will be deleted from this device. Deleted messages are kept in \"Recently deleted\" for 30 days.</item>
+        <item quantity="few">1006965_%s messages will be deleted from this device. Deleted messages are kept in \"Recently deleted\" for 30 days.</item>
+        <item quantity="many">1006967_%s messages will be deleted from this device. Deleted messages are kept in \"Recently deleted\" for 30 days.</item>
+        <item quantity="other">1006963_%s messages will be deleted from this device. Deleted messages are kept in \"Recently deleted\" for 30 days.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="zero">1007021_Delete %s messages?</item>
+        <item quantity="one">1007020_Delete %s message?</item>
+        <item quantity="two">1007023_Delete %s messages?</item>
+        <item quantity="few">1007022_Delete %s messages?</item>
+        <item quantity="many">1007024_Delete %s messages?</item>
+        <item quantity="other">1007019_Delete %s messages?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="zero">1006972_%s conversations will be deleted from this device. Deleted conversations are kept in \"Recently deleted\" for 30 days.</item>
+        <item quantity="one">1006970_%s conversation will be deleted from this device. Deleted conversations are kept in \"Recently deleted\" for 30 days.</item>
+        <item quantity="two">1006974_%s conversations will be deleted from this device. Deleted conversations are kept in \"Recently deleted\" for 30 days.</item>
+        <item quantity="few">1006973_%s conversations will be deleted from this device. Deleted conversations are kept in \"Recently deleted\" for 30 days.</item>
+        <item quantity="many">1006975_%s conversations will be deleted from this device. Deleted conversations are kept in \"Recently deleted\" for 30 days.</item>
+        <item quantity="other">1006971_%s conversations will be deleted from this device. Deleted conversations are kept in \"Recently deleted\" for 30 days.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="zero">1006978_Delete %s conversations?</item>
+        <item quantity="one">1006976_Delete %s conversation?</item>
+        <item quantity="two">1006980_Delete %s conversations?</item>
+        <item quantity="few">1006979_Delete %s conversations?</item>
+        <item quantity="many">1006981_Delete %s conversations?</item>
+        <item quantity="other">1006977_Delete %s conversations?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="zero">1013361_Recover %d messages?</item>
+        <item quantity="one">1013360_Recover %d message?</item>
+        <item quantity="two">1013363_Recover %d messages?</item>
+        <item quantity="few">1013362_Recover %d messages?</item>
+        <item quantity="many">1013364_Recover %d messages?</item>
+        <item quantity="other">1013359_Recover %d messages?</item>
+    </plurals>
+    <plurals name="exceed_max_recipients">
+        <item quantity="zero">1091184_No more than %d recipients can be added</item>
+        <item quantity="one">1091183_No more than %d recipient can be added</item>
+        <item quantity="two">1091186_No more than %d recipients can be added</item>
+        <item quantity="few">1091185_No more than %d recipients can be added</item>
+        <item quantity="many">1091187_No more than %d recipients can be added</item>
+        <item quantity="other">1091182_No more than %d recipients can be added</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="zero">871708_%1$s keywords</item>
+        <item quantity="one">76364_%1$s keyword</item>
+        <item quantity="two">871711_%1$s keywords</item>
+        <item quantity="few">871709_%1$s keywords</item>
+        <item quantity="many">871710_%1$s keywords</item>
+        <item quantity="other">836157_%1$s keywords</item>
+    </plurals>
+    <plurals name="max_recipient_hint_v1">
+        <item quantity="zero">1136546_Add up to %d recipients</item>
+        <item quantity="one">1136545_Add up to %d recipient</item>
+        <item quantity="two">1136548_Add up to %d recipients</item>
+        <item quantity="few">1136547_Add up to %d recipients</item>
+        <item quantity="many">1136549_Add up to %d recipients</item>
+        <item quantity="other">1136544_Add up to %d recipients</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="zero">872008_ %1$d messages blocked</item>
+        <item quantity="one">93545_ %1$d message blocked</item>
+        <item quantity="two">872011_ %1$d messages blocked</item>
+        <item quantity="few">872009_ %1$d messages blocked</item>
+        <item quantity="many">872010_ %1$d messages blocked</item>
+        <item quantity="other">836284_ %1$d messages blocked</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="zero">871612_[%1$s unread]</item>
+        <item quantity="one">71625_[%1$s unread]</item>
+        <item quantity="two">871615_[%1$s unread]</item>
+        <item quantity="few">871613_[%1$s unread]</item>
+        <item quantity="many">871614_[%1$s unread]</item>
+        <item quantity="other">836107_[%1$s unread]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="zero">872592_%d new messages</item>
+        <item quantity="one">128906_New message</item>
+        <item quantity="two">872595_%d new messages</item>
+        <item quantity="few">872593_%d new messages</item>
+        <item quantity="many">872594_%d new messages</item>
+        <item quantity="other">836513_%d new messages</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="zero">872608_%d mins</item>
+        <item quantity="one">128984_%d min</item>
+        <item quantity="two">872611_%d mins</item>
+        <item quantity="few">872609_%d mins</item>
+        <item quantity="many">872610_%d mins</item>
+        <item quantity="other">836517_%d min</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="zero">912265_%d chats</item>
+        <item quantity="one">912264_%d chat</item>
+        <item quantity="two">912267_%d chats</item>
+        <item quantity="few">912266_%d chats</item>
+        <item quantity="many">912268_%d chats</item>
+        <item quantity="other">912263_%d chats</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="zero">912271_%d messages</item>
+        <item quantity="one">912270_%d message</item>
+        <item quantity="two">912273_%d messages</item>
+        <item quantity="few">912272_%d messages</item>
+        <item quantity="many">912274_%d messages</item>
+        <item quantity="other">912269_%d messages</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="zero">900567_%1$d service chatbots found</item>
+        <item quantity="one">900566_%1$d service chatbot found</item>
+        <item quantity="two">900569_%1$d service chatbots found</item>
+        <item quantity="few">900568_%1$d service chatbots found</item>
+        <item quantity="many">900570_%1$d service chatbots found</item>
+        <item quantity="other">900565_%1$d service chatbots found</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="zero">1013367_Recover %d conversations?</item>
+        <item quantity="one">1013366_Recover %d conversation?</item>
+        <item quantity="two">1013369_Recover %d conversations?</item>
+        <item quantity="few">1013368_Recover %d conversations?</item>
+        <item quantity="many">1013370_Recover %d conversations?</item>
+        <item quantity="other">1013365_Recover %d conversations?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="zero">1125812_%d new notifications</item>
+        <item quantity="one">1125811_%d new notification</item>
+        <item quantity="two">1125814_%d new notifications</item>
+        <item quantity="few">1125813_%d new notifications</item>
+        <item quantity="many">1125815_%d new notifications</item>
+        <item quantity="other">1125810_%d new notifications</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="zero">1006984_%s conversations will be permanently deleted from this device.</item>
+        <item quantity="one">1006983_%s conversation will be permanently deleted from this device.</item>
+        <item quantity="two">1006986_%s conversations will be permanently deleted from this device.</item>
+        <item quantity="few">1006985_%s conversations will be permanently deleted from this device.</item>
+        <item quantity="many">1006987_%s conversations will be permanently deleted from this device.</item>
+        <item quantity="other">1006982_%s conversations will be permanently deleted from this device.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="zero">1007014_%s messages will be permanently deleted from this device.</item>
+        <item quantity="one">1007013_%s message will be permanently deleted from this device.</item>
+        <item quantity="two">1007016_%s messages will be permanently deleted from this device.</item>
+        <item quantity="few">1007015_%s messages will be permanently deleted from this device.</item>
+        <item quantity="many">1007017_%s messages will be permanently deleted from this device.</item>
+        <item quantity="other">1007012_%s messages will be permanently deleted from this device.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="zero">1021866_[%1$d messages]</item>
+        <item quantity="one">1021864_[%1$d message]</item>
+        <item quantity="two">1021868_[%1$d messages]</item>
+        <item quantity="few">1021867_[%1$d messages]</item>
+        <item quantity="many">1021869_[%1$d messages]</item>
+        <item quantity="other">1021865_[%1$d messages]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="zero">902428_%d events</item>
+        <item quantity="one">902427_%d event</item>
+        <item quantity="two">902430_%d events</item>
+        <item quantity="few">902429_%d events</item>
+        <item quantity="many">902431_%d events</item>
+        <item quantity="other">902426_%d events</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="zero">872544_%d contacts</item>
+        <item quantity="one">128772_%d contact</item>
+        <item quantity="two">872547_%d contacts</item>
+        <item quantity="few">872545_%d contacts</item>
+        <item quantity="many">872546_%d contacts</item>
+        <item quantity="other">836500_%d contacts</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="zero">872604_%d participants</item>
+        <item quantity="one">128931_%d participant</item>
+        <item quantity="two">872607_%d participants</item>
+        <item quantity="few">872605_%d participants</item>
+        <item quantity="many">872606_%d participants</item>
+        <item quantity="other">836516_%d participants</item>
+    </plurals>
+</resources>

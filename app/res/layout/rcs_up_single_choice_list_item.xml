@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.preference.COUICheckedLinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatCheckedTextView android:ellipsize="marquee" android:gravity="center_vertical" android:id="@id/content" android:layout_width="match_parent" android:layout_height="wrap_content" android:checkMark="?android:listChoiceIndicatorSingle" android:minHeight="@dimen/attr_listPreferredItemHeightSmall" android:paddingStart="@dimen/content_left_right_distance" android:paddingEnd="@dimen/content_left_right_distance" style="@style/LargeTextStyle" />
+    <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/SP_10" android:textColor="@color/mms_color_gray" android:id="@id/hint" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="-10.0dp" android:paddingStart="@dimen/content_left_right_distance" android:paddingEnd="@dimen/content_left_right_distance" />
+</com.coui.appcompat.preference.COUICheckedLinearLayout>

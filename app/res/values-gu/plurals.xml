@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">અમાન્ય સંપર્કો</item>
+        <item quantity="other">અમાન્ય સંપર્કો</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">મોકલવા માટે %d જોડાણ તૈયાર છે</item>
+        <item quantity="other">મોકલવા માટે %d જોડાણ તૈયાર છે</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d જોડાણ સાચવી શક્યાં નથી</item>
+        <item quantity="other">%d જોડાણ સાચવી શક્યાં નથી</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d નવું નોટિફિકેશન</item>
+        <item quantity="other">%d નવા નોટિફિકેશન</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">%d નવા સંદેશા</item>
+        <item quantity="other">%d નવા સંદેશા</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d મિનિટ</item>
+        <item quantity="other">%d મિનિટ</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d સંપર્કો</item>
+        <item quantity="other">%d સંપર્કો</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d સહભાગીઓ</item>
+        <item quantity="other">%d સહભાગીઓ</item>
+    </plurals>
+</resources>

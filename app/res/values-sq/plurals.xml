@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Kontakt i pavlefshëm</item>
+        <item quantity="other">Kontakte të pavlefshme</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Një bashkëngjitje gati për dërgim</item>
+        <item quantity="other">%d bashkëngjitje gati për dërgim</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d bashkëngjitje nuk mund të ruhej</item>
+        <item quantity="other">%d bashkëngjitje nuk mund të ruheshin</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d njoftim i ri</item>
+        <item quantity="other">%d njoftime të reja</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Mesazh i ri</item>
+        <item quantity="other">%d mesazhe të reja</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d minutë</item>
+        <item quantity="other">%d minuta</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kontakt</item>
+        <item quantity="other">%d kontakte</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d pjesëmarrës</item>
+        <item quantity="other">%d pjesëmarrës</item>
+    </plurals>
+</resources>

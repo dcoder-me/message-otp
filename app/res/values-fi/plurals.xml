@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Virheellinen yhteystieto</item>
+        <item quantity="other">Virheelliset yhteystiedot</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Yksi liite valmiina lähetettäväksi</item>
+        <item quantity="other">%d liitettä valmiina lähetettäväksi</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d liitteen tallentaminen epäonnistui.</item>
+        <item quantity="other">%d liitteen tallentaminen epäonnistui.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d uusi ilmoitus</item>
+        <item quantity="other">%d uutta ilmoitusta</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Uusi viesti</item>
+        <item quantity="other">%d uutta viestiä</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d minuutti</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d yhteystieto</item>
+        <item quantity="other">%d yhteystietoa</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d osallistuja</item>
+        <item quantity="other">%d osallistujaa</item>
+    </plurals>
+</resources>

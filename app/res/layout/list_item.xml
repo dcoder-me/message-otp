@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:paddingTop="7.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerVertical="true" android:layout_marginStart="@dimen/DP_20">
+        <TextView android:textSize="@dimen/SP_15" android:textColor="@color/C20" android:ellipsize="end" android:id="@id/query_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_alignParentTop="true" android:textDirection="locale" android:textAlignment="viewStart" android:layout_marginEnd="@dimen/DP_16" android:layout_toStartOf="@id/distance" android:layout_alignParentStart="true" />
+        <TextView android:textSize="@dimen/SP_13" android:textColor="@color/C17" android:gravity="center_vertical" android:id="@id/distance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_alignBottom="@id/query_text" android:layout_alignParentTop="true" android:layout_marginEnd="@dimen/DP_18" android:layout_alignParentEnd="true" />
+        <TextView android:textSize="@dimen/SP_13" android:textColor="@color/C17" android:ellipsize="end" android:gravity="start|top" android:id="@id/address" android:paddingTop="1.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="2" android:layout_below="@id/query_text" android:lineSpacingExtra="3.0dp" android:textDirection="locale" android:textAlignment="viewStart" android:layout_marginEnd="@dimen/DP_18" android:layout_alignStart="@id/query_text" />
+    </RelativeLayout>
+</LinearLayout>

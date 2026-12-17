@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d element, %2$s</item>
+        <item quantity="other">%1$d elements, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Error en desar %d fitxer adjunt</item>
+        <item quantity="other">Error en desar %d fitxers adjunts</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Pàgina %1$d de %2$d</item>
+        <item quantity="other">Pàgina %1$d de %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d contacte</item>
+        <item quantity="other">%1$d contactes</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Se suprimiran en %d dia</item>
+        <item quantity="other">Se suprimiran en %d dies</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">"%s missatge se suprimirà d'aquest dispositiu. Els missatges suprimits es guarden a \"Suprimits recentment\" durant 30 dies."</item>
+        <item quantity="other">"%s missatges se suprimiran d'aquest dispositiu. Els missatges suprimits es guarden a \"Suprimits recentment\" durant 30 dies."</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Vols suprimir %s missatge?</item>
+        <item quantity="other">Vols suprimir %s missatges?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">"%s conversa se suprimirà permanentment d'aquest dispositiu. Les converses suprimides es guarden a \"Suprimits recentment\" durant 30 dies."</item>
+        <item quantity="other">"%s converses se suprimiran permanentment d'aquest dispositiu. Les converses suprimides es guarden a \"Suprimits recentment\" durant 30 dies."</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Vols suprimir %s conversa?</item>
+        <item quantity="other">Vols suprimir %s converses?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Vols recuperar %d missatge?</item>
+        <item quantity="other">Vols recuperar %d missatges?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s paraula clau</item>
+        <item quantity="other">%1$s paraules clau</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d missatge bloquejat</item>
+        <item quantity="other">%1$d missatges bloquejats</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s sense llegir]</item>
+        <item quantity="other">[%1$s sense llegir]</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d xat</item>
+        <item quantity="other">%d xats</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d missatge</item>
+        <item quantity="other">%d missatges</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">"S'ha trobat %1$d xatbot de serveis"</item>
+        <item quantity="other">"S'han trobat %1$d xatbots de serveis"</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Vols recuperar %d conversa?</item>
+        <item quantity="other">Vols recuperar %d converses?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d nova notificació</item>
+        <item quantity="other">%d noves notificacions</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">"%s conversa se suprimirà permanentment d'aquest dispositiu."</item>
+        <item quantity="other">"%s converses se suprimiran permanentment d'aquest dispositiu."</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">"%s missatge se suprimirà permanentment d'aquest dispositiu."</item>
+        <item quantity="other">"%s missatges se suprimiran permanentment d'aquest dispositiu."</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d missatge]</item>
+        <item quantity="other">[%1$d missatges]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d esdeveniment</item>
+        <item quantity="other">%d esdeveniments</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d contacte</item>
+        <item quantity="other">%d contactes</item>
+    </plurals>
+</resources>

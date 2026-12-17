@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">ទំនាក់ទំនងមិនត្រឹមត្រូវ</item>
+        <item quantity="other">ទំនាក់ទំនងមិនត្រឹមត្រូវ</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">ឯកសារភ្ជាប់មួយត្រៀមសម្រាប់ផ្ញើ</item>
+        <item quantity="other">ឯកសារភ្ជាប់ %d ត្រៀមសម្រាប់ផ្ញើ</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">មិនអាចរក្សាទុកឯកសារភ្ជាប់ %d</item>
+        <item quantity="other">មិនអាចរក្សាទុកឯកសារភ្ជាប់ %d</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">ការជូនដំណឹងថ្មី %d</item>
+        <item quantity="other">ការជូនដំណឹងថ្មី %d</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">សារថ្មី</item>
+        <item quantity="other">សារថ្មី %d</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d នាទី</item>
+        <item quantity="other">%d នាទី</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">ទំនាក់ទំនង %d</item>
+        <item quantity="other">ទំនាក់ទំនង %d</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">អ្នកចូលរួម %d នាក់</item>
+        <item quantity="other">អ្នកចូលរួម %d នាក់</item>
+    </plurals>
+</resources>

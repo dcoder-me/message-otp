@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:name="vector" android:height="36.0dp" android:width="36.0dp" android:viewportWidth="36.0" android:viewportHeight="36.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:name="bg" android:fillColor="?couiColorDivider" android:pathData="M 18 0 C 13.228 0 8.646 1.898 5.272 5.272 C 1.898 8.646 0 13.228 0 18 C 0 22.772 1.898 27.354 5.272 30.728 C 8.646 34.102 13.228 36 18 36 C 22.772 36 27.354 34.102 30.728 30.728 C 34.102 27.354 36 22.772 36 18 C 36 13.228 34.102 8.646 30.728 5.272 C 27.354 1.898 22.772 0 18 0 Z" />
+    <path android:name="add" android:fillColor="@color/coui_color_white" android:pathData="M 17.2 18.8 L 17.2 25.5 L 18.8 25.5 L 18.8 18.8 L 25.5 18.8 L 25.5 17.2 L 18.8 17.2 L 18.8 10.5 L 17.2 10.5 L 17.2 17.2 L 10.5 17.2 L 10.5 18.8 L 17.2 18.8 Z" />
+</vector>

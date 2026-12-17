@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Neveljavni stiki</item>
+        <item quantity="two">Neveljavni stiki</item>
+        <item quantity="few">Neveljavni stiki</item>
+        <item quantity="other">Neveljavni stiki</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">%d priloga je pripravljena za pošiljanje</item>
+        <item quantity="two">%d prilogi sta pripravljeni za pošiljanje</item>
+        <item quantity="few">%d priloge so pripravljene za pošiljanje</item>
+        <item quantity="other">%d prilog je pripravljenih za pošiljanje</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">%d priloge ni bilo mogoče shraniti</item>
+        <item quantity="two">%d prilog ni bilo mogoče shraniti</item>
+        <item quantity="few">%d prilog ni bilo mogoče shraniti</item>
+        <item quantity="other">%d prilog ni bilo mogoče shraniti</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d novo obvestilo</item>
+        <item quantity="two">%d novi obvestili</item>
+        <item quantity="few">%d nova obvestila</item>
+        <item quantity="other">%d novih obvestil</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">%d novo sporočilo</item>
+        <item quantity="two">%d novi sporočili</item>
+        <item quantity="few">%d nova sporočila</item>
+        <item quantity="other">%d novih sporočil</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d min</item>
+        <item quantity="two">%d min</item>
+        <item quantity="few">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d stik</item>
+        <item quantity="two">%d stika</item>
+        <item quantity="few">%d stiki</item>
+        <item quantity="other">%d stikov</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d udeleženec</item>
+        <item quantity="two">%d udeleženca</item>
+        <item quantity="few">%d udeleženci</item>
+        <item quantity="other">%d udeležencev</item>
+    </plurals>
+</resources>

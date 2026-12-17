@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/group_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.coui.appcompat.imageview.COUIRoundImageView android:layout_gravity="center_horizontal" android:id="@id/group_icon" android:background="@null" android:clickable="false" android:layout_width="@dimen/DP_104" android:layout_height="@dimen/DP_104" android:layout_marginTop="@dimen/DP_16" android:layout_marginBottom="@dimen/DP_20" android:layout_centerVertical="true" style="@style/ContactIconTypeStyle" />
+            <com.oplus.rcs.ui.group.GroupIconCardSingleInputView android:gravity="start|bottom" android:id="@id/group_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/DP_20" android:maxLines="1" android:maxLength="25" app:quickDelete="true" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

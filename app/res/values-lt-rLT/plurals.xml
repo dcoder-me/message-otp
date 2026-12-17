@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Neteisingas adresatas</item>
+        <item quantity="few">Neteisingi kontaktai</item>
+        <item quantity="many">Neteisingi kontaktai</item>
+        <item quantity="other">Neteisingi adresatai</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Paruoštas siųsti vienas priedas</item>
+        <item quantity="few">%d priedai paruošti siųsti</item>
+        <item quantity="many">%d priedų paruošta siųsti</item>
+        <item quantity="other">Paruošta siųsti priedų: %d</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d elementas, %2$s</item>
+        <item quantity="few">%1$d elementai, %2$s</item>
+        <item quantity="many">%1$d elemento, %2$s</item>
+        <item quantity="other">%1$d elementai, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Nepavyko įrašyti %d priedo</item>
+        <item quantity="few">Nepavyko išsaugoti %d priedų</item>
+        <item quantity="many">Nepavyko išsaugoti %d priedų</item>
+        <item quantity="other">Nepavyko įrašyti %d priedų</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">%1$d psl. iš %2$d</item>
+        <item quantity="few">%1$d psl. iš %2$d</item>
+        <item quantity="many">%1$d psl. iš %2$d</item>
+        <item quantity="other">%1$d psl. iš %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d adresatas</item>
+        <item quantity="few">%1$d adresatai</item>
+        <item quantity="many">%1$d adresatų</item>
+        <item quantity="other">%1$d adresatai (-ų)</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Bus ištrinta už %d dienos</item>
+        <item quantity="few">Bus ištrinta už %d dienų</item>
+        <item quantity="many">Bus ištrinta už %d dienos</item>
+        <item quantity="other">Bus ištrinta už %d dienų</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">Iš šio įrenginio bus ištrinta %s žinutė. Ištrintos žinutės 30 d. laikomos aplanke „Neseniai ištrinta“.</item>
+        <item quantity="few">Iš šio įrenginio bus ištrintos (-a) %s žinutės (-čių). Ištrintos žinutės 30 d. laikomos aplanke „Neseniai ištrinta“.</item>
+        <item quantity="many">Iš šio įrenginio bus ištrintos (-a) %s žinutės (-čių). Ištrintos žinutės 30 d. laikomos aplanke „Neseniai ištrinta“.</item>
+        <item quantity="other">Iš šio įrenginio bus ištrintos (-a) %s žinutės (-čių). Ištrintos žinutės 30 d. laikomos aplanke „Neseniai ištrinta“.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Trinti %s žinutę?</item>
+        <item quantity="few">Trinti %s žinutes?</item>
+        <item quantity="many">Trinti %s žinutės?</item>
+        <item quantity="other">Trinti %s žinučių?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">Iš šio įrenginio bus ištrintas %s pokalbis. Ištrinti pokalbiai 30 d. laikomi aplanke „Neseniai ištrinta“.</item>
+        <item quantity="few">Iš šio įrenginio bus ištrinti (-a) %s pokalbiai (-ių). Ištrinti pokalbiai 30 d. laikomi aplanke „Neseniai ištrinta“.</item>
+        <item quantity="many">Iš šio įrenginio bus ištrinti (-a) %s pokalbiai (-ių). Ištrinti pokalbiai 30 d. laikomi aplanke „Neseniai ištrinta“.</item>
+        <item quantity="other">Iš šio įrenginio bus ištrinti (-a) %s pokalbiai (-ių). Ištrinti pokalbiai 30 d. laikomi aplanke „Neseniai ištrinta“.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Ar ištrinti %s pokalbį?</item>
+        <item quantity="few">Ar ištrinti %s pokalbius?</item>
+        <item quantity="many">Ar ištrinti %s pokalbio?</item>
+        <item quantity="other">Ar ištrinti %s pokalbių?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Atkurti %d žinutę?</item>
+        <item quantity="few">Atkurti žinučių: %d?</item>
+        <item quantity="many">Atkurti žinučių: %d?</item>
+        <item quantity="other">Atkurti žinučių: %d?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s raktinis žodis</item>
+        <item quantity="few">%1$s raktiniai žodžiai</item>
+        <item quantity="many">%1$s raktinių žodžių</item>
+        <item quantity="other">Raktinių žodžių: %1$s</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d pranešimas užblokuotas</item>
+        <item quantity="few">Užblokuotos %1$d žinutės</item>
+        <item quantity="many">Užblokuota %1$d žinučių</item>
+        <item quantity="other">%1$d pranešimai užblokuoti</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s neperskaityt.]</item>
+        <item quantity="few">[%1$s neskaitytos]</item>
+        <item quantity="many">[%1$s neskaityta]</item>
+        <item quantity="other">[%1$s neperskaityt.]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Nauja žinutė</item>
+        <item quantity="few">%d naujos žinutės</item>
+        <item quantity="many">%d naujų žinučių</item>
+        <item quantity="other">%d naujų žinučių</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d pokalbis</item>
+        <item quantity="few">%d pokalbiai</item>
+        <item quantity="many">%d pokalbio</item>
+        <item quantity="other">%d pokalbių</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d žinutė</item>
+        <item quantity="few">%d žinutės</item>
+        <item quantity="many">%d žinutės</item>
+        <item quantity="other">%d žinučių</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">Rasta %1$d aptarnavimo pokalbių programa</item>
+        <item quantity="few">Rastos %1$d aptarnavimo pokalbių programos</item>
+        <item quantity="many">Rasta %1$d aptarnavimo pokalbių programų</item>
+        <item quantity="other">Rastos %1$d aptarnavimo pokalbių programos</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Atkurti %d pokalbį?</item>
+        <item quantity="few">Atkurti pokalbių: %d?</item>
+        <item quantity="many">Atkurti pokalbių: %d?</item>
+        <item quantity="other">Atkurti pokalbių: %d?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d naujas pranešimas</item>
+        <item quantity="few">%d nauji pranešimai</item>
+        <item quantity="many">%d naujo pranešimo</item>
+        <item quantity="other">Naujų pranešimų: %d</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">Iš šio įrenginio visam laikui bus ištrintas %s pokalbis.</item>
+        <item quantity="few">Iš šio įrenginio visam laikui bus ištrinti (-a) %s pokalbiai (-ių).</item>
+        <item quantity="many">Iš šio įrenginio visam laikui bus ištrinti (-a) %s pokalbiai (-ių).</item>
+        <item quantity="other">Iš šio įrenginio visam laikui bus ištrinti (-a) %s pokalbiai (-ių).</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">Iš šio įrenginio visam laikui bus ištrinta %s žinutė.</item>
+        <item quantity="few">Iš šio įrenginio visam laikui bus ištrintos %s žinutės.</item>
+        <item quantity="many">Iš šio įrenginio visam laikui bus ištrinta %s žinutės.</item>
+        <item quantity="other">Iš šio įrenginio visam laikui bus ištrinta %s žinučių.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[Žinutė %1$d]</item>
+        <item quantity="few">[Žinučių %1$d]</item>
+        <item quantity="many">[Žinučių %1$d]</item>
+        <item quantity="other">[Žinučių %1$d]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d įvykis</item>
+        <item quantity="few">%d įvykiai</item>
+        <item quantity="many">%d įvykio</item>
+        <item quantity="other">%d įvykių</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d adresatas</item>
+        <item quantity="few">%d adresatai</item>
+        <item quantity="many">%d adresatų</item>
+        <item quantity="other">%d adresatai (-ų)</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d dalyvis</item>
+        <item quantity="few">%d dalyviai</item>
+        <item quantity="many">%d dalyvių</item>
+        <item quantity="other">%d dalyvių</item>
+    </plurals>
+</resources>

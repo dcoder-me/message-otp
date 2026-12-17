@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nine-patch android:src="@drawable/mms_bg_receive_message_normal_original" android:tint="?couiColorCard"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

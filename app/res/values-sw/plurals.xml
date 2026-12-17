@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Anwani isiyo sahihi</item>
+        <item quantity="other">Anwani zisizo sahihi</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Kiambatisho kimoja kiko tayari kutumwa</item>
+        <item quantity="other">Viambatisho %d viko tayari kutumwa</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">Kipengee %1$d, %2$s</item>
+        <item quantity="other">Vipengee %1$d, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Imeshindwa kuhifadhi kiambatisho %d</item>
+        <item quantity="other">Imeshindwa kuhifadhi viambatisho %d</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Ukurasa wa %1$d kati ya %2$d</item>
+        <item quantity="other">Ukurasa wa %1$d kati ya %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">Mwasiliani %1$d</item>
+        <item quantity="other">Waasiliani %1$d</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Inafuta ndani ya siku %d</item>
+        <item quantity="other">Inafuta ndani ya siku %d</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">Ujumbe %s utafutwa kutoka kwenye kifaa hiki. Ujumbe uliofutwa huhifadhiwa katika \"Zilizofutwa hivi karibuni\" kwa siku 30.</item>
+        <item quantity="other">Ujumbe %s utafutwa kutoka kwenye kifaa hiki. Ujumbe uliofutwa huhifadhiwa katika \"Zilizofutwa hivi karibuni\" kwa siku 30.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Ungependa kufuta ujumbe %s?</item>
+        <item quantity="other">Ungependa kufuta ujumbe %s?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">Mazungumzo %s yatafutwa kutoka kwenye kifaa hiki. Mazungumzo yaliyofutwa huhifadhiwa katika \"Zilizofutwa hivi karibuni\" kwa siku 30.</item>
+        <item quantity="other">Mazungumzo %s yatafutwa kutoka kwenye kifaa hiki. Mazungumzo yaliyofutwa huhifadhiwa katika \"Zilizofutwa hivi karibuni\" kwa siku 30.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Ungependa kufuta mazungumzo %s?</item>
+        <item quantity="other">Futa mazungumzo %s?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Ungependa kurejesha ujumbe %d?</item>
+        <item quantity="other">Ungependa kurejesha ujumbe %d?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">Neno %1$s msingi</item>
+        <item quantity="other">Maneno %1$s msingi</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">Arifa %d mpya</item>
+        <item quantity="other">Arifa %d mpya</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">Ujumbe %1$d umezuiwa</item>
+        <item quantity="other">Ujumbe %1$d Umezuiwa</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s haujasomwa]</item>
+        <item quantity="other">[%1$s haujasomwa]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Ujumbe mpya</item>
+        <item quantity="other">Ujumbe %d mpya</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">Dakika %d</item>
+        <item quantity="other">Dakika %d</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">Soga %d</item>
+        <item quantity="other">Soga %d</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">Ujumbe %d</item>
+        <item quantity="other">Ujumbe %d</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">Chatboti%1$d ya huduma imepatikana</item>
+        <item quantity="other">Chatboti%1$d za huduma zimepatikana</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Ungependa kurejesha mazungumzo %d?</item>
+        <item quantity="other">Ungependa kurejesha mazungumzo %d?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">Arifu %d mpya</item>
+        <item quantity="other">%d arifa mpya</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">Mazungumzo %s yatafutwa kabisa kutoka kwenye kifaa hiki.</item>
+        <item quantity="other">Mazungumzo %s yatafutwa kabisa kutoka kwenye kifaa hiki.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">Ujumbe %s utafutwa kabisa kutoka kwenye kifaa hiki.</item>
+        <item quantity="other">Ujumbe %s utafutwa kabisa kutoka kwenye kifaa hiki.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[Ujumbe %1$d]</item>
+        <item quantity="other">[Ujumbe %1$d]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">Tukio %d</item>
+        <item quantity="other">Matukio %d</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">Mwasiliani %d</item>
+        <item quantity="other">Waasiliani %d</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">Mshiriki %d</item>
+        <item quantity="other">Washiriki %d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/container" android:fitsSystemWindows="false" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent" android:translationZ="@dimen/chatbot_search_content_behind_toolbar_z">
+        <com.coui.appcompat.grid.COUIPercentWidthRecyclerView android:id="@id/search_chatbot_listview" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" app:couiRecyclerGridNumber="@integer/grid_guide_column_preference" app:paddingType="listType" />
+        <include android:id="@id/no_conversations_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/list_empty_view" />
+    </FrameLayout>
+    <com.coui.appcompat.toolbar.COUIToolbar android:layout_gravity="top" android:id="@id/toolbar" android:background="?couiColorBackground" android:layout_width="match_parent" android:layout_height="wrap_content" app:supportContentInsetEnd="0.0dp" app:supportContentInsetStart="0.0dp" style="@style/COUIToolBarInAppBarLayoutStyle" />
+</FrameLayout>

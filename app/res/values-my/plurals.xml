@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">အဆက်အသွယ် မမှန်ကန်ပါ</item>
+        <item quantity="other">အဆက်အသွယ်များ မမှန်ကန်ပါ</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">ပူးတွဲဖိုင်တစ်ဖိုင် ပို့ရန် အဆင်သင့်ဖြစ်၏</item>
+        <item quantity="other">ပူးတွဲဖိုင် %d ဖိုင် ပို့ရန် အဆင်သင့်ဖြစ်၏</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">ပူးတွဲပါဖိုင် %d ဖိုင်အား မသိမ်းဆည်းနိုင်ခဲ့ပါ</item>
+        <item quantity="other">ပူးတွဲပါဖိုင် %d အား မသိမ်းဆည်းနိုင်ခဲ့ပါ</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">အကြောင်းကြားချက်အသစ် %d ခု</item>
+        <item quantity="other">အကြောင်းကြားချက်အသစ် %d ခု</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">စာအသစ်</item>
+        <item quantity="other">%d စာအသစ်</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d မိနစ်</item>
+        <item quantity="other">%d မိနစ်</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d အဆက်အသွယ်</item>
+        <item quantity="other">%d အဆက်အသွယ်</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">ပါဝင်သူ %d ယောက်</item>
+        <item quantity="other">ပါဝင်သူ %d ယောက်</item>
+    </plurals>
+</resources>

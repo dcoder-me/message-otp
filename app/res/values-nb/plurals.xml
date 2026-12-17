@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Ugyldig kontakt</item>
+        <item quantity="other">Ugyldige kontakter</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Ett vedlegg er klart til å sendes</item>
+        <item quantity="other">%d vedlegg er klare til å sendes</item>
+    </plurals>
+    <plurals name="attachment_count_size_plurals">
+        <item quantity="one">%1$d element, %2$s</item>
+        <item quantity="other">%1$d elementer, %2$s</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Kunne ikke lagre %d vedlegg</item>
+        <item quantity="other">Kunne ikke lagre %d vedlegg</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Side %1$d av %2$d</item>
+        <item quantity="other">Sidene %1$d av %2$d</item>
+    </plurals>
+    <plurals name="count_size_plurals">
+        <item quantity="one">%1$d kontakt</item>
+        <item quantity="other">%1$d kontakter</item>
+    </plurals>
+    <plurals name="delete_completely_day_after">
+        <item quantity="one">Slettes om %d dag</item>
+        <item quantity="other">Slettes om %d dager</item>
+    </plurals>
+    <plurals name="delete_conversation_msg_other">
+        <item quantity="one">%s melding vil bli slettet fra denne enheten. Slettede meldinger blir oppbevart i «Nylig slettet» i 30 dager.</item>
+        <item quantity="other">%s meldinger vil bli slettet fra denne enheten. Slettede meldinger blir oppbevart i «Nylig slettet» i 30 dager.</item>
+    </plurals>
+    <plurals name="delete_conversation_title_other">
+        <item quantity="one">Slette %s melding?</item>
+        <item quantity="other">Slette %s meldinger?</item>
+    </plurals>
+    <plurals name="delete_msg_other">
+        <item quantity="one">%s samtale vil bli slettet fra denne enheten. Slettede samtaler blir oppbevart i «Nylig slettet» i 30 dager.</item>
+        <item quantity="other">%s samtaler vil bli slettet fra denne enheten. Slettede samtaler blir oppbevart i «Nylig slettet» i 30 dager.</item>
+    </plurals>
+    <plurals name="delete_title_other">
+        <item quantity="one">Slette %s samtale?</item>
+        <item quantity="other">Slette %s samtaler?</item>
+    </plurals>
+    <plurals name="dialog_recover_other_v2">
+        <item quantity="one">Gjenopprette %d melding?</item>
+        <item quantity="other">Gjenopprette %d meldinger?</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s nøkkelord</item>
+        <item quantity="other">%1$s nøkkelord</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nytt varsel</item>
+        <item quantity="other">%d nye varsler</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d melding blokkert</item>
+        <item quantity="other">%1$d meldinger blokkert</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s ulest]</item>
+        <item quantity="other">[%1$s uleste]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Ny melding</item>
+        <item quantity="other">%d nye meldinger</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d minutt</item>
+        <item quantity="other">%d min.</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_conversation">
+        <item quantity="one">%d chat</item>
+        <item quantity="other">%d chatter</item>
+    </plurals>
+    <plurals name="oplus_notification_failures_message">
+        <item quantity="one">%d melding</item>
+        <item quantity="other">%d meldinger</item>
+    </plurals>
+    <plurals name="rcs_search_chatbot_result_count_account">
+        <item quantity="one">%1$d service-chatterobot funnet</item>
+        <item quantity="other">%1$d service-chatteroboter funnet</item>
+    </plurals>
+    <plurals name="recover_conversation_title_others">
+        <item quantity="one">Gjenopprette %d samtale?</item>
+        <item quantity="other">Gjenopprette %d samtaler?</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d nytt varsel</item>
+        <item quantity="other">%d nye varsler</item>
+    </plurals>
+    <plurals name="remove_completely_other">
+        <item quantity="one">%s samtale vil bli permanent slettet fra denne enheten.</item>
+        <item quantity="other">%s samtaler vil bli permanent slettet fra denne enheten.</item>
+    </plurals>
+    <plurals name="remove_conversation_completely_other">
+        <item quantity="one">%s melding vil bli permanent slettet fra denne enheten.</item>
+        <item quantity="other">%s meldinger vil bli permanent slettet fra denne enheten.</item>
+    </plurals>
+    <plurals name="total_message_count">
+        <item quantity="one">[%1$d melding]</item>
+        <item quantity="other">[%1$d meldinger]</item>
+    </plurals>
+    <plurals name="ust_item_calendar_event">
+        <item quantity="one">%d aktivitet</item>
+        <item quantity="other">%d aktiviteter</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kontakt</item>
+        <item quantity="other">%d kontakter</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d deltaker</item>
+        <item quantity="other">%d deltakere</item>
+    </plurals>
+</resources>

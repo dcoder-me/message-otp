@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">El contacte no és vàlid</item>
+        <item quantity="other">Els contactes no són vàlids</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">Ja es pot enviar un fitxer adjunt</item>
+        <item quantity="other">Ja es poden enviar %d fitxers adjunts</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">"No s'ha pogut desar %d fitxer adjunt"</item>
+        <item quantity="other">"No s'han pogut desar %d fitxers adjunts"</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d notificació nova</item>
+        <item quantity="other">%d notificacions noves</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">Missatge nou</item>
+        <item quantity="other">%d missatges nous</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d contacte</item>
+        <item quantity="other">%d contactes</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d participant</item>
+        <item quantity="other">%d participants</item>
+    </plurals>
+</resources>

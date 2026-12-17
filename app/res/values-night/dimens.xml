@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="coui_shadow_elevation_level1">40.0dp</dimen>
+    <dimen name="coui_shadow_elevation_level2">40.0dp</dimen>
+    <dimen name="coui_shadow_elevation_level4">36.0dp</dimen>
+    <dimen name="coui_shadow_elevation_level5">60.0dp</dimen>
+    <dimen name="coui_shadow_light_r_level2">4000.0dp</dimen>
+    <dimen name="coui_shadow_light_r_level4">12000.0dp</dimen>
+    <dimen name="coui_shadow_light_r_level5">16000.0dp</dimen>
+    <dimen name="coui_shadow_light_y_level1">-1200.0dp</dimen>
+    <dimen name="coui_shadow_light_y_level2">-1200.0dp</dimen>
+    <dimen name="coui_shadow_light_y_level3a">-240.0dp</dimen>
+    <dimen name="coui_shadow_light_y_level4">-1500.0dp</dimen>
+    <dimen name="coui_shadow_light_y_level5">-800.0dp</dimen>
+    <dimen name="dim_background">0.6</dimen>
+</resources>

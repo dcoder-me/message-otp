@@ -2,6 +2,7 @@
 *.apk
 *.jks
 *.keystore
-build/
-out/
 *.class
+# Only the two build outputs; the app itself has folders named "build" that must stay
+/build/
+/app/build/

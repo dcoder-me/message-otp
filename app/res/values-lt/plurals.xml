@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Netinkami kontaktai</item>
+        <item quantity="few">Netinkami kontaktai</item>
+        <item quantity="many">Netinkami kontaktai</item>
+        <item quantity="other">Netinkami kontaktai</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">%d priedas paruoštas siųsti</item>
+        <item quantity="few">%d priedai paruošti siųsti</item>
+        <item quantity="many">%d priedo paruošta siųsti</item>
+        <item quantity="other">%d priedų paruošta siųsti</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Nepavyko išsaugoti %d priedo</item>
+        <item quantity="few">Nepavyko išsaugoti %d priedų</item>
+        <item quantity="many">Nepavyko išsaugoti %d priedo</item>
+        <item quantity="other">Nepavyko išsaugoti %d priedų</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d naujas pranešimas</item>
+        <item quantity="few">%d nauji pranešimai</item>
+        <item quantity="many">%d naujo pranešimo</item>
+        <item quantity="other">%d naujų pranešimų</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">%d naujas pranešimas</item>
+        <item quantity="few">%d nauji pranešimai</item>
+        <item quantity="many">%d naujo pranešimo</item>
+        <item quantity="other">%d naujų pranešimų</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d min.</item>
+        <item quantity="few">%d min.</item>
+        <item quantity="many">%d min.</item>
+        <item quantity="other">%d min.</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d kontaktas</item>
+        <item quantity="few">%d kontaktai</item>
+        <item quantity="many">%d kontakto</item>
+        <item quantity="other">%d kontaktų</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d dalyvis</item>
+        <item quantity="few">%d dalyviai</item>
+        <item quantity="many">%d dalyvio</item>
+        <item quantity="other">%d dalyvių</item>
+    </plurals>
+</resources>

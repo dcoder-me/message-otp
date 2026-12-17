@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_invalid_contact_error">
+        <item quantity="one">Contatos inválidos</item>
+        <item quantity="other">Contatos inválidos</item>
+    </plurals>
+    <plurals name="attachment_changed_accessibility_announcement">
+        <item quantity="one">%d anexos prontos para envio</item>
+        <item quantity="other">%d anexos prontos para envio</item>
+    </plurals>
+    <plurals name="attachment_save_error">
+        <item quantity="one">Falha ao guardar %d anexo</item>
+        <item quantity="other">Falha ao guardar %d anexos</item>
+    </plurals>
+    <plurals name="key_words">
+        <item quantity="one">%1$s palavra-chave</item>
+        <item quantity="other">%1$s palavras-chave</item>
+    </plurals>
+    <plurals name="new_interception_content">
+        <item quantity="one">%1$d mensagem bloqueada</item>
+        <item quantity="other">%1$d mensagens bloqueadas</item>
+    </plurals>
+    <plurals name="new_message_count">
+        <item quantity="one">[%1$s não lidas]</item>
+        <item quantity="other">[%1$s não lidas]</item>
+    </plurals>
+    <plurals name="notification_new_messages">
+        <item quantity="one">%d novas mensagens</item>
+        <item quantity="other">%d novas mensagens</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="one">%d min</item>
+        <item quantity="other">%d min</item>
+    </plurals>
+    <plurals name="vcard_multiple_display_name">
+        <item quantity="one">%d contatos</item>
+        <item quantity="other">%d contatos</item>
+    </plurals>
+    <plurals name="wearable_participant_count">
+        <item quantity="one">%d participantes</item>
+        <item quantity="other">%d participantes</item>
+    </plurals>
+</resources>
