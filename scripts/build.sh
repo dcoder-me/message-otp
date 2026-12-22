@@ -35,6 +35,6 @@ echo "4/4 Aligning and signing"
 "$BUILD_TOOLS/zipalign" -p -f 4 "$OUT/unsigned.apk" "$OUT/aligned.apk"
 PASS_ARGS=()
 [[ -n "${KEYSTORE_PASS:-}" ]] && PASS_ARGS=(--ks-pass env:KEYSTORE_PASS)
-"$BUILD_TOOLS/apksigner" sign --ks "$KEYSTORE" "${PASS_ARGS[@]}" --out "$OUT/message-otp-v$VERSION.apk" "$OUT/aligned.apk"
+"$BUILD_TOOLS/apksigner" sign --ks "$KEYSTORE" ${PASS_ARGS[@]+"${PASS_ARGS[@]}"} --out "$OUT/message-otp-v$VERSION.apk" "$OUT/aligned.apk"
 
 echo "Done: build/message-otp-v$VERSION.apk"
