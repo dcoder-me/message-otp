@@ -17,8 +17,8 @@ This repo holds the whole app as editable source, so it can be changed, rebuilt 
 
 ## 📥 Install
 
-1. **Remove the old Messages app:** Settings › Apps › Messages › **Uninstall**. Your texts are kept; Android stores them, not the app.
-2. **Download** `message-otp-v1.0.1.apk` from the [Releases page](../../releases/latest) on your phone.
+1. **Remove the old Messages app:** Settings › Apps › Messages › **Uninstall**. Your texts are kept; Android stores them, not the app. Do this for Message OTP 1.0.0 too: later versions use a new signing key, so they can't install over it.
+2. **Download** `message-otp-v1.1.0.apk` from the [Releases page](../../releases/latest) on your phone.
 3. **Install** it. Allow **Install unknown apps** if asked; if Play Protect warns, tap **More details › Install anyway**.
 4. **Open Messages**, set it as the **default SMS app**, and allow SMS, contacts and notifications.
 
