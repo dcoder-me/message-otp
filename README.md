@@ -11,13 +11,13 @@ This repo holds the whole app as editable source, so it can be changed, rebuilt 
 - **OTP card:** the code in large type, with the sender under it.
 - **Copy:** puts the code on the clipboard. The card stays until you swipe it away.
 - **Delete:** removes that text from your inbox and clears the card.
-- **Smart detection:** finds the code next to words like OTP, verification or code, and skips amounts (Rs, ₹, $), account digits and phone numbers.
+- **Smart detection:** shows a code only when the message says it is one (numbers, letters or both), and skips amounts, card digits, dates and phone numbers.
 - **SIM fix:** picks your default SIM when the app can't read its own SIM list, so sending works.
 
 ## 📥 Install
 
 1. **Remove the old Messages app:** Settings › Apps › Messages › **Uninstall**. Your texts are kept; Android stores them, not the app.
-2. **Download** `message-otp-v1.0.0.apk` from the [Releases page](../../releases/latest) on your phone.
+2. **Download** `message-otp-v1.0.1.apk` from the [Releases page](../../releases/latest) on your phone.
 3. **Install** it. Allow **Install unknown apps** if asked; if Play Protect warns, tap **More details › Install anyway**.
 4. **Open Messages**, set it as the **default SMS app**, and allow SMS, contacts and notifications.
 
