@@ -1788,4 +1788,6 @@ If you tap \"Agree and continue\", \"Smart messaging services\" will also be tur
     <string name="yellowpage_refresh_refreshing">Loading...</string>
     <string name="yellowpage_refresh_release">Release</string>
     <string name="yes">OK</string>
+    <string name="otpx_auto_copy">Auto-copy OTP</string>
+    <string name="otpx_auto_copy_summary">Copies each new code for you. It replaces whatever you copied last.</string>
 </resources>

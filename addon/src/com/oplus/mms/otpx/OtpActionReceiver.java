@@ -39,7 +39,7 @@ public final class OtpActionReceiver extends BroadcastReceiver {
     }
 
     // === NOTE: === copy must NOT cancel the notification; the user swipes it away themselves
-    private static void copy(Context ctx, String code) {
+    static void copy(Context ctx, String code) {
         if (code == null) return;
         ClipboardManager cm = ctx.getSystemService(ClipboardManager.class);
         cm.setPrimaryClip(ClipData.newPlainText(CLIP_LABEL, code));

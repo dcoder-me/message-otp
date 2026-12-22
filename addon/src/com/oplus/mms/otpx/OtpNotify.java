@@ -15,6 +15,7 @@ public final class OtpNotify {
     static final String TAG = "OtpNotify";
     static final String ACTION_COPY = "com.oplus.mms.otpx.COPY";
     static final String ACTION_DELETE = "com.oplus.mms.otpx.DELETE";
+    private static final String COPIED_SUFFIX = " · Copied";
     static final String EXTRA_CODE = "otpx_code";
     static final String EXTRA_BODY = "otpx_body";
     static final String EXTRA_TAG = "otpx_tag";
@@ -44,6 +45,7 @@ public final class OtpNotify {
         if (ctx == null) return null;
 
         String sender = senderName(n.extras);
+        if (AutoCopy.copyIfNew(ctx, code, n.when)) sender += COPIED_SUFFIX;
         RemoteViews view = otpView(ctx, code, sender, tag, id, body);
         if (view == null) return null;
 

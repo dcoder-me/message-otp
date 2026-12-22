@@ -43,6 +43,7 @@
         <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/pref_title_wappush_enable" android:key="pref_key_wappush_enable" />
     </com.coui.appcompat.preference.COUIPreferenceCategory>
     <com.coui.appcompat.preference.COUIPreferenceCategory android:key="pref_key_middle_category">
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/otpx_auto_copy" android:key="otpx_auto_copy" android:summary="@string/otpx_auto_copy_summary" android:defaultValue="false" />
         <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/pref_conversation_list_display_tab" android:key="pref_conversation_list_tab" />
         <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/pref_title_slide_delete" android:key="pref_conversation_tab_mode_slide_delete" android:summary="@string/pref_summery_slide_delete" />
         <com.coui.appcompat.preference.COUISwitchPreference android:persistent="false" android:title="@string/recently_deleted" android:key="pref_recycle_bin_switch" android:summary="@string/message_recycle_bin_description_v2" app:keywords="@string/message_recycle_bin" />

@@ -10,6 +10,7 @@ This repo holds the whole app as editable source, so it can be changed, rebuilt 
 
 - **OTP card:** the code in large type, with the sender under it.
 - **Copy:** puts the code on the clipboard. The card stays until you swipe it away.
+- **Auto-copy:** copies each new code as it arrives. Off by default; turn it on in Messages › Settings › **Auto-copy OTP**.
 - **Delete:** removes that text from your inbox and clears the card.
 - **Smart detection:** shows a code only when the message says it is one (numbers, letters or both), and skips amounts, card digits, dates and phone numbers.
 - **SIM fix:** picks your default SIM when the app can't read its own SIM list, so sending works.
